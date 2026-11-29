@@ -4,6 +4,7 @@ import { formatThousands } from '../lib/hills';
 import { getNationFlag, getNationName } from '../lib/links';
 import { getNations, type NationSummary } from '../lib/nations';
 import { nationPath } from '../lib/paths';
+import SortButton from './SortButton.astro';
 
 interface Props {
   lang: Lang;
@@ -23,8 +24,12 @@ const ranks = new Map(
   <table class="table">
     <thead>
       <tr>
-        <th class="table__cell table__cell--number" scope="col">
-          {dict.rank}
+        <th
+          class="table__cell table__cell--number"
+          scope="col"
+          aria-sort="ascending"
+        >
+          <SortButton sortKey="rank" label={dict.rank} hint={dict.sort} />
         </th>
         <th class="table__cell" scope="col">
           {dict.country}
@@ -33,10 +38,20 @@ const ranks = new Map(
           {dict.athletes}
         </th>
         <th class="table__cell table__cell--number" scope="col">
-          {dict.crystalGlobes}
+          <SortButton
+            sortKey="titles"
+            label={dict.crystalGlobes}
+            hint={dict.sort}
+            first="descending"
+          />
         </th>
         <th class="table__cell table__cell--number" scope="col">
-          {dict.points}
+          <SortButton
+            sortKey="points"
+            label={dict.points}
+            hint={dict.sort}
+            first="descending"
+          />
         </th>
       </tr>
     </thead>
@@ -48,6 +63,9 @@ const ranks = new Map(
             nation.nation === 'POL' && 'table__row--home',
           ]}
           data-nation={nation.nation}
+          data-sort-rank={ranks.get(nation.nation)}
+          data-sort-titles={nation.titles}
+          data-sort-points={nation.points}
         >
           <td class="table__cell table__cell--number">
             {ranks.get(nation.nation)}

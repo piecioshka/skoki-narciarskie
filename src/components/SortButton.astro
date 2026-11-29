@@ -7,15 +7,18 @@ interface Props {
   label: string;
   /** Explains what the button does, e.g. "Sort". */
   hint: string;
+  /** Direction of the first click; the next one reverses it. */
+  first?: 'ascending' | 'descending';
 }
 
-const { sortKey, label, hint } = Astro.props;
+const { sortKey, label, hint, first = 'ascending' } = Astro.props;
 ---
 
 <button
   class="sort-button js-sort"
   type="button"
   data-sort={sortKey}
+  data-sort-first={first}
   title={`${hint}: ${label}`}
 >
   <Icon

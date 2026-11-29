@@ -695,6 +695,54 @@ test.describe('nations', () => {
     expect(Number(overall)).toBeGreaterThan(1);
   });
 
+  test('index sorts by Crystal Globes, points and back by place', async ({
+    page,
+  }) => {
+    await page.goto('/pl/nations/');
+    await page.waitForLoadState('load');
+
+    const flat = page.locator('#nations-flat');
+    const header = (name: string) => flat.getByRole('columnheader', { name });
+    const column = async (index: number): Promise<number[]> =>
+      (
+        await flat
+          .locator(`.table__row td:nth-child(${index})`)
+          .allTextContents()
+      ).map((text) => Number(text.replace(/\s/g, '')));
+    const sorted = (values: number[], sign: number): number[] =>
+      [...values].sort((a, b) => sign * (a - b));
+
+    await expect(header('Miejsce')).toHaveAttribute('aria-sort', 'ascending');
+    for (const name of ['Kryształowe Kule', 'Punkty']) {
+      await expect(
+        header(name).locator('.sort-button__icon--none'),
+      ).toBeVisible();
+    }
+
+    // The first click puts the most Crystal Globes on top.
+    await header('Kryształowe Kule').getByRole('button').click();
+    await expect(header('Kryształowe Kule')).toHaveAttribute(
+      'aria-sort',
+      'descending',
+    );
+    await expect(header('Miejsce')).not.toHaveAttribute('aria-sort');
+    expect(await column(4)).toEqual(sorted(await column(4), -1));
+    await expect(flat.locator('.table__row').first()).toContainText('Austria');
+    await expect(flat.locator('.table__row').nth(1)).toContainText('Polska');
+
+    await header('Kryształowe Kule').getByRole('button').click();
+    expect(await column(4)).toEqual(sorted(await column(4), 1));
+
+    await header('Punkty').getByRole('button').click();
+    expect(await column(5)).toEqual(sorted(await column(5), -1));
+    await header('Punkty').getByRole('button').click();
+    expect(await column(5)).toEqual(sorted(await column(5), 1));
+
+    await header('Miejsce').getByRole('button').click();
+    expect(await column(1)).toEqual(sorted(await column(1), 1));
+    await expect(flat.locator('.table__row').first()).toContainText('Austria');
+  });
+
   test('navigation fits one line beside the logo on a desktop', async ({
     page,
   }) => {

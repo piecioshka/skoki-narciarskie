@@ -172,7 +172,7 @@ Najechanie kursorem na osobę z portretem (albo fokus klawiaturą na jej linku) 
 
 ## Reprezentacje
 
-Strony `/[lang]/nations/` i `/[lang]/nations/[kod]/` nie mają własnych danych: `src/lib/nations.ts` sumuje punkty z plików klasyfikacji (od 2000/2001), liczy Kryształowe Kule, zwycięstwa w turniejach oraz zwycięstwa, podia i wyniki drużynowe z zaimportowanych sezonów.
+Strony `/[lang]/nations/` i `/[lang]/nations/[kod]/` nie mają własnych danych: `src/lib/nations.ts` sumuje punkty z plików klasyfikacji (od 2000/2001), liczy Kryształowe Kule, zwycięstwa w turniejach oraz zwycięstwa, podia i wyniki drużynowe z zaimportowanych sezonów. Lista krajów jest ponumerowana według punktów i sortuje się po miejscu, Kryształowych Kulach i punktach (pierwsze kliknięcie w kule albo punkty daje największe wartości na górze).
 
 ## Mapy
 

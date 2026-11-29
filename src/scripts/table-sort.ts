@@ -44,10 +44,13 @@ export function setupTableSort(): void {
         return;
       }
 
-      const next =
-        header.getAttribute('aria-sort') === 'ascending'
+      // A column of achievements starts with the biggest value.
+      const first =
+        button.dataset['sortFirst'] === 'descending'
           ? 'descending'
           : 'ascending';
+      const second = first === 'ascending' ? 'descending' : 'ascending';
+      const next = header.getAttribute('aria-sort') === first ? second : first;
 
       for (const other of table.querySelectorAll('th[aria-sort]')) {
         other.removeAttribute('aria-sort');
