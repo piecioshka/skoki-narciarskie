@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { buildEventSummary, hasEventSummary } from './event-summary';
+import {
+  buildEventSummary,
+  droppedMarks,
+  hasEventSummary,
+} from './event-summary';
 import { getResults } from './results';
 import type { SeasonEvent } from './schema';
 import { getSeason } from './seasons';
@@ -164,5 +168,27 @@ describe('buildEventSummary', () => {
       members: expect.arrayContaining(['Marius Lindvik']),
     });
     expect(first.home.some((item) => item.team?.rank === 7)).toBe(true);
+  });
+});
+
+describe('droppedMarks', () => {
+  it('drops the highest and the lowest mark', () => {
+    expect(droppedMarks([18.5, 19, 18.5, 17.5, 19])).toEqual([1, 3]);
+  });
+
+  it('drops only one of several equal marks', () => {
+    expect(droppedMarks([19, 19, 18.5, 19, 19])).toEqual([0, 2]);
+  });
+
+  it('drops two different marks when all five are equal', () => {
+    expect(droppedMarks([18, 18, 18, 18, 18])).toEqual([0, 1]);
+  });
+
+  it('leaves the counted marks summing to the judge points', () => {
+    const marks = [19, 18.5, 18, 19, 19];
+    const dropped = droppedMarks(marks);
+    const counted = marks.filter((_mark, index) => !dropped.includes(index));
+
+    expect(counted.reduce((sum, mark) => sum + mark, 0)).toBe(56.5);
   });
 });

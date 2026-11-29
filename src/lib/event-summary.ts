@@ -391,6 +391,19 @@ function notedJumps(entries: Entry[]): NotedJump[] {
   );
 }
 
+/**
+ * Positions of the two marks that do not count: the highest and the lowest
+ * of the five. Among equal marks the first one is dropped.
+ */
+export function droppedMarks(marks: readonly number[]): number[] {
+  const highest = marks.indexOf(Math.max(...marks));
+  const lowest = marks.findIndex(
+    (mark, index) => index !== highest && mark === Math.min(...marks),
+  );
+
+  return marks.length < 3 ? [] : [highest, lowest];
+}
+
 function ageOn(birthDate: string, date: string): number {
   const years = Number(date.slice(0, 4)) - Number(birthDate.slice(0, 4));
 

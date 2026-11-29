@@ -1753,6 +1753,18 @@ a[href^='http']:not(.icon-button)::after {
   margin: 0;
 }
 
+/* Five judges' marks; the two that do not count are greyed out. */
+.judge-marks {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  gap: 0.75em;
+}
+
+.judge-marks__mark--dropped {
+  color: var(--pal-text-muted);
+  opacity: 0.6;
+}
+
 .move {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;

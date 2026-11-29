@@ -8,6 +8,7 @@ import { summary as summaryTexts } from '../../../../../i18n/summary';
 import Layout from '../../../../../layouts/Layout.astro';
 import {
   buildEventSummary,
+  droppedMarks,
   hasEventSummary,
   type CompetitionRef,
   type StandingChange,
@@ -418,7 +419,19 @@ const flops = [...data.flops, ...data.disqualified];
                 </td>
                 <td class="table__cell">{metres([jump.distance])}</td>
                 <td class="table__cell table__cell--date">
-                  {jump.marks.map(points).join('  ')}
+                  <span class="judge-marks">
+                    {jump.marks.map((mark, index) => (
+                      <span
+                        class:list={[
+                          'judge-marks__mark',
+                          droppedMarks(jump.marks).includes(index) &&
+                            'judge-marks__mark--dropped',
+                        ]}
+                      >
+                        {points(mark)}
+                      </span>
+                    ))}
+                  </span>
                 </td>
                 <td class="table__cell table__cell--number table__cell--strong">
                   {points(jump.judgePoints)}

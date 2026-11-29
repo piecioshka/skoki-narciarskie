@@ -110,6 +110,36 @@ test.describe('event summary', () => {
     ).toContainText('57,0');
   });
 
+  test('greys out the highest and the lowest mark of a jump', async ({
+    page,
+  }) => {
+    await page.goto('/pl/2026-2027/ruka/summary/');
+
+    // Langmo, 2026-11-29: 18,5 19,0 18,5 17,5 19,0.
+    const marks = page
+      .locator('[data-list="marks"] .table__row', { hasText: 'Langmo' })
+      .locator('.judge-marks__mark');
+
+    await expect(marks).toHaveText(['18,5', '19,0', '18,5', '17,5', '19,0']);
+
+    // The five marks stand in one line.
+    const tops = await marks.evaluateAll((nodes) =>
+      nodes.map((node) => Math.round(node.getBoundingClientRect().top)),
+    );
+
+    expect(new Set(tops).size).toBe(1);
+    await expect(
+      page
+        .locator('[data-list="marks"] .table__row', { hasText: 'Langmo' })
+        .locator('.judge-marks__mark--dropped'),
+    ).toHaveText(['19,0', '17,5']);
+    for (const row of await page
+      .locator('[data-list="marks"] .table__row')
+      .all()) {
+      await expect(row.locator('.judge-marks__mark--dropped')).toHaveCount(2);
+    }
+  });
+
   test('the English page uses English texts', async ({ page }) => {
     await page.goto('/en/2026-2027/ruka/summary/');
     await expect(

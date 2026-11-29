@@ -106,7 +106,7 @@ export const summary: Record<Lang, SummaryText> = {
     overallRank: (rank) => `${rank}. w klasyfikacji generalnej`,
     bestMarks: 'Najwyższe noty sędziów',
     bestMarksNote:
-      'Suma trzech środkowych not z pięciu; najwyższa i najniższa odpadają. Maksimum to 60 punktów.',
+      'Suma trzech środkowych not z pięciu; najwyższa i najniższa odpadają i są wyszarzone. Maksimum to 60 punktów.',
     judges: 'Sędziowie',
     marks: 'Noty',
     markSum: 'Suma',
@@ -172,7 +172,7 @@ export const summary: Record<Lang, SummaryText> = {
     overallRank: (rank) => `no. ${rank} in the overall standings`,
     bestMarks: "Best judges' marks",
     bestMarksNote:
-      'Sum of the three middle marks out of five; the highest and the lowest are dropped. The maximum is 60 points.',
+      'Sum of the three middle marks out of five; the highest and the lowest are dropped and greyed out. The maximum is 60 points.',
     judges: 'Judges',
     marks: 'Marks',
     markSum: 'Sum',
