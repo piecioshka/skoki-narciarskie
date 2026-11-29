@@ -126,4 +126,46 @@ test.describe('person card', () => {
     await page.reload();
     await expect(age).toHaveText('21');
   });
+
+  test('the standings sort by age and back by rank', async ({ page }) => {
+    await page.goto('/pl/2025-2026/standings/');
+    await page.waitForLoadState('load');
+
+    const rank = page.getByRole('columnheader', { name: 'Miejsce' });
+    const age = page.getByRole('columnheader', { name: 'Wiek' });
+    const ages = async (): Promise<number[]> =>
+      (await page.locator('.table__row [data-birth]').allTextContents())
+        .filter((text) => /^\d+$/.test(text))
+        .map(Number);
+    const firstRank = page.locator('.table__row').first().locator('td').first();
+
+    await expect(rank).toHaveAttribute('aria-sort', 'ascending');
+    await expect(age).not.toHaveAttribute('aria-sort');
+    // Every sortable column shows its pictogram before any click.
+    await expect(age.locator('.sort-button__icon--none')).toBeVisible();
+    await expect(rank.locator('.sort-button__icon--asc')).toBeVisible();
+
+    await age.getByRole('button').click();
+    await expect(age).toHaveAttribute('aria-sort', 'ascending');
+    await expect(rank).not.toHaveAttribute('aria-sort');
+
+    const youngestFirst = await ages();
+
+    expect(youngestFirst).toEqual([...youngestFirst].sort((a, b) => a - b));
+    expect(youngestFirst.length).toBeGreaterThan(50);
+
+    await age.getByRole('button').click();
+    await expect(age).toHaveAttribute('aria-sort', 'descending');
+    await expect(age.locator('.sort-button__icon--desc')).toBeVisible();
+
+    const oldestFirst = await ages();
+
+    expect(oldestFirst).toEqual([...oldestFirst].sort((a, b) => b - a));
+
+    await rank.getByRole('button').click();
+    await expect(firstRank).toHaveText('1');
+    await expect(page.locator('.table__row').first()).toContainText(
+      'Domen Prevc',
+    );
+  });
 });

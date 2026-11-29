@@ -128,6 +128,7 @@ interface Dictionary {
   worldCupPoints: string;
   born: string;
   age: string;
+  sort: string;
   /** Explains the age column of a finished season. */
   ageAtSeasonEnd: string;
   ageToday: string;
@@ -392,6 +393,7 @@ const pl: Dictionary = {
   worldCupPoints: 'Punkty PŚ',
   born: 'Data urodzenia',
   age: 'Wiek',
+  sort: 'Sortuj',
   ageAtSeasonEnd: 'Wiek na koniec sezonu',
   ageToday: 'Wiek dzisiaj',
   club: 'Klub',
@@ -700,6 +702,7 @@ const en: Dictionary = {
   worldCupPoints: 'World Cup points',
   born: 'Born',
   age: 'Age',
+  sort: 'Sort',
   ageAtSeasonEnd: 'Age at the end of the season',
   ageToday: 'Age today',
   club: 'Club',

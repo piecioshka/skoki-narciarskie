@@ -22,6 +22,7 @@ import { setupNationFilters } from './nation-filter';
 import { getLang, store } from './page';
 import { setupPersonCard } from './person-card';
 import { setupStartAlerts } from './start-alerts';
+import { setupTableSort } from './table-sort';
 
 const MAX_UPCOMING_EVENTS = 3;
 
@@ -486,6 +487,7 @@ function setup(): void {
   openExternalLinksInNewTab();
   setupSharedWatchPanels();
   setupNationFilters();
+  setupTableSort();
   setupViewToggles();
   setupPosterFormats();
   setupPosterExport({

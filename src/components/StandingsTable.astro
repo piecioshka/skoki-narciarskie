@@ -2,6 +2,7 @@
 import { t, type Lang } from '../i18n';
 import { nationPath } from '../lib/paths';
 import Avatar from './Avatar.astro';
+import SortButton from './SortButton.astro';
 import { getAthleteUrl, getNationFlag, getNationName } from '../lib/links';
 import { getBirthDate } from '../lib/people';
 import { getCurrentSeason } from '../lib/seasons';
@@ -30,6 +31,17 @@ const ages = standings.rows.map((row) => {
 
   return {
     birthDate,
+    // The youngest sorts first: a later birth day gives a smaller number.
+    // An athlete known only by the year stands in the middle of it.
+    sortValue:
+      birthDate === undefined
+        ? undefined
+        : -Number(
+            (birthDate.length > 4
+              ? birthDate
+              : `${birthDate}-07-01`
+            ).replaceAll('-', ''),
+          ),
     isExact: birthDate !== undefined && birthDate.length > 4,
     // With only the birth year known the age is one of two numbers.
     text:
@@ -79,8 +91,12 @@ const nations = [...counts]
   <table class="table">
     <thead>
       <tr>
-        <th class="table__cell table__cell--number" scope="col">
-          {dict.rank}
+        <th
+          class="table__cell table__cell--number"
+          scope="col"
+          aria-sort="ascending"
+        >
+          <SortButton sortKey="rank" label={dict.rank} hint={dict.sort} />
         </th>
         <th class="table__cell" scope="col">
           {dict.athlete}
@@ -93,7 +109,7 @@ const nations = [...counts]
           scope="col"
           title={isCurrent ? dict.ageToday : dict.ageAtSeasonEnd}
         >
-          {dict.age}
+          <SortButton sortKey="age" label={dict.age} hint={dict.sort} />
         </th>
         <th class="table__cell table__cell--number" scope="col">
           {dict.points}
@@ -108,6 +124,8 @@ const nations = [...counts]
             row.nation === 'POL' && 'table__row--home',
           ]}
           data-nation={row.nation}
+          data-sort-rank={index}
+          data-sort-age={ages[index]?.sortValue}
         >
           <td class="table__cell table__cell--number">{row.rank}</td>
           <td class="table__cell">

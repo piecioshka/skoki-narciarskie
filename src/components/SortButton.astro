@@ -1,0 +1,28 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  /** Column key: rows carry its value as `data-sort-<key>`. */
+  sortKey: string;
+  label: string;
+  /** Explains what the button does, e.g. "Sort". */
+  hint: string;
+}
+
+const { sortKey, label, hint } = Astro.props;
+---
+
+<button
+  class="sort-button js-sort"
+  type="button"
+  data-sort={sortKey}
+  title={`${hint}: ${label}`}
+>
+  <Icon
+    name="chevrons-up-down"
+    class="sort-button__icon sort-button__icon--none"
+  />
+  <Icon name="chevron-up" class="sort-button__icon sort-button__icon--asc" />
+  <Icon name="chevron-down" class="sort-button__icon sort-button__icon--desc" />
+  {label}
+</button>

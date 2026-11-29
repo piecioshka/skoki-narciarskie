@@ -1249,6 +1249,44 @@ th.table__cell {
   color: var(--brand-text);
 }
 
+/* Column header that sorts the table. The pictogram stands before the name:
+   neutral on an idle column, an arrow on the sorted one. */
+.sort-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.sort-button:hover {
+  color: var(--pal-text);
+}
+
+.sort-button__icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.sort-button__icon--none {
+  opacity: 0.4;
+}
+
+.sort-button__icon--asc,
+.sort-button__icon--desc,
+[aria-sort] .sort-button__icon--none {
+  display: none;
+}
+
+[aria-sort='ascending'] .sort-button__icon--asc,
+[aria-sort='descending'] .sort-button__icon--desc {
+  display: inline;
+}
+
 /* Nation tags over the standings: pressed ones filter the table. */
 
 .nation-filter {
