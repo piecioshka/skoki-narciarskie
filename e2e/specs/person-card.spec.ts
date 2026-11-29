@@ -92,18 +92,38 @@ test.describe('person card', () => {
     await expect(page.locator('#person-card')).toContainText('Trener główny');
   });
 
-  test('standings have a birth date column, hidden on a narrow screen', async ({
-    page,
-  }) => {
+  test('a finished season shows the age at its end', async ({ page }) => {
     await page.goto('/pl/2025-2026/standings/');
 
     const row = page.locator('.table__row', { hasText: 'Kamil Stoch' });
-    const header = page.getByRole('columnheader', { name: 'Data urodzenia' });
+    const header = page.getByRole('columnheader', { name: 'Wiek' });
+    const age = row.locator('[data-birth]');
 
     await expect(header).toBeVisible();
-    await expect(row.locator('.table__cell--date')).toHaveText('1987-05-25');
+    await expect(header).toHaveAttribute('title', 'Wiek na koniec sezonu');
+    // Born 1987-05-25, the season ended on 2026-03-31.
+    await expect(age).toHaveText('38');
+    await expect(age).toHaveAttribute('title', '1987-05-25');
     await page.setViewportSize({ width: 400, height: 700 });
     await expect(header).toBeHidden();
-    await expect(row.locator('.table__cell--date')).toBeHidden();
+    await expect(age).toBeHidden();
+  });
+
+  test('the running season shows the age of today', async ({ page }) => {
+    // Stephan Embacher was born on 2006-01-12.
+    await page.clock.setFixedTime(new Date('2027-01-11T12:00:00'));
+    await page.goto('/pl/2026-2027/standings/');
+
+    const age = page
+      .locator('.table__row', { hasText: 'Stephan Embacher' })
+      .locator('[data-birth]');
+
+    await expect(
+      page.getByRole('columnheader', { name: 'Wiek' }),
+    ).toHaveAttribute('title', 'Wiek dzisiaj');
+    await expect(age).toHaveText('20');
+    await page.clock.setFixedTime(new Date('2027-01-12T12:00:00'));
+    await page.reload();
+    await expect(age).toHaveText('21');
   });
 });

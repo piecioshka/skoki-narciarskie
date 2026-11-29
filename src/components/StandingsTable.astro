@@ -4,6 +4,9 @@ import { nationPath } from '../lib/paths';
 import Avatar from './Avatar.astro';
 import { getAthleteUrl, getNationFlag, getNationName } from '../lib/links';
 import { getBirthDate } from '../lib/people';
+import { getCurrentSeason } from '../lib/seasons';
+import { getAge } from '../lib/time';
+import { getBuildNow } from '../lib/timing';
 import type { Standings } from '../lib/schema';
 
 interface Props {
@@ -13,6 +16,30 @@ interface Props {
 
 const { lang, standings } = Astro.props;
 const dict = t(lang);
+// A running season shows the age of today (the page script keeps it current);
+// a finished one the age at its end, on 31 March.
+const isCurrent = standings.season === getCurrentSeason().id;
+const ageDay = isCurrent
+  ? getBuildNow().toISOString().slice(0, 10)
+  : `${standings.season.slice(5)}-03-31`;
+const ages = standings.rows.map((row) => {
+  const birthDate = getBirthDate(
+    `${row.givenName} ${row.familyName}`,
+    row.fisCompetitorId,
+  );
+
+  return {
+    birthDate,
+    isExact: birthDate !== undefined && birthDate.length > 4,
+    // With only the birth year known the age is one of two numbers.
+    text:
+      birthDate === undefined
+        ? ''
+        : birthDate.length > 4
+          ? String(getAge(birthDate, ageDay))
+          : `~${Number(ageDay.slice(0, 4)) - Number(birthDate)}`,
+  };
+});
 const counts = new Map<string, number>();
 
 for (const row of standings.rows) {
@@ -61,8 +88,12 @@ const nations = [...counts]
         <th class="table__cell" scope="col">
           {dict.country}
         </th>
-        <th class="table__cell table__cell--wide-only" scope="col">
-          {dict.born}
+        <th
+          class="table__cell table__cell--number table__cell--wide-only"
+          scope="col"
+          title={isCurrent ? dict.ageToday : dict.ageAtSeasonEnd}
+        >
+          {dict.age}
         </th>
         <th class="table__cell table__cell--number" scope="col">
           {dict.points}
@@ -70,7 +101,7 @@ const nations = [...counts]
       </tr>
     </thead>
     <tbody>
-      {standings.rows.map((row) => (
+      {standings.rows.map((row, index) => (
         <tr
           class:list={[
             'table__row',
@@ -92,11 +123,15 @@ const nations = [...counts]
               {`${getNationFlag(row.nation)} ${row.nation}`}
             </a>
           </td>
-          <td class="table__cell table__cell--date table__cell--wide-only">
-            {getBirthDate(
-              `${row.givenName} ${row.familyName}`,
-              row.fisCompetitorId,
-            )}
+          <td
+            class:list={[
+              'table__cell table__cell--number table__cell--wide-only',
+              isCurrent && ages[index]?.isExact && 'js-age',
+            ]}
+            data-birth={ages[index]?.birthDate}
+            title={ages[index]?.birthDate}
+          >
+            {ages[index]?.text}
           </td>
           <td class="table__cell table__cell--number table__cell--strong">
             {row.points}

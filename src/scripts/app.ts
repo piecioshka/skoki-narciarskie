@@ -8,7 +8,13 @@ import {
   TIMING_SELECTOR,
   type Slot,
 } from '../lib/timing';
-import { countdown, formatLocal, isSameLocalDay } from '../lib/time';
+import {
+  countdown,
+  formatLocal,
+  getAge,
+  isSameLocalDay,
+  toLocalIsoDate,
+} from '../lib/time';
 import { setupPosterExport } from './poster-export';
 import { setupAlertLog } from './alert-log';
 import { setupLiveFavicon } from './live-favicon';
@@ -391,6 +397,19 @@ function setupSeasonSelects(): void {
   }
 }
 
+/** Ages in the standings follow the calendar, not the day of the build. */
+function showAges(): void {
+  const today = toLocalIsoDate(new Date());
+
+  for (const cell of all('.js-age')) {
+    const birthDate = cell.dataset['birth'];
+
+    if (birthDate) {
+      cell.textContent = String(getAge(birthDate, today));
+    }
+  }
+}
+
 function refresh(): void {
   const now = new Date();
   const lang = getLang();
@@ -483,6 +502,7 @@ function setup(): void {
   });
   setupToc();
   showLocalTimes();
+  showAges();
 
   setupAlertLog();
   setupPersonCard();

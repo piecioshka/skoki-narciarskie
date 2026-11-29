@@ -126,7 +126,7 @@ Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko ty
 
 `npm run standings` pobiera tabelę Pucharu Świata mężczyzn z FIS i zapisuje ją do `src/data/standings/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem: `npm run standings -- 2025-2026`). Uruchom po każdym konkursie i zacommituj wynik. Zanim sezon się zacznie, strona pokazuje końcową tabelę poprzedniego sezonu.
 
-Nad tabelą stoją tagi krajów (`src/scripts/nation-filter.ts`): wciśnięte zostawiają w tabeli tylko zawodników tych krajów, a wybór jest pamiętany w `localStorage` między sezonami. Kolumna z datą urodzenia bierze dane z `getBirthDate` (`src/lib/people.ts`) i znika na wąskim ekranie.
+Nad tabelą stoją tagi krajów (`src/scripts/nation-filter.ts`): wciśnięte zostawiają w tabeli tylko zawodników tych krajów, a wybór jest pamiętany w `localStorage` między sezonami. Kolumna "Wiek" liczy lata z daty urodzenia (`getBirthDate` w `src/lib/people.ts`): w trwającym sezonie na dziś (skrypt strony przelicza je w przeglądarce), w zakończonym na 31 marca, czyli koniec sezonu. Gdy znany jest tylko rok urodzenia, wiek ma znak `~`. Data urodzenia jest w podpowiedzi komórki i w dymku, a kolumna znika na wąskim ekranie.
 
 ## Puchar Narodów
 

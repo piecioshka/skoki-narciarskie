@@ -157,7 +157,7 @@ test.describe('standings', () => {
       'Miejsce',
       'Zawodnik',
       'Kraj',
-      'Data urodzenia',
+      'Wiek',
       'Punkty',
     ]);
   });

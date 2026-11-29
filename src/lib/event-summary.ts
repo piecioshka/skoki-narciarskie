@@ -1,6 +1,7 @@
 // Everything the summary page of a finished event shows, worked out from the
 // full results of its competitions. Pure data: the page adds the wording.
 import { toLooseKey, toPersonKey } from './people';
+import { getAge } from './time';
 import type {
   Competition,
   CompetitionResults,
@@ -406,12 +407,6 @@ export function droppedMarks(marks: readonly number[]): number[] {
   return marks.length < 3 ? [] : [highest, lowest];
 }
 
-function ageOn(birthDate: string, date: string): number {
-  const years = Number(date.slice(0, 4)) - Number(birthDate.slice(0, 4));
-
-  return date.slice(5) < birthDate.slice(5) ? years - 1 : years;
-}
-
 function scorersOf(entries: Entry[]): AgedScorer[] {
   return entries.flatMap((entry) =>
     (entry.results.athletes ?? []).flatMap((athlete) =>
@@ -425,7 +420,7 @@ function scorersOf(entries: Entry[]): AgedScorer[] {
               nation: athlete.nation,
               rank: athlete.rank,
               birthDate: athlete.birthDate,
-              age: ageOn(athlete.birthDate, entry.competition.date),
+              age: getAge(athlete.birthDate, entry.competition.date),
             },
           ]
         : [],

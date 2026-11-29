@@ -101,3 +101,15 @@ export function countdown(now: Date, target: Date): Countdown {
     seconds: total % 60,
   };
 }
+
+/** Full years between a birth date and a day, both as ISO dates. */
+export function getAge(birthDate: string, on: string): number {
+  const years = Number(on.slice(0, 4)) - Number(birthDate.slice(0, 4));
+
+  return on.slice(5, 10) < birthDate.slice(5, 10) ? years - 1 : years;
+}
+
+/** The day of an instant in the local time zone, as an ISO date. */
+export function toLocalIsoDate(instant: Date): string {
+  return `${instant.getFullYear()}-${pad(instant.getMonth() + 1)}-${pad(instant.getDate())}`;
+}

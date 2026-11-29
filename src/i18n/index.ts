@@ -127,6 +127,10 @@ interface Dictionary {
   bestOverallRank: string;
   worldCupPoints: string;
   born: string;
+  age: string;
+  /** Explains the age column of a finished season. */
+  ageAtSeasonEnd: string;
+  ageToday: string;
   club: string;
   competitionWinsNote: () => string;
   trophies: string;
@@ -387,6 +391,9 @@ const pl: Dictionary = {
   bestOverallRank: 'Najlepsze miejsce w PŚ',
   worldCupPoints: 'Punkty PŚ',
   born: 'Data urodzenia',
+  age: 'Wiek',
+  ageAtSeasonEnd: 'Wiek na koniec sezonu',
+  ageToday: 'Wiek dzisiaj',
   club: 'Klub',
   competitionWinsNote: () =>
     'Zwycięstwa i podia to konkursy indywidualne Pucharu Świata w całej karierze, według FIS.',
@@ -692,6 +699,9 @@ const en: Dictionary = {
   bestOverallRank: 'Best overall rank',
   worldCupPoints: 'World Cup points',
   born: 'Born',
+  age: 'Age',
+  ageAtSeasonEnd: 'Age at the end of the season',
+  ageToday: 'Age today',
   club: 'Club',
   competitionWinsNote: () =>
     'Wins and podiums are individual World Cup competitions over the whole career, as counted by FIS.',

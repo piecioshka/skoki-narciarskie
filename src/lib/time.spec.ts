@@ -3,7 +3,9 @@ import {
   addDays,
   countdown,
   formatInZone,
+  getAge,
   isSameLocalDay,
+  toLocalIsoDate,
   weekdayIndex,
   zonedTimeToUtc,
 } from './time';
@@ -90,5 +92,22 @@ describe('isSameLocalDay', () => {
 
     expect(isSameLocalDay(morning, evening)).toBe(true);
     expect(isSameLocalDay(evening, nextDay)).toBe(false);
+  });
+});
+
+describe('getAge', () => {
+  it('counts full years', () => {
+    expect(getAge('1987-05-25', '2026-11-29')).toBe(39);
+  });
+
+  it('turns a year older on the birthday, not before', () => {
+    expect(getAge('2006-01-12', '2027-01-11')).toBe(20);
+    expect(getAge('2006-01-12', '2027-01-12')).toBe(21);
+  });
+});
+
+describe('toLocalIsoDate', () => {
+  it('pads the month and the day', () => {
+    expect(toLocalIsoDate(new Date(2027, 0, 5, 12))).toBe('2027-01-05');
   });
 });
