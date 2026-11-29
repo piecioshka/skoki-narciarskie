@@ -293,6 +293,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-10-03_FIS_SGP_2017_Klingenthal_An%C5%BEe_Semeni%C4%8D_005.jpg"
   },
+  "apoloniusz tajner": {
+    "file": "apoloniusz-tajner.jpg",
+    "author": "Ja Fryta from Strzegom",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apoloniusz_Tajner_2009.jpg"
+  },
   "arthur pauli": {
     "file": "arthur-pauli.jpg",
     "author": "Miho NL",
@@ -1343,6 +1349,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kacper_Juroszek_-_Hinzenbach_2022.jpg"
   },
+  "kacper skrobot": {
+    "file": "kacper-skrobot.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kacper_Skrobot_2011.JPG"
+  },
   "kacper tomasiak": {
     "file": "kacper-tomasiak.jpg",
     "author": "Pawelstanczyk2301",
@@ -1372,6 +1384,12 @@
     "author": "Marcin Chady",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalle_Keituri.JPG"
+  },
+  "kamil skrobot": {
+    "file": "kamil-skrobot.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2008_Zakopane_-_Kamil_Skrobot.jpg"
   },
   "kamil stoch": {
     "file": "kamil-stoch.jpg",
@@ -1817,6 +1835,12 @@
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matti_Nyk%C3%A4nen_2014-01-30_001_(cropped).jpg"
   },
+  "max bolkart": {
+    "file": "max-bolkart.jpg",
+    "author": "Willy Pragher",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neustadt-_Deutsche_Skimeisterschaften_Nordische_Kombination;_Meister_am_Start;_%2243%22_Max_Bolkart;_Oberstdorf_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._039796a.jpeg"
+  },
   "max unglaube": {
     "file": "max-unglaube.png",
     "author": "FIS",
@@ -2002,6 +2026,12 @@
     "author": "Lutz H",
     "license": "CC BY 2.0 de",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ond%C5%99ej_Vacul%C3%ADk.JPG"
+  },
+  "paolo bernardi": {
+    "file": "paolo-bernardi.jpg",
+    "author": "Manuguf",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paolo_Bernardi_2012.JPG"
   },
   "pascal bodmer": {
     "file": "pascal-bodmer.jpg",
@@ -2812,6 +2842,12 @@
     "author": "Tadeusz Mieczyński",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Werner_Schuster_Oslo_2011.jpg"
+  },
+  "willi purstl": {
+    "file": "willi-purstl.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willi_P%C3%BCrstl_1976.jpg"
   },
   "william rhoads": {
     "file": "william-rhoads.jpg",
