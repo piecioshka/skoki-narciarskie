@@ -327,3 +327,82 @@ export const coachesSchema = z.record(
     }),
   ),
 );
+
+// Full results of one competition, parsed from the FIS result PDFs by
+// `npm run results` (src/lib/fis-results.ts describes the fields).
+const resultJumpSchema = z.object({
+  round: z.number().int().positive(),
+  speed: z.number(),
+  distance: z.number(),
+  marks: z.array(z.number()).length(5),
+  judgePoints: z.number(),
+  gate: z.number().int(),
+  gatePoints: z.number(),
+  wind: z.number(),
+  windPoints: z.number(),
+  points: z.number(),
+  rank: z.number().int().positive().optional(),
+});
+
+const resultAthleteSchema = z.object({
+  rank: z.number().int().positive().nullable(),
+  bib: z.number().int().positive(),
+  givenName: z.string().min(1),
+  familyName: z.string().min(1),
+  nation: z.string().regex(/^[A-Z]{3}$/),
+  club: z.string().min(1).optional(),
+  birthDate: isoDate.optional(),
+  jumps: z.array(resultJumpSchema),
+  total: z.number(),
+  status: z.enum(['ranked', 'disqualified', 'not-started']),
+  advanced: z.boolean(),
+  note: z.string().optional(),
+});
+
+const resultTeamSchema = z.object({
+  rank: z.number().int().positive(),
+  bib: z.number().int().positive(),
+  nation: z.string().regex(/^[A-Z]{3}$/),
+  total: z.number(),
+  advanced: z.boolean(),
+  members: z.array(
+    z.object({
+      givenName: z.string().min(1),
+      familyName: z.string().min(1),
+      gender: z.enum(['F', 'M']).optional(),
+      jumps: z.array(resultJumpSchema),
+    }),
+  ),
+});
+
+const standingRowSchema = z.object({
+  rank: z.number().int().positive(),
+  name: z.string().min(1).optional(),
+  nation: z.string().regex(/^[A-Z]{3}$/),
+  points: z.number().int().nonnegative(),
+});
+
+export const competitionResultsSchema = z.object({
+  fisRaceId: z.number().int().positive(),
+  // The PDF the results come from; a new address means a corrected file.
+  sourceUrl: z.url(),
+  judges: z.array(
+    z.object({
+      name: z.string().min(1),
+      nation: z.string().regex(/^[A-Z]{3}$/),
+    }),
+  ),
+  // Individual competitions and qualifications.
+  athletes: z.array(resultAthleteSchema).optional(),
+  // Team, super team and mixed team competitions.
+  teams: z.array(resultTeamSchema).optional(),
+  // Overall World Cup and Nations Cup after this competition.
+  cupStanding: z.array(standingRowSchema).optional(),
+  nationsStanding: z.array(standingRowSchema).optional(),
+});
+
+export type CompetitionResults = z.infer<typeof competitionResultsSchema>;
+export type ResultAthlete = z.infer<typeof resultAthleteSchema>;
+export type ResultTeam = z.infer<typeof resultTeamSchema>;
+export type ResultJump = z.infer<typeof resultJumpSchema>;
+export type StandingRow = z.infer<typeof standingRowSchema>;

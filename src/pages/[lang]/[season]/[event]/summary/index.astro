@@ -1,0 +1,511 @@
+---
+import { Image } from 'astro:assets';
+import Avatar from '../../../../../components/Avatar.astro';
+import EventHillPhoto from '../../../../../components/EventHillPhoto.astro';
+import Icon from '../../../../../components/Icon.astro';
+import { getCountryName, LANGUAGES, t, type Lang } from '../../../../../i18n';
+import { summary as summaryTexts } from '../../../../../i18n/summary';
+import Layout from '../../../../../layouts/Layout.astro';
+import {
+  buildEventSummary,
+  hasEventSummary,
+  type CompetitionRef,
+  type StandingChange,
+} from '../../../../../lib/event-summary';
+import {
+  getFisEventUrl,
+  getFlag,
+  getNationFlag,
+  getNationName,
+} from '../../../../../lib/links';
+import { eventPath, nationPath } from '../../../../../lib/paths';
+import { getAvatar, toPersonKey } from '../../../../../lib/people';
+import { buildPersonCards } from '../../../../../lib/person-cards';
+import { getResults } from '../../../../../lib/results';
+import type { Season, SeasonEvent } from '../../../../../lib/schema';
+import { getEventRange } from '../../../../../lib/schedule';
+import { formatSeasonLabel, getSeasons } from '../../../../../lib/seasons';
+import { getStandings } from '../../../../../lib/standings';
+
+export function getStaticPaths() {
+  return LANGUAGES.flatMap((lang) =>
+    getSeasons().flatMap((season) =>
+      season.events
+        .filter((event) => hasEventSummary(event, getResults))
+        .map((event) => ({
+          params: { lang, season: season.id, event: event.slug },
+          props: { lang, season, event },
+        })),
+    ),
+  );
+}
+
+interface Props {
+  lang: Lang;
+  season: Season;
+  event: SeasonEvent;
+}
+
+const HOME_NATION = 'POL';
+const CUP_ROWS = 10;
+
+const { lang, season, event } = Astro.props;
+const dict = t(lang);
+const text = summaryTexts[lang];
+const seasons = getSeasons();
+const previousSeason = seasons[seasons.indexOf(season) + 1];
+const fallbackStanding = previousSeason
+  ? getStandings(previousSeason.id)?.rows.map((row) => ({
+      rank: row.rank,
+      name: `${row.givenName} ${row.familyName}`,
+      nation: row.nation,
+      points: row.points,
+    }))
+  : undefined;
+const data = buildEventSummary(season, event, getResults, {
+  homeNation: HOME_NATION,
+  ...(fallbackStanding ? { fallbackStanding } : {}),
+});
+const cards = buildPersonCards(lang);
+// FIS prints names in plain ASCII; the site knows many with diacritics.
+const display = (name: string): string =>
+  cards.get(toPersonKey(name))?.name ?? name;
+const range = getEventRange(event);
+const country = getCountryName(lang, event.countryCode);
+const eventName = `${event.city} ${formatSeasonLabel(season.id)}`;
+const points = (value: number): string =>
+  value.toFixed(1).replace('.', lang === 'pl' ? ',' : '.');
+const metres = (values: number[]): string =>
+  values.map((value) => `${points(value)} m`).join(' / ');
+const competitionLabel = (ref: CompetitionRef): string =>
+  `${dict.kinds[ref.kind]}, ${ref.date}`;
+const flag = (nation: string): string => getNationFlag(nation);
+const movement = (row: StandingChange): string => {
+  if (row.previousRank === null) {
+    return text.newRow;
+  }
+
+  const places = row.previousRank - row.rank;
+
+  return places === 0
+    ? text.noChange
+    : places > 0
+      ? text.up(places)
+      : text.down(-places);
+};
+const movementClass = (row: StandingChange): string =>
+  row.previousRank === null || row.previousRank === row.rank
+    ? 'move'
+    : row.previousRank > row.rank
+      ? 'move move--up'
+      : 'move move--down';
+const winnerPhoto = (name: string | undefined) =>
+  name ? getAvatar(name) : undefined;
+const flops = [...data.flops, ...data.disqualified];
+---
+
+<Layout
+  lang={lang}
+  title={text.title(eventName)}
+  description={text.lead(eventName)}
+  route={{ name: 'event-summary', seasonId: season.id, slug: event.slug }}
+>
+  <a class="link back-link" href={eventPath(lang, season.id, event.slug)}>
+    <Icon name="arrow-left" />
+    {text.backToEvent}
+  </a>
+
+  <header class="event-header summary-header">
+    <div class="summary-header__text">
+      <h2 class="event-header__title">
+        <span role="img" aria-label={country}>
+          {getFlag(event.countryCode)}
+        </span>
+        {text.title(event.city)}
+      </h2>
+      <p class="event-header__meta">
+        {[country, `${range.start} - ${range.end}`].join(' · ')}
+      </p>
+      <p class="event-header__meta">{text.lead(eventName)}</p>
+    </div>
+    <EventHillPhoto event={event} class="summary-header__photo" />
+  </header>
+
+  <section class="section" aria-labelledby="winners-title">
+    <h3 class="section__title" id="winners-title">
+      {text.winners}
+    </h3>
+    <div class="summary-grid">
+      {data.competitions.map((competition) => {
+        const [winner] = competition.podium;
+        const photo = winnerPhoto(winner?.name);
+
+        return (
+          <article class="summary-card" data-race={competition.fisRaceId}>
+            <h4 class="summary-card__title">{competitionLabel(competition)}</h4>
+            <div class="summary-card__body">
+              {photo && (
+                <Image
+                  class="summary-card__photo"
+                  src={photo}
+                  width={Math.min(240, photo.width)}
+                  alt={winner?.name ? display(winner.name) : ''}
+                />
+              )}
+              <ol class="summary-podium">
+                {competition.podium.map((place) => (
+                  <li class="summary-podium__place">
+                    <span class="podium__rank">{place.rank}.</span>
+                    <span class="summary-podium__who">
+                      <span class="person">
+                        {place.name && <Avatar name={place.name} />}
+                        <span class="summary-podium__name">
+                          {`${flag(place.nation)} ${place.name ? display(place.name) : getNationName(lang, place.nation)}`.trim()}
+                        </span>
+                      </span>
+                      <span class="summary-podium__detail">
+                        {[
+                          `${points(place.total)} ${text.pointsShort}`,
+                          place.distances.length > 0
+                            ? metres(place.distances)
+                            : place.members.map(display).join(', '),
+                        ].join(' · ')}
+                      </span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            {competition.margin !== null && (
+              <p class="note">{text.margin(points(competition.margin))}</p>
+            )}
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  {data.home.length > 0 && (
+    <section class="section" aria-labelledby="home-title">
+      <h3 class="section__title" id="home-title">
+        {`${flag(HOME_NATION)} ${text.home}`}
+      </h3>
+      <div class="summary-grid">
+        {data.home.map((competition) => (
+          <article class="summary-card" data-home={competition.fisRaceId}>
+            <h4 class="summary-card__title">{competitionLabel(competition)}</h4>
+            {competition.team && (
+              <p class="summary-card__lead">
+                {`${text.teamPlace(competition.team.rank)} · ${points(competition.team.total)} ${text.pointsShort}`}
+                <span class="summary-podium__detail">
+                  {competition.team.members.map(display).join(', ')}
+                </span>
+              </p>
+            )}
+            {competition.athletes.length > 0 && (
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th class="table__cell table__cell--number" scope="col">
+                        {text.place}
+                      </th>
+                      <th class="table__cell" scope="col">
+                        {dict.athlete}
+                      </th>
+                      <th class="table__cell" scope="col">
+                        {text.distances}
+                      </th>
+                      <th class="table__cell table__cell--number" scope="col">
+                        {text.total}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {competition.athletes.map((athlete) => (
+                      <tr class="table__row">
+                        <td class="table__cell table__cell--number">
+                          {athlete.status === 'disqualified'
+                            ? text.disqualifiedShort
+                            : athlete.status === 'not-started'
+                              ? text.notStartedShort
+                              : athlete.rank}
+                        </td>
+                        <td class="table__cell">
+                          <span class="person">
+                            <Avatar name={athlete.name} />
+                            <span>
+                              {display(athlete.name)}
+                              {competition.kind === 'qualification' &&
+                                athlete.status === 'ranked' &&
+                                !athlete.advanced && (
+                                  <span class="summary-podium__detail">
+                                    {text.noAdvance}
+                                  </span>
+                                )}
+                            </span>
+                          </span>
+                        </td>
+                        <td class="table__cell">{metres(athlete.distances)}</td>
+                        <td class="table__cell table__cell--number table__cell--strong">
+                          {athlete.status === 'ranked'
+                            ? points(athlete.total)
+                            : ''}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {[
+    {
+      id: 'cup',
+      title: text.cup,
+      note: text.cupNote,
+      rows: data.cup.slice(0, CUP_ROWS),
+    },
+    { id: 'nations-cup', title: text.nationsCup, note: '', rows: data.nations },
+  ]
+    .filter((table) => table.rows.length > 0)
+    .map((table) => (
+      <section class="section" aria-labelledby={`${table.id}-title`}>
+        <h3 class="section__title" id={`${table.id}-title`}>
+          {table.title}
+        </h3>
+        <div class="table-wrap" data-standing={table.id}>
+          <table class="table">
+            <thead>
+              <tr>
+                <th class="table__cell table__cell--number" scope="col">
+                  {dict.rank}
+                </th>
+                <th class="table__cell" scope="col">
+                  {table.id === 'cup' ? dict.athlete : dict.country}
+                </th>
+                <th class="table__cell" scope="col">
+                  {text.change}
+                </th>
+                <th class="table__cell table__cell--number" scope="col">
+                  {text.gained}
+                </th>
+                <th class="table__cell table__cell--number" scope="col">
+                  {dict.points}
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {table.rows.map((row) => (
+                <tr
+                  class:list={[
+                    'table__row',
+                    row.nation === HOME_NATION && 'table__row--home',
+                  ]}
+                >
+                  <td class="table__cell table__cell--number">{row.rank}</td>
+                  <td class="table__cell">
+                    {row.name ? (
+                      <span class="person">
+                        <Avatar name={row.name} />
+                        {`${flag(row.nation)} ${display(row.name)}`}
+                      </span>
+                    ) : (
+                      <a
+                        class="table__link"
+                        href={nationPath(lang, row.nation)}
+                      >
+                        {`${flag(row.nation)} ${getNationName(lang, row.nation)}`.trim()}
+                      </a>
+                    )}
+                  </td>
+                  <td class="table__cell">
+                    <span class={movementClass(row)}>{movement(row)}</span>
+                  </td>
+                  <td class="table__cell table__cell--number">
+                    {row.gained > 0 ? `+${row.gained}` : row.gained}
+                  </td>
+                  <td class="table__cell table__cell--number table__cell--strong">
+                    {row.points}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {table.note && <p class="note">{table.note}</p>}
+      </section>
+    ))}
+
+  <section class="section" aria-labelledby="flops-title">
+    <h3 class="section__title" id="flops-title">
+      {text.flops}
+    </h3>
+    {flops.length > 0 ? (
+      <ul class="summary-list" data-list="flops">
+        {flops.map((flop) => (
+          <li class="summary-list__item">
+            <span class="person">
+              <Avatar name={flop.name} />
+              <span>
+                <strong>{`${flag(flop.nation)} ${display(flop.name)}`}</strong>
+                {`: ${text.flop[flop.type]({
+                  ...flop,
+                  note: flop.note && (text.reasons[flop.note] ?? flop.note),
+                })}`}
+                <span class="summary-podium__detail">
+                  {[
+                    competitionLabel(flop),
+                    flop.overallRank === undefined
+                      ? ''
+                      : text.overallRank(flop.overallRank),
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </span>
+              </span>
+            </span>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="note">{text.noFlops}</p>
+    )}
+    <p class="note">{text.flopsNote}</p>
+  </section>
+
+  {data.bestMarks.length > 0 && (
+    <section class="section" aria-labelledby="marks-title">
+      <h3 class="section__title" id="marks-title">
+        {text.bestMarks}
+      </h3>
+      <div class="table-wrap table-wrap--scroll" data-list="marks">
+        <table class="table">
+          <thead>
+            <tr>
+              <th class="table__cell" scope="col">
+                {dict.athlete}
+              </th>
+              <th class="table__cell" scope="col">
+                {text.distances}
+              </th>
+              <th class="table__cell" scope="col">
+                {text.marks}
+              </th>
+              <th class="table__cell table__cell--number" scope="col">
+                {text.markSum}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {data.bestMarks.map((jump) => (
+              <tr class="table__row">
+                <td class="table__cell">
+                  <span class="person">
+                    <Avatar name={jump.name} />
+                    <span>
+                      {`${flag(jump.nation)} ${display(jump.name)}`}
+                      <span class="summary-podium__detail">
+                        {`${competitionLabel(jump)}, ${text.round(jump.round)}`}
+                      </span>
+                    </span>
+                  </span>
+                </td>
+                <td class="table__cell">{metres([jump.distance])}</td>
+                <td class="table__cell table__cell--date">
+                  {jump.marks.map(points).join('  ')}
+                </td>
+                <td class="table__cell table__cell--number table__cell--strong">
+                  {points(jump.judgePoints)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">{text.bestMarksNote}</p>
+    </section>
+  )}
+
+  <section class="section" aria-labelledby="facts-title">
+    <h3 class="section__title" id="facts-title">
+      {text.facts}
+    </h3>
+    <div class="summary-grid">
+      {data.longestJumps.length > 0 && (
+        <article class="summary-card">
+          <h4 class="summary-card__title">{text.longestJump}</h4>
+          <ol class="summary-list">
+            {data.longestJumps.map((jump) => (
+              <li class="summary-list__item">
+                <strong>{metres([jump.distance])}</strong>
+                {` ${flag(jump.nation)} ${display(jump.name)}`}
+                <span class="summary-podium__detail">
+                  {`${competitionLabel(jump)}, ${text.round(jump.round)}`}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </article>
+      )}
+      {data.climbs.length > 0 && (
+        <article class="summary-card">
+          <h4 class="summary-card__title">{text.biggestClimb}</h4>
+          <ol class="summary-list">
+            {data.climbs.map((climb) => (
+              <li class="summary-list__item">
+                <strong>{`▲ ${climb.firstRoundRank - climb.rank}`}</strong>
+                {` ${flag(climb.nation)} ${display(climb.name)}`}
+                <span class="summary-podium__detail">
+                  {`${text.climb(climb.firstRoundRank, climb.rank)} · ${competitionLabel(climb)}`}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </article>
+      )}
+      <article class="summary-card">
+        <h4 class="summary-card__title">{dict.athletes}</h4>
+        <dl class="summary-facts">
+          {[
+            { label: text.youngest, scorer: data.youngest },
+            { label: text.oldest, scorer: data.oldest },
+          ].map(
+            ({ label, scorer }) =>
+              scorer && (
+                <div class="summary-facts__row">
+                  <dt class="summary-facts__label">{label}</dt>
+                  <dd class="summary-facts__value">
+                    {`${flag(scorer.nation)} ${display(scorer.name)}`}
+                    <span class="summary-podium__detail">
+                      {`${text.scorer(scorer.age, scorer.rank)} · ${competitionLabel(scorer)}`}
+                    </span>
+                  </dd>
+                </div>
+              ),
+          )}
+          <div class="summary-facts__row">
+            <dt class="summary-facts__label">{text.disqualifications}</dt>
+            <dd class="summary-facts__value">{data.disqualified.length}</dd>
+          </div>
+          <div class="summary-facts__row">
+            <dt class="summary-facts__label">{text.perfectMarks}</dt>
+            <dd class="summary-facts__value">{data.perfectMarks}</dd>
+          </div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <p class="note">
+    <a class="link" href={getFisEventUrl(season, event)}>
+      {text.source}
+    </a>
+    {` · ${text.photosNote}`}
+  </p>
+</Layout>

@@ -1,0 +1,1512 @@
+{
+  "fisRaceId": 7794,
+  "sourceUrl": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ebccc7ab-e61a-4f8f-b7b3-d2258aa7355f.pdf",
+  "judges": [
+    {
+      "name": "Tomasz Galica",
+      "nation": "POL"
+    },
+    {
+      "name": "Anze Sinkovec",
+      "nation": "SLO"
+    },
+    {
+      "name": "Christian Keller",
+      "nation": "GER"
+    },
+    {
+      "name": "Tom Norman",
+      "nation": "NOR"
+    },
+    {
+      "name": "Thomas Kuglitsch",
+      "nation": "AUT"
+    }
+  ],
+  "teams": [
+    {
+      "rank": 1,
+      "bib": 9,
+      "nation": "NOR",
+      "total": 1012.4,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Gyda Westvold",
+          "familyName": "Hansen",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.8,
+              "distance": 141,
+              "marks": [15, 15.5, 15.5, 15.5, 15.5],
+              "judgePoints": 46.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.72,
+              "windPoints": -7.1,
+              "points": 131.8,
+              "rank": 1
+            },
+            {
+              "round": 2,
+              "speed": 91.8,
+              "distance": 126,
+              "marks": [17.5, 17.5, 17, 16.5, 17.5],
+              "judgePoints": 52,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": -0.03,
+              "windPoints": 0.4,
+              "points": 117.8,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "givenName": "Kristoffer Eriksen",
+          "familyName": "Sundal",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.5,
+              "distance": 135.5,
+              "marks": [18.5, 18.5, 18.5, 18, 18.5],
+              "judgePoints": 55.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.02,
+              "windPoints": -10.1,
+              "points": 127.9,
+              "rank": 1
+            },
+            {
+              "round": 2,
+              "speed": 88.3,
+              "distance": 140.5,
+              "marks": [19, 19, 19, 19, 19],
+              "judgePoints": 57,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 1.02,
+              "windPoints": -10.1,
+              "points": 150.3,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "givenName": "Eirin Maria",
+          "familyName": "Kvandal",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 89.4,
+              "distance": 114.5,
+              "marks": [15.5, 16, 15, 15, 15],
+              "judgePoints": 45.5,
+              "gate": 9,
+              "gatePoints": 6,
+              "wind": 0.4,
+              "windPoints": -4,
+              "points": 92.2,
+              "rank": 4
+            },
+            {
+              "round": 2,
+              "speed": 89.5,
+              "distance": 128,
+              "marks": [16, 16, 16.5, 15.5, 16],
+              "judgePoints": 48,
+              "gate": 9,
+              "gatePoints": 6,
+              "wind": 1.09,
+              "windPoints": -10.8,
+              "points": 112.2,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "givenName": "Marius",
+          "familyName": "Lindvik",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.3,
+              "distance": 140,
+              "marks": [18.5, 19, 18.5, 18.5, 18.5],
+              "judgePoints": 55.5,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.97,
+              "windPoints": -9.6,
+              "points": 130.6,
+              "rank": 1
+            },
+            {
+              "round": 2,
+              "speed": 87.6,
+              "distance": 136,
+              "marks": [18.5, 19, 19, 19, 18.5],
+              "judgePoints": 56.5,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 0.22,
+              "windPoints": -2.2,
+              "points": 149.6,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "bib": 12,
+      "nation": "JPN",
+      "total": 951.3,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Yuki",
+          "familyName": "Ito",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.7,
+              "distance": 132,
+              "marks": [18, 18, 17.5, 18, 18.5],
+              "judgePoints": 54,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.12,
+              "windPoints": -11.1,
+              "points": 119.1,
+              "rank": 2
+            },
+            {
+              "round": 2,
+              "speed": 91.6,
+              "distance": 122,
+              "marks": [17.5, 17.5, 18, 18, 17.5],
+              "judgePoints": 53,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": -0.6,
+              "windPoints": 8.9,
+              "points": 120.1,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "givenName": "Ryoyu",
+          "familyName": "Kobayashi",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.3,
+              "distance": 127.5,
+              "marks": [18, 18, 18, 18, 18],
+              "judgePoints": 54,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 0.96,
+              "windPoints": -9.5,
+              "points": 112.6,
+              "rank": 4
+            },
+            {
+              "round": 2,
+              "speed": 88.8,
+              "distance": 137.5,
+              "marks": [19, 19, 18.5, 19, 19],
+              "judgePoints": 57,
+              "gate": 6,
+              "gatePoints": 6,
+              "wind": 0.9,
+              "windPoints": -8.9,
+              "points": 140.2,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "givenName": "Nozomi",
+          "familyName": "Maruyama",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.3,
+              "distance": 124,
+              "marks": [16, 16, 15.5, 16, 16],
+              "judgePoints": 48,
+              "gate": 10,
+              "gatePoints": 6,
+              "wind": 0.94,
+              "windPoints": -9.3,
+              "points": 106.5,
+              "rank": 1
+            },
+            {
+              "round": 2,
+              "speed": 90.8,
+              "distance": 125.5,
+              "marks": [16.5, 16, 15.5, 16, 16],
+              "judgePoints": 48,
+              "gate": 11,
+              "gatePoints": 6,
+              "wind": 1.49,
+              "windPoints": -14.8,
+              "points": 103.7,
+              "rank": 4
+            }
+          ]
+        },
+        {
+          "givenName": "Ren",
+          "familyName": "Nikaido",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 89.1,
+              "distance": 127.5,
+              "marks": [18.5, 18.5, 18, 18, 18],
+              "judgePoints": 54.5,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.79,
+              "windPoints": -7.8,
+              "points": 108.9,
+              "rank": 3
+            },
+            {
+              "round": 2,
+              "speed": 88.3,
+              "distance": 135.5,
+              "marks": [18.5, 18.5, 18.5, 19, 18.5],
+              "judgePoints": 55.5,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 0.98,
+              "windPoints": -9.7,
+              "points": 140.2,
+              "rank": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "bib": 10,
+      "nation": "AUT",
+      "total": 893.5,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Lisa",
+          "familyName": "Fettner",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.8,
+              "distance": 125.5,
+              "marks": [17.5, 15.5, 16.5, 16.5, 17],
+              "judgePoints": 50,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.26,
+              "windPoints": -12.5,
+              "points": 102,
+              "rank": 5
+            },
+            {
+              "round": 2,
+              "speed": 91.2,
+              "distance": 112.5,
+              "marks": [16.5, 16.5, 15.5, 16, 17],
+              "judgePoints": 49,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": -0.29,
+              "windPoints": 4.3,
+              "points": 94.4,
+              "rank": 7
+            }
+          ]
+        },
+        {
+          "givenName": "Raffael",
+          "familyName": "Zimmermann",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.2,
+              "distance": 133.5,
+              "marks": [18, 18.5, 16.5, 18, 18.5],
+              "judgePoints": 54.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.32,
+              "windPoints": -13.1,
+              "points": 120.3,
+              "rank": 2
+            },
+            {
+              "round": 2,
+              "speed": 88.7,
+              "distance": 138,
+              "marks": [18.5, 18.5, 18.5, 16.5, 19],
+              "judgePoints": 55.5,
+              "gate": 6,
+              "gatePoints": 6,
+              "wind": 1.11,
+              "windPoints": -11,
+              "points": 137.5,
+              "rank": 3
+            }
+          ]
+        },
+        {
+          "givenName": "Julia",
+          "familyName": "Muehlbacher",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.4,
+              "distance": 105.5,
+              "marks": [16, 16.5, 16, 17, 16.5],
+              "judgePoints": 49,
+              "gate": 10,
+              "gatePoints": 6,
+              "wind": 1.04,
+              "windPoints": -10.3,
+              "points": 73.2,
+              "rank": 9
+            },
+            {
+              "round": 2,
+              "speed": 90.9,
+              "distance": 117,
+              "marks": [17, 17, 17, 17, 17],
+              "judgePoints": 51,
+              "gate": 11,
+              "gatePoints": 6,
+              "wind": 1.47,
+              "windPoints": -14.6,
+              "points": 91.6,
+              "rank": 6
+            }
+          ]
+        },
+        {
+          "givenName": "Jan",
+          "familyName": "Hoerl",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.8,
+              "distance": 136,
+              "marks": [19, 18.5, 19, 19, 19],
+              "judgePoints": 57,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.8,
+              "windPoints": -7.9,
+              "points": 126.6,
+              "rank": 2
+            },
+            {
+              "round": 2,
+              "speed": 88.4,
+              "distance": 140.5,
+              "marks": [19, 19, 19, 18.5, 19],
+              "judgePoints": 57,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 1.26,
+              "windPoints": -12.5,
+              "points": 147.9,
+              "rank": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "bib": 11,
+      "nation": "SLO",
+      "total": 881.3,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Nika",
+          "familyName": "Prevc",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.3,
+              "distance": 127.5,
+              "marks": [17, 16.5, 17, 15.5, 16.5],
+              "judgePoints": 50,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.06,
+              "windPoints": -10.5,
+              "points": 107.6,
+              "rank": 4
+            },
+            {
+              "round": 2,
+              "speed": 91,
+              "distance": 113.5,
+              "marks": [17, 17.5, 17, 16.5, 16.5],
+              "judgePoints": 50.5,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": -0.21,
+              "windPoints": 3.1,
+              "points": 96.5,
+              "rank": 6
+            }
+          ]
+        },
+        {
+          "givenName": "Timi",
+          "familyName": "Zajc",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.2,
+              "distance": 129,
+              "marks": [18, 18, 18, 18, 18],
+              "judgePoints": 54,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.2,
+              "windPoints": -11.9,
+              "points": 112.9,
+              "rank": 3
+            },
+            {
+              "round": 2,
+              "speed": 89.2,
+              "distance": 129,
+              "marks": [18.5, 18.5, 18, 18.5, 18.5],
+              "judgePoints": 55.5,
+              "gate": 7,
+              "gatePoints": 0,
+              "wind": 0.19,
+              "windPoints": -1.9,
+              "points": 124.4,
+              "rank": 4
+            }
+          ]
+        },
+        {
+          "givenName": "Nika",
+          "familyName": "Vodan",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.1,
+              "distance": 112.5,
+              "marks": [16, 16, 15, 16, 16],
+              "judgePoints": 48,
+              "gate": 10,
+              "gatePoints": 6,
+              "wind": 0.91,
+              "windPoints": -9,
+              "points": 86.1,
+              "rank": 7
+            },
+            {
+              "round": 2,
+              "speed": 91.3,
+              "distance": 132.5,
+              "marks": [16.5, 16, 16.5, 15.5, 16.5],
+              "judgePoints": 49,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 0.88,
+              "windPoints": -8.7,
+              "points": 117.4,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "givenName": "Domen",
+          "familyName": "Prevc",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.6,
+              "distance": 125.5,
+              "marks": [17, 17, 17.5, 17, 18],
+              "judgePoints": 51.5,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.86,
+              "windPoints": -8.5,
+              "points": 101.6,
+              "rank": 8
+            },
+            {
+              "round": 2,
+              "speed": 88.1,
+              "distance": 133,
+              "marks": [18.5, 18, 18, 18.5, 18.5],
+              "judgePoints": 55,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 1.02,
+              "windPoints": -10.1,
+              "points": 134.8,
+              "rank": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "bib": 8,
+      "nation": "GER",
+      "total": 821.7,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Agnes",
+          "familyName": "Reisch",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 91.6,
+              "distance": 123,
+              "marks": [17.5, 17.5, 18, 17.5, 17.5],
+              "judgePoints": 52.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.33,
+              "windPoints": -3.3,
+              "points": 109.2,
+              "rank": 3
+            },
+            {
+              "round": 2,
+              "speed": 92.4,
+              "distance": 115.5,
+              "marks": [17, 17, 17, 16.5, 17],
+              "judgePoints": 51,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": -0.31,
+              "windPoints": 4.6,
+              "points": 102.1,
+              "rank": 4
+            }
+          ]
+        },
+        {
+          "givenName": "Philipp",
+          "familyName": "Raimund",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.3,
+              "distance": 125,
+              "marks": [17.5, 16.5, 17.5, 17, 17.5],
+              "judgePoints": 52,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.51,
+              "windPoints": -14.9,
+              "points": 100.7,
+              "rank": 5
+            },
+            {
+              "round": 2,
+              "speed": 89.4,
+              "distance": 124,
+              "marks": [17.5, 18, 18, 18, 17.5],
+              "judgePoints": 53.5,
+              "gate": 7,
+              "gatePoints": 0,
+              "wind": 0.29,
+              "windPoints": -2.9,
+              "points": 112.4,
+              "rank": 5
+            }
+          ]
+        },
+        {
+          "givenName": "Selina",
+          "familyName": "Freitag",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.1,
+              "distance": 111.5,
+              "marks": [16, 16.5, 16.5, 16.5, 16.5],
+              "judgePoints": 49.5,
+              "gate": 10,
+              "gatePoints": 6,
+              "wind": 1.01,
+              "windPoints": -10,
+              "points": 84.8,
+              "rank": 8
+            },
+            {
+              "round": 2,
+              "speed": 90.9,
+              "distance": 126,
+              "marks": [17.5, 17.5, 17.5, 17.5, 17.5],
+              "judgePoints": 52.5,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 0.98,
+              "windPoints": -9.7,
+              "points": 108.2,
+              "rank": 3
+            }
+          ]
+        },
+        {
+          "givenName": "Pius",
+          "familyName": "Paschke",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.6,
+              "distance": 121.5,
+              "marks": [17, 17, 17.5, 16.5, 17],
+              "judgePoints": 51,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.33,
+              "windPoints": -3.3,
+              "points": 99.1,
+              "rank": 9
+            },
+            {
+              "round": 2,
+              "speed": 88,
+              "distance": 118,
+              "marks": [17, 17, 17, 16.5, 17],
+              "judgePoints": 51,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 0.88,
+              "windPoints": -8.7,
+              "points": 105.2,
+              "rank": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "bib": 7,
+      "nation": "FIN",
+      "total": 801.2,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Jenny",
+          "familyName": "Rautionaho",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.3,
+              "distance": 115.5,
+              "marks": [17, 17.5, 17, 17.5, 17],
+              "judgePoints": 51.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.71,
+              "windPoints": -7,
+              "points": 91,
+              "rank": 6
+            },
+            {
+              "round": 2,
+              "speed": 90.9,
+              "distance": 122,
+              "marks": [17, 17, 17, 17.5, 16.5],
+              "judgePoints": 51,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 0.43,
+              "windPoints": -4.3,
+              "points": 104.9,
+              "rank": 3
+            }
+          ]
+        },
+        {
+          "givenName": "Kasperi",
+          "familyName": "Valto",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.2,
+              "distance": 117,
+              "marks": [17, 16.5, 17, 16, 16.5],
+              "judgePoints": 50,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.47,
+              "windPoints": -14.6,
+              "points": 84.6,
+              "rank": 7
+            },
+            {
+              "round": 2,
+              "speed": 89.4,
+              "distance": 120,
+              "marks": [17, 16, 16.5, 16, 16],
+              "judgePoints": 48.5,
+              "gate": 7,
+              "gatePoints": 0,
+              "wind": 0.31,
+              "windPoints": -3.1,
+              "points": 100,
+              "rank": 6
+            }
+          ]
+        },
+        {
+          "givenName": "Sofia",
+          "familyName": "Mattila",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.3,
+              "distance": 119,
+              "marks": [16.5, 16.5, 15.5, 16.5, 16.5],
+              "judgePoints": 49.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.02,
+              "windPoints": -10.1,
+              "points": 92.2,
+              "rank": 4
+            },
+            {
+              "round": 2,
+              "speed": 90.9,
+              "distance": 120.5,
+              "marks": [16, 16.5, 15.5, 15.5, 16.5],
+              "judgePoints": 48,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 0.73,
+              "windPoints": -7.2,
+              "points": 96.3,
+              "rank": 5
+            }
+          ]
+        },
+        {
+          "givenName": "Antti",
+          "familyName": "Aalto",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.8,
+              "distance": 124,
+              "marks": [18, 18, 18, 18, 18],
+              "judgePoints": 54,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.14,
+              "windPoints": -1.4,
+              "points": 108.5,
+              "rank": 4
+            },
+            {
+              "round": 2,
+              "speed": 88.2,
+              "distance": 127,
+              "marks": [18, 18.5, 18, 18.5, 18.5],
+              "judgePoints": 55,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 1.05,
+              "windPoints": -10.4,
+              "points": 123.7,
+              "rank": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "bib": 6,
+      "nation": "POL",
+      "total": 676.6,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Anna",
+          "familyName": "Twardosz",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.5,
+              "distance": 103.5,
+              "marks": [16, 16, 16, 16, 15],
+              "judgePoints": 48,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.15,
+              "windPoints": -11.4,
+              "points": 61.5,
+              "rank": 9
+            },
+            {
+              "round": 2,
+              "speed": 91.5,
+              "distance": 118.5,
+              "marks": [17, 17, 17, 17, 17],
+              "judgePoints": 51,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 0.2,
+              "windPoints": -2,
+              "points": 100.9,
+              "rank": 5
+            }
+          ]
+        },
+        {
+          "givenName": "Maciej",
+          "familyName": "Kot",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 87.9,
+              "distance": 123,
+              "marks": [17.5, 17.5, 17.5, 17.5, 17],
+              "judgePoints": 52.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.24,
+              "windPoints": -12.3,
+              "points": 100.2,
+              "rank": 6
+            },
+            {
+              "round": 2,
+              "speed": 89.3,
+              "distance": 108,
+              "marks": [16.5, 16.5, 16.5, 16, 15.5],
+              "judgePoints": 49,
+              "gate": 7,
+              "gatePoints": 0,
+              "wind": 0,
+              "windPoints": 0,
+              "points": 82,
+              "rank": 7
+            }
+          ]
+        },
+        {
+          "givenName": "Kamila",
+          "familyName": "Karpiel",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.4,
+              "distance": 95.5,
+              "marks": [14, 14.5, 14, 13.5, 14],
+              "judgePoints": 42,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.64,
+              "windPoints": -6.3,
+              "points": 46.2,
+              "rank": 11
+            },
+            {
+              "round": 2,
+              "speed": 90.8,
+              "distance": 102,
+              "marks": [15, 15.5, 16, 15.5, 15],
+              "judgePoints": 46,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 1.05,
+              "windPoints": -10.4,
+              "points": 57.8,
+              "rank": 8
+            }
+          ]
+        },
+        {
+          "givenName": "Kacper",
+          "familyName": "Tomasiak",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 89,
+              "distance": 124.5,
+              "marks": [17.5, 17, 17.5, 17.5, 17.5],
+              "judgePoints": 52.5,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.37,
+              "windPoints": -3.7,
+              "points": 105.6,
+              "rank": 7
+            },
+            {
+              "round": 2,
+              "speed": 88.5,
+              "distance": 129.5,
+              "marks": [18, 17.5, 17.5, 17, 18],
+              "judgePoints": 53,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 1.43,
+              "windPoints": -14.2,
+              "points": 122.4,
+              "rank": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "bib": 3,
+      "nation": "ITA",
+      "total": 548.1,
+      "advanced": true,
+      "members": [
+        {
+          "givenName": "Martina",
+          "familyName": "Zanitzer",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 91.3,
+              "distance": 105.5,
+              "marks": [15.5, 15, 15, 16, 15.5],
+              "judgePoints": 46,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.91,
+              "windPoints": -9,
+              "points": 65.5,
+              "rank": 8
+            },
+            {
+              "round": 2,
+              "speed": 92,
+              "distance": 76.5,
+              "marks": [13, 13, 13.5, 13, 13],
+              "judgePoints": 39,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": -0.14,
+              "windPoints": 2.1,
+              "points": 17.4,
+              "rank": 8
+            }
+          ]
+        },
+        {
+          "givenName": "Francesco",
+          "familyName": "Cecon",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 87.7,
+              "distance": 106,
+              "marks": [16.5, 16.5, 16.5, 16.5, 16],
+              "judgePoints": 49.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 0.38,
+              "windPoints": -3.8,
+              "points": 75.1,
+              "rank": 8
+            },
+            {
+              "round": 2,
+              "speed": 88.7,
+              "distance": 98,
+              "marks": [15, 15, 16.5, 16.5, 15],
+              "judgePoints": 46.5,
+              "gate": 7,
+              "gatePoints": 0,
+              "wind": -0.33,
+              "windPoints": 4.9,
+              "points": 66.4,
+              "rank": 8
+            }
+          ]
+        },
+        {
+          "givenName": "Jessica",
+          "familyName": "Malsiner",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.5,
+              "distance": 123,
+              "marks": [16.5, 16, 16, 15.5, 15.5],
+              "judgePoints": 47.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.71,
+              "windPoints": -16.9,
+              "points": 90.6,
+              "rank": 6
+            },
+            {
+              "round": 2,
+              "speed": 91.1,
+              "distance": 115,
+              "marks": [17, 16, 16.5, 16, 17],
+              "judgePoints": 49.5,
+              "gate": 12,
+              "gatePoints": 0,
+              "wind": 0.54,
+              "windPoints": -5.3,
+              "points": 89.8,
+              "rank": 7
+            }
+          ]
+        },
+        {
+          "givenName": "Giovanni",
+          "familyName": "Bresadola",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.6,
+              "distance": 103,
+              "marks": [15.5, 14.5, 16, 17, 15.5],
+              "judgePoints": 47,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.34,
+              "windPoints": -3.4,
+              "points": 61.7,
+              "rank": 11
+            },
+            {
+              "round": 2,
+              "speed": 87.9,
+              "distance": 106.5,
+              "marks": [16, 16, 16.5, 16, 16],
+              "judgePoints": 48,
+              "gate": 5,
+              "gatePoints": 11.9,
+              "wind": 0.87,
+              "windPoints": -8.6,
+              "points": 81.6,
+              "rank": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "bib": 2,
+      "nation": "CHN",
+      "total": 256.3,
+      "advanced": false,
+      "members": [
+        {
+          "givenName": "Bing",
+          "familyName": "Dong",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.2,
+              "distance": 108,
+              "marks": [15.5, 16, 14.5, 15, 16],
+              "judgePoints": 46.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.43,
+              "windPoints": -4.3,
+              "points": 75.2,
+              "rank": 7
+            }
+          ]
+        },
+        {
+          "givenName": "Qiwu",
+          "familyName": "Song",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 87.2,
+              "distance": 106,
+              "marks": [16, 17, 16.5, 17, 15.5],
+              "judgePoints": 49.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 0.92,
+              "windPoints": -9.1,
+              "points": 69.8,
+              "rank": 9
+            }
+          ]
+        },
+        {
+          "givenName": "Ping",
+          "familyName": "Zeng",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 89.6,
+              "distance": 124.5,
+              "marks": [15.5, 15.5, 16.5, 15.5, 15.5],
+              "judgePoints": 46.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.43,
+              "windPoints": -14.2,
+              "points": 95,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "givenName": "Weijie",
+          "familyName": "Zhen",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.4,
+              "distance": 83,
+              "marks": [14, 14, 14, 13.5, 13.5],
+              "judgePoints": 41.5,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.74,
+              "windPoints": -7.3,
+              "points": 16.3,
+              "rank": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "bib": 4,
+      "nation": "FRA",
+      "total": 248.9,
+      "advanced": false,
+      "members": [
+        {
+          "givenName": "Marie",
+          "familyName": "Thomas Couturaud",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.5,
+              "distance": 90.5,
+              "marks": [15, 15.5, 15, 14.5, 15],
+              "judgePoints": 45,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.08,
+              "windPoints": -10.7,
+              "points": 35.8,
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "givenName": "Jules",
+          "familyName": "Chervet",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 87.7,
+              "distance": 93.5,
+              "marks": [15, 16.5, 15.5, 17, 15],
+              "judgePoints": 47,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.29,
+              "windPoints": -12.8,
+              "points": 41.1,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "givenName": "Josephine",
+          "familyName": "Pagnier",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.8,
+              "distance": 105,
+              "marks": [15.5, 15.5, 14.5, 15, 15.5],
+              "judgePoints": 46,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.95,
+              "windPoints": -9.4,
+              "points": 64.2,
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "givenName": "Valentin",
+          "familyName": "Foubert",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.6,
+              "distance": 126,
+              "marks": [18, 18, 18, 18.5, 18],
+              "judgePoints": 54,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.58,
+              "windPoints": -5.7,
+              "points": 107.8,
+              "rank": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "bib": 5,
+      "nation": "USA",
+      "total": 240.7,
+      "advanced": false,
+      "members": [
+        {
+          "givenName": "Tara",
+          "familyName": "Geraghty-Moats",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 89.9,
+              "distance": 82,
+              "marks": [14, 14.5, 14, 14.5, 14.5],
+              "judgePoints": 43,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.82,
+              "windPoints": -8.1,
+              "points": 21.1,
+              "rank": 12
+            }
+          ]
+        },
+        {
+          "givenName": "Henry",
+          "familyName": "Loher",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 87.9,
+              "distance": 85,
+              "marks": [12.5, 12.5, 13, 12.5, 11.5],
+              "judgePoints": 37.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.02,
+              "windPoints": -10.1,
+              "points": 19,
+              "rank": 12
+            }
+          ]
+        },
+        {
+          "givenName": "Josie",
+          "familyName": "Johnson",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.8,
+              "distance": 123.5,
+              "marks": [16, 15.5, 15.5, 15.5, 15.5],
+              "judgePoints": 46.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.46,
+              "windPoints": -14.5,
+              "points": 92.9,
+              "rank": 3
+            }
+          ]
+        },
+        {
+          "givenName": "Tate",
+          "familyName": "Frantz",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 89.1,
+              "distance": 127.5,
+              "marks": [15.5, 16, 16, 16.5, 16],
+              "judgePoints": 48,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.25,
+              "windPoints": -2.5,
+              "points": 107.7,
+              "rank": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "bib": 1,
+      "nation": "CZE",
+      "total": 182.6,
+      "advanced": false,
+      "members": [
+        {
+          "givenName": "Anezka",
+          "familyName": "Indrackova",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90.6,
+              "distance": 84,
+              "marks": [13.5, 14.5, 14, 14, 14],
+              "judgePoints": 42,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 0.74,
+              "windPoints": -7.3,
+              "points": 24.5,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "givenName": "David",
+          "familyName": "Rygl",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.1,
+              "distance": 94.5,
+              "marks": [15, 15.5, 15, 15.5, 15],
+              "judgePoints": 45.5,
+              "gate": 5,
+              "gatePoints": 0,
+              "wind": 1.1,
+              "windPoints": -10.9,
+              "points": 43.3,
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "givenName": "Klara",
+          "familyName": "Ulrichova",
+          "gender": "F",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 90,
+              "distance": 83,
+              "marks": [14, 14.5, 13.5, 14, 14.5],
+              "judgePoints": 42.5,
+              "gate": 11,
+              "gatePoints": 0,
+              "wind": 1.03,
+              "windPoints": -10.2,
+              "points": 20.3,
+              "rank": 12
+            }
+          ]
+        },
+        {
+          "givenName": "Roman",
+          "familyName": "Koudelka",
+          "gender": "M",
+          "jumps": [
+            {
+              "round": 1,
+              "speed": 88.5,
+              "distance": 120.5,
+              "marks": [17.5, 17.5, 17.5, 18, 17.5],
+              "judgePoints": 52.5,
+              "gate": 6,
+              "gatePoints": -5.9,
+              "wind": 0.77,
+              "windPoints": -7.6,
+              "points": 94.5,
+              "rank": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

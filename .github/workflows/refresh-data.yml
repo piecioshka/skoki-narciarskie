@@ -1,7 +1,8 @@
 name: Refresh data
 
 # Every hour: FIS documents (start lists, results, media stats, programs), the
-# World Cup standings and the Nations Cup. A change is committed to main and
+# full results of finished competitions, the World Cup standings and the
+# Nations Cup. A change is committed to main and
 # the site is published again.
 on:
   schedule:
@@ -37,9 +38,14 @@ jobs:
 
       - run: npm ci
       - run: npm run documents
+      # The result PDFs are read with pdftotext.
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      # An unreadable PDF must not hold back the standings.
+      - run: npm run results
+        continue-on-error: true
       - run: npm run standings
       - run: npm run nations-cup
-      - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup
+      - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup src/data/results
 
       - name: Commit and publish
         env:

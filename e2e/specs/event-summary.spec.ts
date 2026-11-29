@@ -1,0 +1,99 @@
+import { expect, test } from '@playwright/test';
+
+test.describe('event summary', () => {
+  test('a finished event links to its summary', async ({ page }) => {
+    await page.goto('/pl/2026-2027/ruka/');
+    await page.getByRole('link', { name: 'Podsumowanie zawodów' }).click();
+    await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/summary\/$/);
+    await expect(
+      page.getByRole('heading', { name: 'Podsumowanie: Ruka' }),
+    ).toBeVisible();
+    await page.getByRole('link', { name: 'Program zawodów' }).click();
+    await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/$/);
+  });
+
+  test('an event without results has no summary', async ({ page }) => {
+    await page.goto('/pl/2026-2027/wisla/');
+    await expect(
+      page.getByRole('link', { name: 'Podsumowanie zawodów' }),
+    ).toHaveCount(0);
+
+    const response = await page.goto('/pl/2026-2027/wisla/summary/');
+
+    expect(response?.status()).toBe(404);
+  });
+
+  test('shows winners, Poles, standings, flops and marks', async ({ page }) => {
+    await page.goto('/pl/2026-2027/ruka/summary/');
+
+    const winners = page.locator('[data-race="7802"]');
+
+    await expect(winners).toContainText('Konkurs indywidualny, 2026-11-28');
+    await expect(winners.locator('.summary-podium__place')).toHaveCount(3);
+    await expect(
+      winners.locator('.summary-podium__place').first(),
+    ).toContainText('Stephan Embacher');
+    await expect(winners).toContainText('304,8 pkt');
+    await expect(winners).toContainText('Przewaga zwycięzcy: 6,9 pkt');
+
+    const poles = page.locator('[data-home="7802"]');
+
+    await expect(poles.locator('.table__row').first()).toContainText(
+      'Kacper Tomasiak',
+    );
+    await expect(poles.locator('.table__row').first()).toContainText(
+      '139,5 m / 128,0 m',
+    );
+    // Names come with diacritics although FIS prints plain ASCII.
+    await expect(poles).toContainText('Paweł Wąsek');
+
+    const nations = page.locator('[data-standing="nations-cup"]');
+
+    await expect(nations.locator('.table__row--home')).toContainText('Polska');
+    await expect(nations.locator('.table__row--home')).toContainText('+36');
+    await expect(
+      nations.locator('.table__row', { hasText: 'Szwajcaria' }),
+    ).toContainText('▲ 1');
+    await expect(page.locator('[data-standing="cup"] .table__row')).toHaveCount(
+      10,
+    );
+
+    const flops = page.locator('[data-list="flops"]');
+
+    await expect(flops).toContainText(
+      'Raffael Zimmermann: nie przeszedł kwalifikacji (56. miejsce)',
+    );
+    await expect(flops).toContainText(
+      'Henry Loher: dyskwalifikacja (za długie narty)',
+    );
+    await expect(
+      page.locator('[data-list="marks"] .table__row').first(),
+    ).toContainText('57,0');
+  });
+
+  test('the English page uses English texts', async ({ page }) => {
+    await page.goto('/en/2026-2027/ruka/summary/');
+    await expect(
+      page.getByRole('heading', { name: 'Summary: Ruka' }),
+    ).toBeVisible();
+    await expect(page.locator('[data-race="7802"]')).toContainText('304.8 pts');
+    await expect(page.locator('[data-list="flops"]')).toContainText(
+      'Raffael Zimmermann: did not qualify (place 56)',
+    );
+  });
+
+  for (const width of [400, 1440]) {
+    test(`fits a ${width} px wide screen`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/pl/2026-2027/lillehammer/summary/');
+
+      const overflow = await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth,
+      );
+
+      expect(overflow).toBe(0);
+    });
+  }
+});

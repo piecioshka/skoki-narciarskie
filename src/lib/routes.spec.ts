@@ -9,6 +9,10 @@ describe('routePath', () => {
       { name: 'event', seasonId: '2026-2027', slug: 'wisla' },
       '/2026-2027/wisla/',
     ],
+    [
+      { name: 'event-summary', seasonId: '2026-2027', slug: 'ruka' },
+      '/2026-2027/ruka/summary/',
+    ],
     [{ name: 'standings', seasonId: '2026-2027' }, '/2026-2027/standings/'],
     [{ name: 'gallery', seasonId: '2026-2027' }, '/2026-2027/gallery/'],
     [{ name: 'tournaments' }, '/tournaments/'],

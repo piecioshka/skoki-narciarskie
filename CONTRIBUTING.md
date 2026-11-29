@@ -177,6 +177,17 @@ Strony `/[lang]/nations/` i `/[lang]/nations/[kod]/` nie mają własnych danych:
 
 Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrzędne skoczni są w `src/data/hills.json` (`lat`, `lon`); zawody bez danych skoczni nie trafiają na mapę terminarza.
 
+## Wyniki i podsumowanie zawodów
+
+`npm run results` pobiera PDF-y FIS każdego rozegranego konkursu sezonu ("Official Results", "Qualification Results" oraz klasyfikację generalną i Puchar Narodów po konkursie), czyta je przez `pdftotext -layout` (pakiet poppler: `brew install poppler`) i zapisuje pełne wyniki do `src/data/results/<sezon>/<fisRaceId>.json`: odległości, noty pięciu sędziów, wiatr, belkę, dyskwalifikacje. Konkurs jest czytany ponownie tylko wtedy, gdy FIS podmieni PDF. Skrypt chodzi co godzinę w GitHub Actions, zaraz po `npm run documents`, który dostarcza adresy PDF-ów.
+
+- parsery są w `src/lib/fis-results.ts`; `pdftotext` przesuwa miejsce, nazwisko i skoki zawodnika między liniami, dlatego parser szuka tokenów w bloku zawodnika, a nie stałych kolumn. Testy czytają wycinki prawdziwych PDF-ów z `src/lib/fixtures/`
+- strona `/[lang]/[sezon]/[zawody]/summary/` powstaje dla zawodów, których każdy rozegrany konkurs ma plik wyników (`hasEventSummary`), i wtedy strona zawodów dostaje przycisk "Podsumowanie zawodów"
+- treść liczy `src/lib/event-summary.ts`: podia, miejsca Polaków (także w kwalifikacjach), zmiany w klasyfikacji generalnej i Pucharze Narodów względem stanu sprzed zawodów, wpadki, najwyższe noty sędziów, najdłuższe skoki, największe awanse w serii finałowej, najmłodszy i najstarszy zawodnik z punktami
+- wpadka to zawodnik z czołowej dziesiątki klasyfikacji generalnej sprzed zawodów (przed pierwszymi zawodami sezonu: z końcowej tabeli poprzedniego), który odpadł w kwalifikacjach albo nie wszedł do serii finałowej, oraz każdy, kto po pierwszej serii był w czołowej szóstce i spadł o co najmniej 8 miejsc
+- teksty strony są w `src/i18n/summary.ts`; powody dyskwalifikacji FIS podaje po angielsku, tłumaczenia dopisuje się w `reasons`
+- zdjęć z samych zawodów nie ma (brak źródła na wolnej licencji): strona pokazuje zdjęcie skoczni i portrety
+
 ## Kariery, trenerzy i składy
 
 - `npm run careers` pobiera biografię FIS każdego zawodnika z danych (klasyfikacje, wyniki konkursów, polskie listy startowe) i zapisuje do `src/data/careers.json` zwycięstwa i podia w konkursach indywidualnych PŚ, datę urodzenia i klub. To kilkaset zapytań w odstępach 3 s, więc pierwszy przebieg trwa ok. 25 minut; kolejne korzystają z `tmp/fis-cache/`.

@@ -40,7 +40,7 @@ How a competition's hill is written (`competitionHillLabel`): "HS132 (K120)", pl
 
 ### Refresh scripts
 
-The Node scripts in `scripts/` that read FIS pages and write data files: `documents`, `standings` and `nations-cup` run every hour in GitHub Actions, `import-season` and `careers` are run by hand. Their parsers live in `src/lib/fis-*.ts`, so they are unit-tested without the network.
+The Node scripts in `scripts/` that read FIS pages and write data files: `documents`, `results`, `standings` and `nations-cup` run every hour in GitHub Actions, `import-season` and `careers` are run by hand. Their parsers live in `src/lib/fis-*.ts`, so they are unit-tested without the network.
 
 ### Nations Cup
 

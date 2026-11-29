@@ -23,6 +23,14 @@ export function eventPath(lang: Lang, seasonId: string, slug: string): string {
   return routeUrl(lang, { name: 'event', seasonId, slug });
 }
 
+export function eventSummaryPath(
+  lang: Lang,
+  seasonId: string,
+  slug: string,
+): string {
+  return routeUrl(lang, { name: 'event-summary', seasonId, slug });
+}
+
 export function calendarPath(lang: Lang, seasonId: string): string {
   return url(`/${lang}/${seasonId}/calendar.ics`);
 }
