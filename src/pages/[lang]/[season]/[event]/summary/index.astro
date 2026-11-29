@@ -466,23 +466,7 @@ const flops = [...data.flops, ...data.disqualified];
           </ol>
         </article>
       )}
-      {data.climbs.length > 0 && (
-        <article class="summary-card">
-          <h4 class="summary-card__title">{text.biggestClimb}</h4>
-          <ol class="summary-list">
-            {data.climbs.map((climb) => (
-              <li class="summary-list__item">
-                <strong>{`▲ ${climb.firstRoundRank - climb.rank}`}</strong>
-                {` ${flag(climb.nation)} ${display(climb.name)}`}
-                <span class="summary-podium__detail">
-                  {`${text.climb(climb.firstRoundRank, climb.rank)} · ${competitionLabel(climb)}`}
-                </span>
-              </li>
-            ))}
-          </ol>
-        </article>
-      )}
-      <article class="summary-card">
+      <article class="summary-card" data-list="athletes">
         <h4 class="summary-card__title">{dict.athletes}</h4>
         <dl class="summary-facts">
           {[
@@ -512,6 +496,41 @@ const flops = [...data.flops, ...data.disqualified];
           </div>
         </dl>
       </article>
+      {[
+        {
+          id: 'climbs',
+          title: text.biggestClimb,
+          rows: data.climbs,
+          arrow: '▲',
+          tone: 'move move--up',
+        },
+        {
+          id: 'drops',
+          title: text.biggestDrop,
+          rows: data.drops,
+          arrow: '▼',
+          tone: 'move move--down',
+        },
+      ]
+        .filter((list) => list.rows.length > 0)
+        .map((list) => (
+          <article class="summary-card" data-list={list.id}>
+            <h4 class="summary-card__title">{list.title}</h4>
+            <ol class="summary-list">
+              {list.rows.map((row) => (
+                <li class="summary-list__item">
+                  <strong class={list.tone}>
+                    {`${list.arrow} ${Math.abs(row.firstRoundRank - row.rank)}`}
+                  </strong>
+                  {` ${flag(row.nation)} ${display(row.name)}`}
+                  <span class="summary-podium__detail">
+                    {`${text.climb(row.firstRoundRank, row.rank)} · ${competitionLabel(row)}`}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))}
     </div>
   </section>
 

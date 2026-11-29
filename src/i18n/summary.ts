@@ -48,6 +48,7 @@ interface SummaryText {
   facts: string;
   longestJump: string;
   biggestClimb: string;
+  biggestDrop: string;
   climb: (from: number, to: number) => string;
   youngest: string;
   oldest: string;
@@ -114,6 +115,7 @@ export const summary: Record<Lang, SummaryText> = {
     facts: 'Ciekawostki',
     longestJump: 'Najdłuższe skoki',
     biggestClimb: 'Największe awanse w serii finałowej',
+    biggestDrop: 'Największe spadki w serii finałowej',
     climb: (from, to) => `z ${from}. na ${to}. miejsce`,
     youngest: 'Najmłodszy z punktami',
     oldest: 'Najstarszy z punktami',
@@ -180,6 +182,7 @@ export const summary: Record<Lang, SummaryText> = {
     facts: 'Did you know',
     longestJump: 'Longest jumps',
     biggestClimb: 'Biggest climbs in the final round',
+    biggestDrop: 'Biggest drops in the final round',
     climb: (from, to) => `from place ${from} to ${to}`,
     youngest: 'Youngest to score points',
     oldest: 'Oldest to score points',

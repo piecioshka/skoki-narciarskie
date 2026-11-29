@@ -148,6 +148,21 @@ describe('buildEventSummary', () => {
     expect(ruka.oldest).toMatchObject({ name: 'Pius Paschke', age: 36 });
   });
 
+  it('finds the biggest drops of the final round', () => {
+    expect(ruka.drops[0]).toMatchObject({
+      name: 'Isak Andreas Langmo',
+      firstRoundRank: 4,
+      rank: 30,
+    });
+    expect(ruka.drops).toHaveLength(5);
+    expect(ruka.drops.every((item) => item.rank > item.firstRoundRank)).toBe(
+      true,
+    );
+    expect(ruka.climbs.every((item) => item.rank < item.firstRoundRank)).toBe(
+      true,
+    );
+  });
+
   it('uses last season to name the favourites of the first event', () => {
     const first = buildEventSummary(
       season,

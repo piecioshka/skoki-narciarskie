@@ -140,6 +140,37 @@ test.describe('event summary', () => {
     }
   });
 
+  test('colors the climbs green and the drops red', async ({ page }) => {
+    await page.goto('/pl/2026-2027/ruka/summary/');
+
+    const climb = page.locator('[data-list="climbs"] .summary-list__item');
+    const drop = page.locator('[data-list="drops"] .summary-list__item');
+
+    await expect(climb.first()).toContainText('▲ 14');
+    await expect(climb.first()).toContainText('Artti Aigro');
+    await expect(drop.first()).toContainText('▼ 26');
+    await expect(drop.first()).toContainText('Isak Andreas Langmo');
+    await expect(drop.first()).toContainText('z 4. na 30. miejsce');
+    await expect(climb.first().locator('.move--up')).toHaveText('▲ 14');
+    await expect(drop.first().locator('.move--down')).toHaveText('▼ 26');
+
+    // The athletes card stands before the climbs and the drops.
+    await expect(
+      page.locator('#facts-title ~ .summary-grid > .summary-card'),
+    ).toHaveText([/Najdłuższe skoki/, /Zawodnicy/, /awanse/, /spadki/]);
+
+    const colors = await page.evaluate(() =>
+      ['.move--up', '.move--down'].map(
+        (selector) =>
+          getComputedStyle(
+            document.querySelector(`[data-list] ${selector}`) ?? document.body,
+          ).color,
+      ),
+    );
+
+    expect(colors[0]).not.toBe(colors[1]);
+  });
+
   test('the English page uses English texts', async ({ page }) => {
     await page.goto('/en/2026-2027/ruka/summary/');
     await expect(

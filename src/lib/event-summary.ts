@@ -132,6 +132,8 @@ export interface EventSummary {
   /** Marks of 20.0 given by single judges. */
   perfectMarks: number;
   climbs: Climb[];
+  /** Biggest losses of places in the final round. */
+  drops: Climb[];
   youngest?: AgedScorer;
   oldest?: AgedScorer;
   disqualified: Flop[];
@@ -431,7 +433,15 @@ function scorersOf(entries: Entry[]): AgedScorer[] {
   );
 }
 
-function climbsOf(entries: Entry[]): Climb[] {
+/**
+ * Athletes of the final round by the places gained (or lost) against the
+ * first round, the biggest change first.
+ */
+function movesOf(entries: Entry[], direction: 'up' | 'down'): Climb[] {
+  const sign = direction === 'up' ? 1 : -1;
+  const gain = (item: Climb): number =>
+    sign * (item.firstRoundRank - item.rank);
+
   return entries
     .flatMap((entry) =>
       (entry.results.athletes ?? []).flatMap((athlete) => {
@@ -439,8 +449,7 @@ function climbsOf(entries: Entry[]): Climb[] {
 
         return athlete.rank !== null &&
           athlete.jumps.length > 1 &&
-          firstRoundRank !== undefined &&
-          firstRoundRank > athlete.rank
+          firstRoundRank !== undefined
           ? [
               {
                 ...entry.ref,
@@ -453,7 +462,8 @@ function climbsOf(entries: Entry[]): Climb[] {
           : [];
       }),
     )
-    .sort((a, b) => b.firstRoundRank - b.rank - (a.firstRoundRank - a.rank))
+    .filter((item) => gain(item) > 0)
+    .sort((a, b) => gain(b) - gain(a))
     .slice(0, TOP_LIST);
 }
 
@@ -518,7 +528,8 @@ export function buildEventSummary(
     perfectMarks: jumps
       .flatMap((jump) => jump.marks)
       .filter((mark) => mark === 20).length,
-    climbs: climbsOf(main),
+    climbs: movesOf(main, 'up'),
+    drops: movesOf(main, 'down'),
     ...(youngest ? { youngest } : {}),
     ...(oldest ? { oldest } : {}),
   };
