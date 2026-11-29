@@ -3,6 +3,8 @@ import type { Lang } from './index';
 
 interface SummaryText {
   button: string;
+  /** The same button on a schedule row, next to the event name. */
+  shortButton: string;
   title: (event: string) => string;
   lead: (event: string) => string;
   backToEvent: string;
@@ -62,6 +64,7 @@ interface SummaryText {
 export const summary: Record<Lang, SummaryText> = {
   pl: {
     button: 'Podsumowanie zawodów',
+    shortButton: 'Podsumowanie',
     title: (event) => `Podsumowanie: ${event}`,
     lead: (event) =>
       `Zwycięzcy, miejsca Polaków, zmiany w klasyfikacjach, wpadki faworytów i najwyższe noty sędziów: ${event}.`,
@@ -129,6 +132,7 @@ export const summary: Record<Lang, SummaryText> = {
   },
   en: {
     button: 'Event summary',
+    shortButton: 'Summary',
     title: (event) => `Summary: ${event}`,
     lead: (event) =>
       `Winners, the places of the Poles, changes in the standings, favourites who failed and the best judges' marks: ${event}.`,

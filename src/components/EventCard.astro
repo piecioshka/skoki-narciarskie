@@ -2,7 +2,10 @@
 import { getCountryName, t, type Lang } from '../i18n';
 import { describeEventHill } from '../lib/hills';
 import { getFlag } from '../lib/links';
-import { eventPath } from '../lib/paths';
+import { summary as summaryTexts } from '../i18n/summary';
+import { hasEventSummary } from '../lib/event-summary';
+import { eventPath, eventSummaryPath } from '../lib/paths';
+import { getResults } from '../lib/results';
 import type { Season, SeasonEvent } from '../lib/schema';
 import { getEventRange } from '../lib/schedule';
 import { eventTimingAttributes } from '../lib/timing';
@@ -21,10 +24,11 @@ const dict = t(lang);
 const range = getEventRange(event);
 const dates =
   range.start === range.end ? range.start : `${range.start} - ${range.end}`;
+const hasSummary = hasEventSummary(event, getResults);
 ---
 
 <li
-  class:list={['event-card', className]}
+  class:list={['event-card', hasSummary && 'event-card--summary', className]}
   {...eventTimingAttributes(event)}
   data-event={event.slug}
 >
@@ -51,4 +55,13 @@ const dates =
     </span>
     <Icon name="chevron-right" class="event-card__chevron" />
   </a>
+  {hasSummary && (
+    <a
+      class="button event-card__summary"
+      href={eventSummaryPath(lang, season.id, event.slug)}
+      aria-label={`${summaryTexts[lang].button}: ${event.city}`}
+    >
+      {summaryTexts[lang].shortButton}
+    </a>
+  )}
 </li>

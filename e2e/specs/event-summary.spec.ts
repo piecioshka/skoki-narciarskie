@@ -12,6 +12,45 @@ test.describe('event summary', () => {
     await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/$/);
   });
 
+  test('the schedule has a summary button on finished events only', async ({
+    page,
+  }) => {
+    await page.goto('/pl/2026-2027/');
+
+    const ruka = page.locator('.event-card[data-event="ruka"]');
+
+    await expect(
+      page.locator('.event-card[data-event="wisla"] .event-card__summary'),
+    ).toHaveCount(0);
+    await expect(ruka.locator('.event-card__summary')).toHaveText(
+      'Podsumowanie',
+    );
+    await ruka
+      .getByRole('link', { name: 'Podsumowanie zawodów: Ruka' })
+      .click();
+    await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/summary\/$/);
+  });
+
+  for (const width of [400, 1440]) {
+    test(`the schedule fits a ${width} px wide screen with the button`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/pl/2026-2027/');
+
+      const overflow = await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth,
+      );
+
+      expect(overflow).toBe(0);
+      await expect(
+        page.locator('.event-card[data-event="ruka"] .event-card__summary'),
+      ).toBeVisible();
+    });
+  }
+
   test('an event without results has no summary', async ({ page }) => {
     await page.goto('/pl/2026-2027/wisla/');
     await expect(

@@ -692,6 +692,25 @@ body {
   color: var(--pal-text-muted);
 }
 
+/* A finished event has its summary button next to the row link; the row
+   itself is dimmed, the button is not. */
+.event-card--summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.event-card--summary .event-card__link {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.event-card__summary {
+  flex: none;
+  margin-right: var(--gap);
+  text-decoration: none;
+}
+
 .event-card[data-phase='finished'] .event-card__link {
   opacity: 0.55;
 }
@@ -904,6 +923,14 @@ body {
 @media (max-width: 640px) {
   .event-card__link {
     grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .event-card--summary .event-card__link {
+    flex-basis: 100%;
+  }
+
+  .event-card__summary {
+    margin: 0 var(--gap) 0.75rem;
   }
 
   .event-card__dates {
