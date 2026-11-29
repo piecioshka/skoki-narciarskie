@@ -154,6 +154,7 @@ Wszystkie zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach. Au
 
 - skocznie: `src/assets/hills/`, opis w polu `photo` w `src/data/hills.json`
 - turnieje: `src/assets/tournaments/`, pole `photo` w `src/data/tournaments.json`; bez zdjęcia pokazywany jest rysowany baner
+- zawody: `src/assets/events/`, opis w `src/data/event-photos.json` pod slugiem zawodów (`file`, podpis `caption` po polsku i angielsku, autor, licencja, adres źródła). To zdjęcie z konkursu rozegranego w tym miejscu, zwykle z wcześniejszej edycji, dlatego podpis mówi, z którego roku; pokazuje je strona zawodów każdego sezonu i podsumowanie. Zawody bez wpisu nie mają zdjęcia
 - osoby: `src/assets/people/`, indeks w `src/data/avatars.json` pod kluczem z nazwiska bez znaków diakrytycznych (`piotr zyla`); osoba bez zdjęcia dostaje kółko z inicjałami
 
 Portret trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika.

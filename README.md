@@ -10,6 +10,7 @@ Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy kon
 
 - ⏱️ Najbliższy konkurs z odliczaniem do startu _(także kwalifikacje i konkursy drużynowe)_
 - 🗓️ Terminarz sezonu: Puchar Świata mężczyzn i Mistrzostwa Świata, z programem każdych zawodów
+- 📸 Zdjęcie z konkursu na stronie zawodów _(z Wikimedia Commons, z podpisem i autorem)_
 - 📺 Linki do polskich nadawców i do wyników na żywo w serwisie FIS
 - 🗄️ Archiwum poprzednich sezonów z podium każdego konkursu
 - 📝 Podsumowanie zakończonych zawodów: zwycięzcy, miejsca Polaków, zmiany w klasyfikacjach, wpadki faworytów i najwyższe noty sędziów

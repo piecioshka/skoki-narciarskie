@@ -13,6 +13,7 @@ import {
   getNationFlag,
   getAthleteUrl,
 } from '../../../../lib/links';
+import EventPhoto from '../../../../components/EventPhoto.astro';
 import HillCard from '../../../../components/HillCard.astro';
 import PastWinners from '../../../../components/PastWinners.astro';
 import {
@@ -169,6 +170,8 @@ const jsonLd = {
       </p>
     )}
   </header>
+
+  <EventPhoto lang={lang} slug={event.slug} />
 
   <section class="section" aria-labelledby="program-title">
     <h3 class="section__title" id="program-title">

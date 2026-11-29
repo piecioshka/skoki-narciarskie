@@ -1,6 +1,7 @@
 ---
 import { LANGUAGES, t, type Lang } from '../../../i18n';
 import Layout from '../../../layouts/Layout.astro';
+import { getEventPhotoCredits } from '../../../lib/event-photos';
 import { getAllHills } from '../../../lib/hills';
 import { getAvatarCredits } from '../../../lib/people';
 import { getTournaments } from '../../../lib/tournaments';
@@ -25,6 +26,7 @@ const tournamentCredits = getTournaments().flatMap((tournament) =>
 const credits = [
   ...hillCredits,
   ...tournamentCredits,
+  ...getEventPhotoCredits(),
   ...getAvatarCredits(),
 ].filter(
   (credit, index, all) =>

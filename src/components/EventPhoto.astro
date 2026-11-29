@@ -1,0 +1,31 @@
+---
+import { Image } from 'astro:assets';
+import { t, type Lang } from '../i18n';
+import { getEventPhoto } from '../lib/event-photos';
+
+interface Props {
+  lang: Lang;
+  slug: string;
+}
+
+const { lang, slug } = Astro.props;
+const dict = t(lang);
+const photo = getEventPhoto(slug);
+---
+
+{photo && (
+  <figure class="photo" data-event-photo={slug}>
+    <Image
+      class="photo__image"
+      src={photo.image}
+      width={Math.min(1200, photo.image.width)}
+      alt={photo.caption[lang]}
+    />
+    <figcaption class="photo__credit">
+      {photo.caption[lang]} · {dict.photoBy}:{' '}
+      <a class="link" href={photo.sourceUrl}>
+        {`${photo.author}, ${photo.license}`}
+      </a>
+    </figcaption>
+  </figure>
+)}

@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import Avatar from '../../../../../components/Avatar.astro';
 import EventHillPhoto from '../../../../../components/EventHillPhoto.astro';
+import EventPhoto from '../../../../../components/EventPhoto.astro';
 import Icon from '../../../../../components/Icon.astro';
 import { getCountryName, LANGUAGES, t, type Lang } from '../../../../../i18n';
 import { summary as summaryTexts } from '../../../../../i18n/summary';
@@ -22,6 +23,7 @@ import {
   getNationName,
 } from '../../../../../lib/links';
 import { eventPath, nationPath } from '../../../../../lib/paths';
+import { getEventPhoto } from '../../../../../lib/event-photos';
 import { getAvatar, toPersonKey } from '../../../../../lib/people';
 import { buildPersonCards } from '../../../../../lib/person-cards';
 import { getResults } from '../../../../../lib/results';
@@ -109,6 +111,7 @@ const isOut = (competition: HomeCompetition, athlete: HomeResult): boolean =>
   competition.kind === 'qualification' &&
   athlete.status === 'ranked' &&
   !athlete.advanced;
+const eventPhoto = getEventPhoto(event.slug);
 const flops = [...data.flops, ...data.disqualified];
 ---
 
@@ -136,8 +139,12 @@ const flops = [...data.flops, ...data.disqualified];
       </p>
       <p class="event-header__meta">{text.lead(eventName)}</p>
     </div>
-    <EventHillPhoto event={event} class="summary-header__photo" />
+    {!eventPhoto && (
+      <EventHillPhoto event={event} class="summary-header__photo" />
+    )}
   </header>
+
+  <EventPhoto lang={lang} slug={event.slug} />
 
   <section class="section" aria-labelledby="winners-title">
     <h3 class="section__title" id="winners-title">
@@ -548,6 +555,6 @@ const flops = [...data.flops, ...data.disqualified];
     <a class="link" href={getFisEventUrl(season, event)}>
       {text.source}
     </a>
-    {` · ${text.photosNote}`}
+    {!eventPhoto && ` · ${text.photosNote}`}
   </p>
 </Layout>
