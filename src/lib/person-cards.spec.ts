@@ -15,7 +15,7 @@ describe('buildPersonCards', () => {
     expect(card?.nation).toBe('POL');
     expect(card?.birthDate).toBe('1987-05-25');
     expect(factOf('kamil stoch', 'Kryształowe Kule')).toBe('2');
-    expect(factOf('kamil stoch', 'Trofea')).toContain(
+    expect(factOf('kamil stoch', '🏆 Trofea')).toContain(
       'Turniej Czterech Skoczni 2016/17',
     );
   });

@@ -219,7 +219,7 @@ function toCard(draft: Draft, name: string, lang: Lang): PersonCard {
     facts: [
       ...(draft.summary ? careerFacts(draft.summary, lang) : []),
       ...(trophies.length > 0
-        ? [{ label: t(lang).trophies, value: trophies.join(', ') }]
+        ? [{ label: `🏆 ${t(lang).trophies}`, value: trophies.join(', ') }]
         : []),
       ...draft.facts,
     ],
