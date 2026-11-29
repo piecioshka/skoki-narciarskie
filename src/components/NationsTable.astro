@@ -2,7 +2,7 @@
 import { t, type Lang } from '../i18n';
 import { formatThousands } from '../lib/hills';
 import { getNationFlag, getNationName } from '../lib/links';
-import type { NationSummary } from '../lib/nations';
+import { getNations, type NationSummary } from '../lib/nations';
 import { nationPath } from '../lib/paths';
 
 interface Props {
@@ -12,12 +12,20 @@ interface Props {
 
 const { lang, nations } = Astro.props;
 const dict = t(lang);
+// The place among all countries by World Cup points, also in a table that
+// shows only one continent.
+const ranks = new Map(
+  getNations().map((item, index) => [item.nation, index + 1]),
+);
 ---
 
 <div class="table-wrap">
   <table class="table">
     <thead>
       <tr>
+        <th class="table__cell table__cell--number" scope="col">
+          {dict.rank}
+        </th>
         <th class="table__cell" scope="col">
           {dict.country}
         </th>
@@ -41,6 +49,9 @@ const dict = t(lang);
           ]}
           data-nation={nation.nation}
         >
+          <td class="table__cell table__cell--number">
+            {ranks.get(nation.nation)}
+          </td>
           <td class="table__cell">
             <a class="table__link" href={nationPath(lang, nation.nation)}>
               {`${getNationFlag(nation.nation)} ${getNationName(lang, nation.nation)}`}

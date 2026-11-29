@@ -667,6 +667,34 @@ test.describe('nations', () => {
     ).toHaveCount(1);
   });
 
+  test('index numbers the countries by their place', async ({ page }) => {
+    await page.goto('/pl/nations/');
+
+    const flat = page.locator('#nations-flat');
+    const places = await flat
+      .locator('.table__row td:first-child')
+      .allTextContents();
+
+    await expect(flat.locator('th').first()).toHaveText('Miejsce');
+    expect(places.map((text) => Number(text.trim()))).toEqual(
+      places.map((_text, index) => index + 1),
+    );
+    // A continent table keeps the place among all countries.
+    await page.getByRole('button', { name: /kontynent/i }).click();
+
+    const japan = page.locator('#nations-grouped .table__row', {
+      hasText: 'Japonia',
+    });
+    const overall = await flat
+      .locator('.table__row', { hasText: 'Japonia' })
+      .locator('td')
+      .first()
+      .textContent();
+
+    await expect(japan.locator('td').first()).toHaveText(overall ?? '');
+    expect(Number(overall)).toBeGreaterThan(1);
+  });
+
   test('navigation fits one line beside the logo on a desktop', async ({
     page,
   }) => {
