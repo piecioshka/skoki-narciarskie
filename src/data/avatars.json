@@ -41,11 +41,23 @@
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alan_Alborn.jpg"
   },
+  "alan jacob alborn": {
+    "file": "alan-alborn.jpg",
+    "author": "Alexander Nilssen from Tromsø, Norway",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alan_Alborn.jpg"
+  },
   "aleksander zniszczol": {
     "file": "aleksander-zniszczol.jpg",
     "author": "Christian Bier",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-30_COC_Klingenthal_Aleksander_Zniszczo%C5%82_002.jpg"
+  },
+  "aleksandr bazhenov": {
+    "file": "aleksandr-bazhenov.jpg",
+    "author": "Christian Bier",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-10-01_COC_Klingenthal_Alexandre_Bazhenov.jpg"
   },
   "alex insam": {
     "file": "alex-insam.jpg",
@@ -59,11 +71,41 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexey_Korolev_Oslo_2011_(training).jpg"
   },
+  "alexander herr": {
+    "file": "alexander-herr.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=24547"
+  },
+  "alexander pointner": {
+    "file": "alexander-pointner.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Pointner_Val_di_Fiemme_2013_(normal_hill_individual).jpg"
+  },
+  "alexander stockl": {
+    "file": "alexander-stockl.jpg",
+    "author": "Karli Saul",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_St%C3%B6ckl,_treener.jpg"
+  },
   "alexey romashov": {
     "file": "alexey-romashov.jpg",
     "author": "Tadeusz Mieczyński",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleksiej_Romaszow_Val_di_Fiemme_2013_(normal_hill_individual).jpg"
+  },
+  "alexey silaev": {
+    "file": "alexey-silaev.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=73785"
+  },
+  "alois lipburger": {
+    "file": "alois-lipburger.jpg",
+    "author": "Vorarlberger Landesbibliothek, Helmut Klapper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alois_Lipburger.jpg"
   },
   "anders bardal": {
     "file": "anders-bardal.jpg",
@@ -77,17 +119,35 @@
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4589.jpg"
   },
+  "anders haare": {
+    "file": "anders-haare.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=189097"
+  },
   "anders jacobsen": {
     "file": "anders-jacobsen.jpg",
     "author": "Tor Atle Kleven from Trondheim, Norway",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AndersJacobsen-2010.jpg"
   },
+  "anders johnson": {
+    "file": "anders-johnson.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anders_Johnson_Val_di_Fiemme_2013_qualification_round_(normal_hill).jpg"
+  },
   "andraz pograjc": {
     "file": "andraz-pograjc.jpg",
     "author": "Val 202",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andra%C5%BE_Pograjc_2016.jpg"
+  },
+  "andrea campregher": {
+    "file": "andrea-campregher.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=217472"
   },
   "andrea morassi": {
     "file": "andrea-morassi.jpg",
@@ -112,6 +172,12 @@
     "author": "Sławek",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andreas_Goldberger_(2011).jpg"
+  },
+  "andreas granerud buskum": {
+    "file": "andreas-granerud-buskum.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=165938"
   },
   "andreas kofler": {
     "file": "andreas-kofler.jpg",
@@ -209,6 +275,12 @@
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=182547"
   },
+  "anze damjan": {
+    "file": "anze-damjan.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=82747"
+  },
   "anze lanisek": {
     "file": "anze-lanisek.png",
     "author": "Stein Langørgen",
@@ -251,11 +323,29 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atle_Pedersen_R%C3%B6nsen.JPG"
   },
+  "balthasar schneider": {
+    "file": "balthasar-schneider.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=54724"
+  },
+  "bastian kaltenboeck": {
+    "file": "bastian-kaltenboeck.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=29072"
+  },
   "ben bayer": {
     "file": "ben-bayer.png",
     "author": "FIS",
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=221813"
+  },
+  "bendik jakobsen heggli": {
+    "file": "bendik-jakobsen-heggli.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=245133"
   },
   "benjamin oestvold": {
     "file": "benjamin-oestvold.jpg",
@@ -268,6 +358,12 @@
     "author": "FIS",
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=212601"
+  },
+  "bine zupan": {
+    "file": "bine-zupan.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=73241"
   },
   "bjoern einar romoeren": {
     "file": "bjoern-einar-romoeren.jpg",
@@ -317,11 +413,35 @@
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kang_Chil-Gu.jpg"
   },
+  "christian bruder": {
+    "file": "christian-bruder.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=104158"
+  },
   "christian nagiller": {
     "file": "christian-nagiller.jpg",
     "author": "Tadeusz Mieczyński",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christian_Nagiller_Zakopane_2003_1.jpg"
+  },
+  "christian ulmer": {
+    "file": "christian-ulmer.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=123192"
+  },
+  "christof duffner": {
+    "file": "christof-duffner.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=14558"
+  },
+  "christoph kreuzer": {
+    "file": "christoph-kreuzer.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=75506"
   },
   "clemens aigner": {
     "file": "clemens-aigner.jpg",
@@ -371,6 +491,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel-Andr%C3%A9_Tande.jpg"
   },
+  "daniel andrei cacina": {
+    "file": "daniel-andrei-cacina.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=184854"
+  },
   "daniel forfang": {
     "file": "daniel-forfang.jpg",
     "author": "Kerstin Greiner",
@@ -382,6 +508,12 @@
     "author": "FIS",
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=139429"
+  },
+  "daniel lackner": {
+    "file": "daniel-lackner.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=80221"
   },
   "daniel tschofenig": {
     "file": "daniel-tschofenig.jpg",
@@ -400,6 +532,12 @@
     "author": "Sandro Halank, Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-01-22_Ski_Jumping_Competition_Round_Nordic_Mixed_Team_(2020_Winter_Youth_Olympics)_by_Sandro_Halank%E2%80%93290.jpg"
+  },
+  "danil vassilyev": {
+    "file": "danil-vassilyev.jpg",
+    "author": "Snoflaxe",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danil_Vassilyev_-_Bischofshofen_2023.jpg"
   },
   "danny queck": {
     "file": "danny-queck.jpg",
@@ -449,6 +587,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-10-03_FIS_SGP_2017_Klingenthal_Siegerehrung_Dawid_Kubacki_Gesamt-GP_Pokal.jpg"
   },
+  "decker dean": {
+    "file": "decker-dean.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=217495"
+  },
   "dejan judez": {
     "file": "dejan-judez.jpg",
     "author": "Tadeusz Mieczyński",
@@ -461,11 +605,23 @@
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denis_Kornilow_(2011).jpg"
   },
+  "dieter thoma": {
+    "file": "dieter-thoma.jpg",
+    "author": "Wladyslaw Sojka",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dieter_Thoma_2005.jpg"
+  },
   "dimitri ipatov": {
     "file": "dimitri-ipatov.jpg",
     "author": "Sławek",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dimitry_Ipatov_(2011).jpg"
+  },
+  "dimitri vassiliev": {
+    "file": "dimitry-vassiliev.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190302_Seefeld_SJ_9477.jpg"
   },
   "dimitry ipatov": {
     "file": "dimitry-ipatov.jpg",
@@ -479,17 +635,41 @@
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190302_Seefeld_SJ_9477.jpg"
   },
+  "dmitriy vassiliev": {
+    "file": "dimitry-vassiliev.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190302_Seefeld_SJ_9477.jpg"
+  },
+  "dmitry vassiliev": {
+    "file": "dimitry-vassiliev.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190302_Seefeld_SJ_9477.jpg"
+  },
   "domen prevc": {
     "file": "domen-prevc.jpg",
     "author": "Stein Langørgen",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trondheim_2025_podium_5351_(cropped).jpg"
   },
+  "dominik peter": {
+    "file": "dominik-peter.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=194057"
+  },
   "eetu nousiainen": {
     "file": "eetu-nousiainen.jpg",
     "author": "Ailura",
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190228_Seefeld_SJ_8529.jpg"
+  },
+  "eino kirjonen": {
+    "file": "eino-kirjonen.jpg",
+    "author": "Arne F. Køpke",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holmenkollen_1953._-_Fo30141603300160.jpg"
   },
   "elias tollinger": {
     "file": "elias-tollinger.jpg",
@@ -515,6 +695,24 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-01-22_Ski_Jumping_Competition_Round_Nordic_Mixed_Team_(2020_Winter_Youth_Olympics)_by_Sandro_Halank%E2%80%93327.jpg"
   },
+  "erik simon": {
+    "file": "erik-simon.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=83149"
+  },
+  "ernst vettori": {
+    "file": "ernst-vettori.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161216_FIS_WC_NK_Ramsau_6954.jpg"
+  },
+  "espen bredesen": {
+    "file": "espen-bredesen.jpg",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Espen_Bredesen_(cropped).JPG"
+  },
   "evgeniy klimov": {
     "file": "evgeniy-klimov.jpg",
     "author": "Ailura",
@@ -538,6 +736,18 @@
     "author": "Lutz H",
     "license": "CC BY 2.0 de",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felix_Schoft.JPG"
+  },
+  "felix trunz": {
+    "file": "felix-trunz.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=229337"
+  },
+  "ferdinand bader": {
+    "file": "ferdinand-bader.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=2443"
   },
   "finn braun": {
     "file": "finn-braun.png",
@@ -569,11 +779,29 @@
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=201641"
   },
+  "frantisek vaculik": {
+    "file": "frantisek-vaculik.jpg",
+    "author": "Manuguf",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Vacul%C3%ADk_43.JPG"
+  },
   "fredrik balkaasen": {
     "file": "fredrik-balkaasen.jpg",
     "author": "Lutz H",
     "license": "CC BY 2.0 de",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fredrik_Balkasen.JPG"
+  },
+  "fredrik bjerkeengen": {
+    "file": "fredrik-bjerkeengen.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=118061"
+  },
+  "fredrik villumstad": {
+    "file": "fredrik-villumstad.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=182349"
   },
   "fumihisa yumoto": {
     "file": "fumihisa-yumoto.jpg",
@@ -599,6 +827,12 @@
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Bresadola.jpg"
   },
+  "goran janus": {
+    "file": "goran-janus.jpg",
+    "author": "Sławek",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goran_Janus_2013.jpg"
+  },
   "gregor deschwanden": {
     "file": "gregor-deschwanden.jpg",
     "author": "Ailura",
@@ -623,11 +857,29 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guido_Landert_2_-_WC_Zakopane_-_27-01-2008.JPG"
   },
+  "haavard lie": {
+    "file": "haavard-lie.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=35208"
+  },
   "halvor egner granerud": {
     "file": "halvor-egner-granerud.jpg",
     "author": "Ailura",
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170106_VST_Bischofshofen_4135.jpg"
+  },
+  "hannu lepisto": {
+    "file": "hannu-lepisto.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannu_Lepist%C3%B6_Oslo_2011_(training).jpg"
+  },
+  "hans georg aschenbach": {
+    "file": "hans-georg-aschenbach.jpg",
+    "author": "Unknown author Unknown author (Associated Press)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans-Georg_Aschenbach_1976.jpg"
   },
   "harri olli": {
     "file": "harri-olli.jpg",
@@ -635,17 +887,35 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harri_Olli,_Lahti_17.2.2015.jpg"
   },
+  "heinz kuttin": {
+    "file": "heinz-kuttin.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heinz_Kuttin.jpg"
+  },
   "hektor kapustik": {
     "file": "hektor-kapustik.jpg",
     "author": "TV Joj",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hektor_Kapust%C3%ADk_(2026-02-19).jpg"
   },
+  "helmut recknagel": {
+    "file": "helmut-recknagel.jpg",
+    "author": "Willy Pragher",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feldberg-_Internationales_Skispringen;_Helmut_Recknagel_mit_Skiern;_Portrait_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._046981b.jpeg"
+  },
   "henning stensrud": {
     "file": "henning-stensrud.jpg",
     "author": "Alexander Nilssen from Troms�, Norway",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henning_Stensrud.jpg"
+  },
+  "henry loher": {
+    "file": "henry-loher.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=280175"
   },
   "heung chul choi": {
     "file": "heung-chul-choi.jpg",
@@ -659,11 +929,41 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hideharu_myahira_31121999.jpg"
   },
+  "hiroaki watanabe": {
+    "file": "hiroaki-watanabe.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=128458"
+  },
+  "hiroki yamada": {
+    "file": "hiroki-yamada.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=67141"
+  },
+  "hiroya saito": {
+    "file": "hiroya-saito.jpg",
+    "author": "Schitti",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroya_Saito_2000-03-19.jpg"
+  },
   "hiroya saitoh": {
     "file": "hiroya-saitoh.jpg",
     "author": "Schitti",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroya_Saito_2000-03-19.jpg"
+  },
+  "horst queck": {
+    "file": "horst-queck.jpg",
+    "author": "Wolfgang Kluge",
+    "license": "CC BY-SA 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horst_Queck_GDR_(1970).jpg"
+  },
+  "hubert neuper": {
+    "file": "hubert-neuper.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140307_Dancing_Stars_Hubert_Neuper_3633.jpg"
   },
   "hyun ki kim": {
     "file": "hyun-ki-kim.jpg",
@@ -677,6 +977,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igor_Medved_2003.jpg"
   },
+  "ildar fatchullin": {
+    "file": "ildar-fatchullin.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=16556"
+  },
   "ilja rosliakov": {
     "file": "ilja-rosliakov.jpg",
     "author": "Tadeusz Mieczyński",
@@ -688,6 +994,18 @@
     "author": "Clément Bucco-Lechat",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141220_-_Ilmir_Hazetdinov_1.jpg"
+  },
+  "ilya mizernykh": {
+    "file": "ilya-mizernykh.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=239926"
+  },
+  "ingemar mayr": {
+    "file": "ingemar-mayr.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=72235"
   },
   "isak andreas langmo": {
     "file": "isak-andreas-langmo.png",
@@ -761,6 +1079,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Mazoch-City_Cross_Sprint_2019.jpg"
   },
+  "jan ziobro": {
+    "file": "jan-ziobro.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4594.jpg"
+  },
   "jani soininen": {
     "file": "jani-soininen.jpg",
     "author": "Nelinjo",
@@ -778,6 +1102,18 @@
     "author": "Alexander Nilssen from Tromsø, Norway",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Janne_Happonen.jpg"
+  },
+  "janne vaatainen": {
+    "file": "janne-vaatainen.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_Zakopane_2010_-_Janne_V%C3%A4%C3%A4t%C3%A4inen.JPG"
+  },
+  "janne ylijervi": {
+    "file": "janne-ylijervi.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=67471"
   },
   "jannik faisst": {
     "file": "jannik-faisst.png",
@@ -815,6 +1151,12 @@
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jens_Salum%C3%A4e_(cropped).jpg"
   },
+  "jens weissflog": {
+    "file": "jens-weissflog.jpg",
+    "author": "Christian Bier",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-10-03_FIS_SGP_2017_Klingenthal_0_Jens_Wei%C3%9Fflog.jpg"
+  },
   "jernej damjan": {
     "file": "jernej-damjan.jpg",
     "author": "Clément Bucco-Lechat",
@@ -833,11 +1175,23 @@
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazoch_Ji%C5%99%C3%AD.jpg"
   },
+  "jiri raska": {
+    "file": "jiri-raska.jpg",
+    "author": "User:Stenyk - cropped, edited by User:Okino",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD_Ra%C5%A1ka_cropped.jpg"
+  },
   "joachim hauer": {
     "file": "joachim-hauer.jpg",
     "author": "Ailura",
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4596.jpg"
+  },
+  "joacim oedegaard bjoereng": {
+    "file": "joacim-oedegaard-bjoereng.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=192465"
   },
   "joakim aune": {
     "file": "joakim-aune.jpg",
@@ -858,6 +1212,12 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:JorgenOoliverStrom.jpg"
   },
   "johan erikson": {
+    "file": "johan-erikson.jpg",
+    "author": "Calle Eklund/V-wolf",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johan_Erikson_01.jpg"
+  },
+  "johan eriksson": {
     "file": "johan-erikson.jpg",
     "author": "Calle Eklund/V-wolf",
     "license": "CC BY 3.0",
@@ -899,11 +1259,23 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-30_COC_Klingenthal_Jonathan_Learoyd.jpg"
   },
+  "joonas ikonen": {
+    "file": "joonas-ikonen.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=101911"
+  },
   "jorgen oliver strom": {
     "file": "jorgen-oliver-strom.png",
     "author": "FIS",
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=219189"
+  },
+  "juha matti ruuskanen": {
+    "file": "juha-matti-ruuskanen.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=52447"
   },
   "julian musiol": {
     "file": "julian-musiol.jpg",
@@ -934,6 +1306,12 @@
     "author": "Bjoertvedt",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinkovec_Jure_SLO_IMG_9444_(cropped).JPG"
+  },
+  "juri kesseli": {
+    "file": "juri-kesseli.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=229759"
   },
   "jurij tepes": {
     "file": "jurij-tepes.jpg",
@@ -971,11 +1349,23 @@
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kacper_Tomasiak_(cropped).jpg"
   },
+  "kai bracht": {
+    "file": "kai-bracht.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=6767"
+  },
   "kai kovaljeff": {
     "file": "kai-kovaljeff.jpg",
     "author": "Tadeusz Mieczyński",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2009_Zakopane_-_Kai_Kovaljeff.JPG"
+  },
+  "kaimar vagul": {
+    "file": "kaimar-vagul.jpg",
+    "author": "Karli Saul",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaimar_Vagul,_suusah%C3%BCppaja_(cropped).jpg"
   },
   "kalle keituri": {
     "file": "kalle-keituri.jpg",
@@ -995,6 +1385,12 @@
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=190131"
   },
+  "kari ylianttila": {
+    "file": "kari-ylianttila.jpg",
+    "author": "Esko Sala / Helsingin Sanomat",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kari-Ylianttila-1972.jpg"
+  },
   "karl geiger": {
     "file": "karl-geiger.jpg",
     "author": "Ailura",
@@ -1007,11 +1403,23 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-01-22_Ski_Jumping_Competition_Round_Nordic_Mixed_Team_(2020_Winter_Youth_Olympics)_by_Sandro_Halank%E2%80%93313.jpg"
   },
+  "kazuya yoshioka": {
+    "file": "kazuya-yoshioka.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=67638"
+  },
   "kazuyoshi funaki": {
     "file": "kazuyoshi-funaki.jpg",
     "author": "Michitaro",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FunakiKazuyoshiOkuryama2014.jpg"
+  },
+  "keiichi sato": {
+    "file": "keiichi-sato.jpg",
+    "author": "Snoflaxe",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keiichi_Sat%C5%8D_-_Innsbruck_2020.jpg"
   },
   "kenneth gangnes": {
     "file": "kenneth-gangnes.jpg",
@@ -1067,6 +1475,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krhansen15022003.jpg"
   },
+  "kimmo yliriesto": {
+    "file": "kimmo-yliriesto.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=67479"
+  },
   "klemens joniak": {
     "file": "klemens-joniak.png",
     "author": "FIS",
@@ -1090,6 +1504,12 @@
     "author": "Snoflaxe",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kristoffer_Eriksen_Sundal_(NOR)_2024.jpg"
+  },
+  "kristoffer jaafs": {
+    "file": "kristoffer-jaafs.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=27332"
   },
   "krzysztof biegun": {
     "file": "krzysztof-biegun.jpg",
@@ -1121,6 +1541,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141221_-_Lauri_Asikainen.jpg"
   },
+  "lauri hakola": {
+    "file": "lauri-hakola.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=22852"
+  },
   "lovro kos": {
     "file": "lovro-kos.jpg",
     "author": "Nebojša Tejić",
@@ -1132,6 +1558,18 @@
     "author": "Christian Bier",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-30_COC_Klingenthal_Luca_Roth.jpg"
+  },
+  "ludvik zajc": {
+    "file": "ludvik-zajc.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludvik_Zajc_1968.jpg"
+  },
+  "lukas danek": {
+    "file": "lukas-danek.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190302_Seefeld_NK_8688.jpg"
   },
   "lukas hlava": {
     "file": "lukas-hlava.jpg",
@@ -1187,6 +1625,18 @@
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maxim_Anisimov.jpg"
   },
+  "maksim bartolj": {
+    "file": "maksim-bartolj.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=235721"
+  },
+  "manfred deckert": {
+    "file": "manfred-deckert.jpg",
+    "author": "Christian Bier",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-30_COC_Klingenthal_Manfred_Deckert.jpg"
+  },
   "manuel fettner": {
     "file": "manuel-fettner.jpg",
     "author": "InterWork Personalservice GmbH",
@@ -1211,6 +1661,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marco_Grigoli_Oslo_2011_(training,_large_hill).jpg"
   },
+  "marco steinauer": {
+    "file": "marco-steinauer.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=58533"
+  },
   "marco woergoetter": {
     "file": "marco-woergoetter.jpg",
     "author": "Martin Rulsch, Wikimedia Commons",
@@ -1222,6 +1678,12 @@
     "author": "Clément Bucco-Lechat",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Sommer_Grand_Prix_2014_-_20140809_-_Marinus_Kraus.jpg"
+  },
+  "mario innauer": {
+    "file": "mario-innauer.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=106376"
   },
   "marius lindvik": {
     "file": "marius-lindvik.jpg",
@@ -1240,6 +1702,18 @@
     "author": "Granada",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190302_FIS_NWSC_Seefeld_Medal_Ceremony_850_6840_Markus_Eisenbichler.jpg"
+  },
+  "markus mueller": {
+    "file": "markus-mueller.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=227609"
+  },
+  "markus rupitsch": {
+    "file": "markus-rupitsch.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=180707"
   },
   "markus schiffner": {
     "file": "markus-schiffner.jpg",
@@ -1265,6 +1739,18 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martin_Hoellwarth_Zakopane_2004_1.jpg"
   },
+  "martin koch": {
+    "file": "martin-koch.jpg",
+    "author": "Martin_Koch_(2011).jpg : Sławek derivative work: César ( talk )",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martin_Koch_(2011)_cropped.jpg"
+  },
+  "martin kunzle": {
+    "file": "martin-kunzle.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adams_Bulls_Eye_-_Martin_K%C3%BCnzle.jpg"
+  },
   "martin mesik": {
     "file": "martin-mesik.jpg",
     "author": "Alexander Nilssen from Tromsø, Norway",
@@ -1283,11 +1769,29 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mateusz_Rutkowski_Zakopane_2005_2.jpg"
   },
+  "mathias hafele": {
+    "file": "mathias-hafele.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=22707"
+  },
+  "matija vidic": {
+    "file": "matija-vidic.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=201747"
+  },
   "matjaz pungertar": {
     "file": "matjaz-pungertar.jpg",
     "author": "Clément Bucco-Lechat",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141220_-_Matjaz_Pungertar_2.jpg"
+  },
+  "matjaz zupan": {
+    "file": "matjaz-zupan.jpg",
+    "author": "User:Szoltys",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matja%C5%BE_Zupan.jpg"
   },
   "matthew soukup": {
     "file": "matthew-soukup.jpg",
@@ -1306,6 +1810,12 @@
     "author": "Sławek",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matti_Hautam%C3%A4ki_(2011).jpg"
+  },
+  "matti nykanen": {
+    "file": "matti-nykanen.jpg",
+    "author": "Jakke Nikkarinen / Suomen Moneta",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matti_Nyk%C3%A4nen_2014-01-30_001_(cropped).jpg"
   },
   "max unglaube": {
     "file": "max-unglaube.png",
@@ -1330,6 +1840,12 @@
     "author": "Snoflaxe",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maximilian_Steiner_-_Bad_Mitterndorf_2023_(1).jpg"
+  },
+  "michael glasder": {
+    "file": "michael-glasder.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=102483"
   },
   "michael hayboeck": {
     "file": "michael-hayboeck.jpg",
@@ -1360,6 +1876,12 @@
     "author": "Portal OX.PL",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michal_Dolezal_(2020).png"
+  },
+  "mika kojonkoski": {
+    "file": "mika-kojonkoski.jpg",
+    "author": "Soppakanuuna",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mika_Kojonkoski.jpg"
   },
   "mikhail maksimochkin": {
     "file": "mikhail-maksimochkin.jpg",
@@ -1403,11 +1925,23 @@
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161001_FIS_Sommer_Grand_Prix_Hinzenbach_4976.jpg"
   },
+  "nicholas alexander": {
+    "file": "nicholas-alexander.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=115912"
+  },
   "nicholas fairall": {
     "file": "nicholas-fairall.jpg",
     "author": "Alexander Nilssen from Tromsø, Norway",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicholas_Fairall.jpg"
+  },
+  "nicolas dessum": {
+    "file": "nicolas-dessum.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=13368"
   },
   "nicolas mayer": {
     "file": "nicolas-mayer.jpg",
@@ -1420,6 +1954,12 @@
     "author": "Snoflaxe",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niko_Kyt%C3%B6saho_-_Innsbruck_2020.jpg"
+  },
+  "nikolay kamenskiy": {
+    "file": "nikolay-kamenskiy.jpg",
+    "author": "Anonymous Unknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikolay_Kamensky_(1959).jpg"
   },
   "nikolay karpenko": {
     "file": "nikolay-karpenko.jpg",
@@ -1469,6 +2009,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pascal_Bodmer.JPG"
   },
+  "pascal kaelin": {
+    "file": "pascal-kaelin.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=143980"
+  },
   "pavel karelin": {
     "file": "pavel-karelin.jpg",
     "author": "Tadeusz Mieczyński",
@@ -1480,6 +2026,18 @@
     "author": "Christian Bier",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-30_COC_Klingenthal_Pawe%C5%82_W%C4%85sek.jpg"
+  },
+  "pekka niemela": {
+    "file": "pekka-niemela.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pekka_Niemel%C3%A4_Oslo_2011_(team,_normal_hill).jpg"
+  },
+  "pekka salminen": {
+    "file": "pekka-salminen.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=53229"
   },
   "peter frenette": {
     "file": "peter-frenette.jpg",
@@ -1553,6 +2111,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Primo%C5%BE_Urh-Zupan_2003.jpg"
   },
+  "radek rydl": {
+    "file": "radek-rydl.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=204186"
+  },
   "radik zhaparov": {
     "file": "radik-zhaparov.jpg",
     "author": "Sławek",
@@ -1564,6 +2128,30 @@
     "author": "Tadeusz Mieczyński",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_Zakopane_2008_-_Rafa%C5%82_%C5%9Ali%C5%BC.jpg"
+  },
+  "raffael zimmermann": {
+    "file": "raffael-zimmermann.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=204073"
+  },
+  "reinhard hess": {
+    "file": "reinhard-hess.jpg",
+    "author": "No machine-readable author provided. R. L. 68 assumed (based on copyright claims).",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinhard_He%C3%9F.jpeg"
+  },
+  "reinhard schwarzenberger": {
+    "file": "reinhard-schwarzenberger.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=55170"
+  },
+  "remo imhof": {
+    "file": "remo-imhof.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=204197"
   },
   "ren nikaido": {
     "file": "ren-nikaido.png",
@@ -1600,6 +2188,12 @@
     "author": "Alexander Nilssen from Tromsø, Norway",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roar_Lj%C3%B8kels%C3%B8y_2005.jpg"
+  },
+  "robert hrgota": {
+    "file": "robert-hrgota.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=108516"
   },
   "robert johansson": {
     "file": "robert-johansson.jpg",
@@ -1667,11 +2261,23 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rok_Urbanc_Zakopane_2007_2.jpg"
   },
+  "roland mueller": {
+    "file": "roland-mueller.jpg",
+    "author": "Alexander Nilssen",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mueller_Roland.jpg"
+  },
   "roman koudelka": {
     "file": "roman-koudelka.jpg",
     "author": "Clément Bucco-Lechat",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Sommer_Grand_Prix_2014_-_20140809_-_Roman_Koudelka.jpg"
+  },
+  "roman sergeevich trofimov": {
+    "file": "roman-sergeevich-trofimov.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman-Sergeevich_Trofimov_Oslo_2011_(training)_(cropped).jpg"
   },
   "ronan lamy chappuis": {
     "file": "ronan-lamy-chappuis.jpg",
@@ -1691,6 +2297,12 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryoyu_Kobayashi_in_Wisla_(2018).jpg"
   },
+  "sakutaro kobayashi": {
+    "file": "sakutaro-kobayashi.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=223050"
+  },
   "sami heiskanen": {
     "file": "sami-heiskanen.jpg",
     "author": "Tadeusz Mieczyński",
@@ -1702,6 +2314,18 @@
     "author": "Otto Karikoski",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sami_Niemi_Lahti_2014.jpg"
+  },
+  "sander vossan eriksen": {
+    "file": "sander-vossan-eriksen.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=209871"
+  },
+  "sandro hauswirth": {
+    "file": "sandro-hauswirth.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=182595"
   },
   "sebastian colloredo": {
     "file": "sebastian-colloredo.jpg",
@@ -1715,6 +2339,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141221_-_Seou_Choi.jpg"
   },
+  "sepp bradl": {
+    "file": "sepp-bradl.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Josef_Bradl.JPG"
+  },
   "sergey tkachenko": {
     "file": "sergey-tkachenko.jpg",
     "author": "Ailura",
@@ -1727,6 +2357,12 @@
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4624.jpg"
   },
+  "shingo ueno": {
+    "file": "shingo-ueno.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=62934"
+  },
   "shohei tochimoto": {
     "file": "shohei-tochimoto.jpg",
     "author": "Clément Bucco-Lechat",
@@ -1738,6 +2374,12 @@
     "author": "Bjoertvedt",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shohei_Tochimoto_(JAP).JPG"
+  },
+  "sigrud pettersen": {
+    "file": "sigurd-pettersen.jpg",
+    "author": "Alexander Nilssen from Tromsø, Norway",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigurd_Pettersen_2009.jpg"
   },
   "sigurd pettersen": {
     "file": "sigurd-pettersen.jpg",
@@ -1757,11 +2399,59 @@
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simon_Ammann_(2011).jpg"
   },
+  "simon greiderer": {
+    "file": "simon-greiderer.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=147017"
+  },
+  "sindre ulven joergensen": {
+    "file": "sindre-ulven-joergensen.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=227853"
+  },
   "solve jokerud strand": {
     "file": "solve-jokerud-strand.png",
     "author": "FIS",
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=236223"
+  },
+  "sondre ringen": {
+    "file": "sondre-ringen.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=204489"
+  },
+  "stanislav filimonov": {
+    "file": "stanislav-filimonov.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=17116"
+  },
+  "stefan horngacher": {
+    "file": "stefan-horngacher.jpg",
+    "author": "AVIA Deutschland GmbH",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stefan_Horngacher_2018.jpg"
+  },
+  "stefan huber": {
+    "file": "stefan-huber.jpg",
+    "author": "Ailura",
+    "license": "CC BY-SA 3.0 at",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4633.jpg"
+  },
+  "stefan hula": {
+    "file": "stefan-hula.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=73229"
+  },
+  "stefan kaiser": {
+    "file": "stefan-kaiser.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=28940"
   },
   "stefan kraft": {
     "file": "stefan-kraft.jpg",
@@ -1780,6 +2470,18 @@
     "author": "A.Nilssen",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Read_Stefan.jpg"
+  },
+  "stefan thurnbichler": {
+    "file": "stefan-thurnbichler.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=61496"
+  },
+  "stefano chiapolino": {
+    "file": "stefano-chiapolino.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=71838"
   },
   "stephan embacher": {
     "file": "stephan-embacher.jpg",
@@ -1829,6 +2531,12 @@
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tate_Frantz_-_Bischofshofen_2025.jpg"
   },
+  "teppei takano": {
+    "file": "teppei-takano.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=60347"
+  },
   "thomas aasen markeng": {
     "file": "thomas-aasen-markeng.jpg",
     "author": "Ailura",
@@ -1841,6 +2549,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141220_-_Thomas_Diethart_2.jpg"
   },
+  "thomas hofer": {
+    "file": "thomas-hofer.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=147016"
+  },
   "thomas lackner": {
     "file": "thomas-lackner.jpg",
     "author": "Christian Bier",
@@ -1852,6 +2566,12 @@
     "author": "Austrian Airlines from Austria",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Morgenstern_departure_to_Sochi.jpg"
+  },
+  "thomas thurnbichler": {
+    "file": "thomas-thurnbichler.jpg",
+    "author": "Manfred Werner - Tsui",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Thurnbichler,_Tag_des_Sports_2009.jpg"
   },
   "tilen bartol": {
     "file": "tilen-bartol.jpg",
@@ -1870,6 +2590,12 @@
     "author": "FIS",
     "license": "© FIS",
     "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=174269"
+  },
+  "tobias bogner": {
+    "file": "tobias-bogner.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=99966"
   },
   "tom hilde": {
     "file": "tom-hilde.jpg",
@@ -1931,11 +2657,29 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-30_COC_Klingenthal_Tomofumi_Naito.jpg"
   },
+  "toni innauer": {
+    "file": "toni-innauer.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toni_Innauer_Val_di_Fiemme_2013_(normal_hill_individual).jpg"
+  },
   "toni nieminen": {
     "file": "toni-nieminen.jpg",
     "author": "Unknown authorUnknown author",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toni_Nieminen_(FIN)_1992.jpg"
+  },
+  "toralf engan": {
+    "file": "toralf-engan.jpg",
+    "author": "Unknown ( Scanpix )",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toralf_Engan_1962.jpg"
+  },
+  "torgeir brandtzaeg": {
+    "file": "torgeir-brandtzaeg.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torgeir_Brandtzaeg_1964b.jpg"
   },
   "tsuyoshi ichinohe": {
     "file": "tsuyoshi-ichinohe.jpg",
@@ -1955,6 +2699,24 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-01-22_Ski_Jumping_Competition_Round_Nordic_Mixed_Team_(2020_Winter_Youth_Olympics)_by_Sandro_Halank%E2%80%93348.jpg"
   },
+  "valery kobelev": {
+    "file": "valery-kobelev.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2003_Zakopane_-_Kobelev.jpg"
+  },
+  "vasja bajc": {
+    "file": "vasja-bajc.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasja_Bajc_2009.jpg"
+  },
+  "vegard haukoe sklett": {
+    "file": "vegard-sklett.jpg",
+    "author": "Sławek",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegard_Sklett.jpg"
+  },
   "vegard sklett": {
     "file": "vegard-sklett.jpg",
     "author": "Sławek",
@@ -1966,6 +2728,12 @@
     "author": "Piotr Drabik from Poland",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegard_Swensen_(6861388025).jpg"
+  },
+  "veikko kankkonen": {
+    "file": "veikko-kankkonen.jpg",
+    "author": "Harry Pot for Anefo ]]",
+    "license": "CC BY-SA 3.0 nl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veikko_Kankkonen_1964.jpg"
   },
   "veli matti lindstroem": {
     "file": "veli-matti-lindstroem.jpg",
@@ -2039,6 +2807,18 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volodymyr_Boshchuk_Oslo_2011_(training,_large_hill).jpg"
   },
+  "werner schuster": {
+    "file": "werner-schuster.jpg",
+    "author": "Tadeusz Mieczyński",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Werner_Schuster_Oslo_2011.jpg"
+  },
+  "william rhoads": {
+    "file": "william-rhoads.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=167385"
+  },
   "wojciech gasienica kotelnicki": {
     "file": "wojciech-gasienica-kotelnicki.jpg",
     "author": "Tadeusz Mieczyński",
@@ -2063,6 +2843,12 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141221_-_Wolfgang_Loitzl.jpg"
   },
+  "wolfgang steiert": {
+    "file": "wolfgang-steiert.jpg",
+    "author": "Nawi112",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WolfgangSteiert.jpg"
+  },
   "yanick wasser": {
     "file": "yanick-wasser.jpg",
     "author": "Martin Rulsch, Wikimedia Commons",
@@ -2081,17 +2867,41 @@
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Jumping_World_Cup_2014_-_Engelberg_-_20141221_-_Seou_Choi.jpg"
   },
+  "yuken iwasa": {
+    "file": "yuken-iwasa.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=182557"
+  },
+  "yukio sakano": {
+    "file": "yukio-sakano.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=53125"
+  },
   "yukiya sato": {
     "file": "yukiya-sato.jpg",
     "author": "Ailura",
     "license": "CC BY-SA 3.0 at",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190301_Seefeld_SJ_8608.jpg"
   },
+  "yusuke kaneko": {
+    "file": "yusuke-kaneko.jpg",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=29228"
+  },
   "yuta watase": {
     "file": "yuta-watase.jpg",
     "author": "Bjoertvedt",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watase_Yuta_JPN_IMG_9187.JPG"
+  },
+  "yuto nakamura": {
+    "file": "yuto-nakamura.png",
+    "author": "FIS",
+    "license": "© FIS",
+    "sourceUrl": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=237825"
   },
   "zak mogel": {
     "file": "zak-mogel.jpg",

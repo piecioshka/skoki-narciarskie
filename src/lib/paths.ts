@@ -27,6 +27,11 @@ export function calendarPath(lang: Lang, seasonId: string): string {
   return url(`/${lang}/${seasonId}/calendar.ics`);
 }
 
+/** Data of the cards shown over people, fetched by the page script. */
+export function peoplePath(lang: Lang): string {
+  return url(`/${lang}/people.json`);
+}
+
 export function tournamentsPath(lang: Lang): string {
   return routeUrl(lang, { name: 'tournaments' });
 }

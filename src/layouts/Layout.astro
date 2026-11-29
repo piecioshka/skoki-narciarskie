@@ -9,6 +9,7 @@ import {
   creditsPath,
   homePath,
   notificationsPath,
+  peoplePath,
   routeUrl,
   url,
 } from '../lib/paths';
@@ -120,7 +121,7 @@ const jsonLdText = jsonLd
       <script is:inline type="application/ld+json" set:html={jsonLdText} />
     )}
   </head>
-  <body>
+  <body data-people-url={peoplePath(lang)}>
     <a class="skip-link" href="#content">
       {dict.skipToContent}
     </a>

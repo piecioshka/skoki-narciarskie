@@ -1,6 +1,6 @@
 // Parser of the podiums tab of a FIS athlete biography. Runtime imports carry
 // the `.ts` extension: the careers script runs this module directly under Node.
-import { htmlToText } from './html-text.ts';
+import { decodeEntities, htmlToText } from './html-text.ts';
 
 export interface CareerPodiums {
   wins: number;
@@ -28,4 +28,27 @@ export function parsePodiums(html: string): CareerPodiums {
     totals.third += numbers[index + 3] ?? 0;
   }
   return totals;
+}
+
+export interface AthleteProfile {
+  /** ISO date, or only the year when FIS publishes no more. */
+  birthDate: string | null;
+  club: string | null;
+}
+
+/** Reads the header of a FIS athlete biography: birth date and club. */
+export function parseProfile(html: string): AthleteProfile {
+  const birth =
+    /id="Birthdate">[\s\S]*?profile-info__value[^>]*>\s*(?:(\d{2})-(\d{2})-)?(\d{4})\s*</.exec(
+      html,
+    );
+  const [, day, month, year] = birth ?? [];
+  const club = decodeEntities(
+    /athlete-profile__team[^>]*>([^<]*)</.exec(html)?.[1] ?? '',
+  ).trim();
+
+  return {
+    birthDate: year ? (day && month ? `${year}-${month}-${day}` : year) : null,
+    club: club || null,
+  };
 }

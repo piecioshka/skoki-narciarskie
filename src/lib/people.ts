@@ -1,6 +1,7 @@
 import type { ImageMetadata } from 'astro';
 import { z } from 'zod';
 import rawAvatars from '../data/avatars.json';
+import rawPeople from '../data/people.json';
 
 // Portraits of athletes and coaches from Wikimedia Commons, keyed by the
 // person's name without diacritics (FIS spells names in plain ASCII).
@@ -14,6 +15,15 @@ const avatarSchema = z.record(
   }),
 );
 const avatars = avatarSchema.parse(rawAvatars);
+// Birth dates from Wikidata, under the same keys: of people without a FIS
+// biography in the data (coaches, staff, tournament winners of the past) and
+// of athletes for whom FIS publishes only the year.
+const birthDates = z
+  .record(
+    z.string(),
+    z.object({ birthDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }),
+  )
+  .parse(rawPeople);
 const images = import.meta.glob<ImageMetadata>(
   '../assets/people/*.{jpg,jpeg,png,webp}',
   { eager: true, import: 'default' },
@@ -24,21 +34,45 @@ export function toPersonKey(name: string): string {
   return name
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
     .replace(/ł/g, 'l')
-    .replace(/Ł/g, 'L')
     .replace(/ø/g, 'o')
     .replace(/æ/g, 'ae')
     .replace(/ß/g, 'ss')
-    .toLowerCase()
     .replace(/[^a-z ]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
+/**
+ * Folds the transliterations of one name to the same key: FIS writes "Hoerl"
+ * and "Haare" where other sources have "Hörl" and "Håre".
+ */
+export function toLooseKey(key: string): string {
+  return key.replace(/ae|oe|ue|aa/g, (pair) => pair.charAt(0));
+}
+
+const avatarsByLooseKey = new Map(
+  Object.entries(avatars).map(([key, avatar]) => [toLooseKey(key), avatar]),
+);
+
 export function getAvatar(name: string): ImageMetadata | undefined {
-  const avatar = avatars[toPersonKey(name)];
+  const key = toPersonKey(name);
+  const avatar = avatars[key] ?? avatarsByLooseKey.get(toLooseKey(key));
 
   return avatar ? images[`../assets/people/${avatar.file}`] : undefined;
+}
+
+const birthDatesByLooseKey = new Map(
+  Object.entries(birthDates).map(([key, person]) => [toLooseKey(key), person]),
+);
+
+/** Birth date from Wikidata, for people the FIS data does not cover. */
+export function getKnownBirthDate(name: string): string | undefined {
+  const key = toPersonKey(name);
+
+  return (birthDates[key] ?? birthDatesByLooseKey.get(toLooseKey(key)))
+    ?.birthDate;
 }
 
 export function getInitials(name: string): string {

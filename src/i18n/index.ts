@@ -124,6 +124,11 @@ interface Dictionary {
   seasonsCount: string;
   bestRank: string;
   competitionWins: string;
+  bestOverallRank: string;
+  worldCupSeasons: string;
+  worldCupPoints: string;
+  born: string;
+  club: string;
   competitionWinsNote: () => string;
   trophies: string;
   teamResults: string;
@@ -380,6 +385,11 @@ const pl: Dictionary = {
   seasonsCount: 'Sezony',
   bestRank: 'Najlepsze miejsce',
   competitionWins: 'Zwycięstwa / podia',
+  bestOverallRank: 'Najlepsze miejsce w PŚ',
+  worldCupSeasons: 'Sezony z punktami PŚ',
+  worldCupPoints: 'Punkty PŚ',
+  born: 'Data urodzenia',
+  club: 'Klub',
   competitionWinsNote: () =>
     'Zwycięstwa i podia to konkursy indywidualne Pucharu Świata w całej karierze, według FIS.',
   trophies: 'Trofea',
@@ -681,6 +691,11 @@ const en: Dictionary = {
   seasonsCount: 'Seasons',
   bestRank: 'Best rank',
   competitionWins: 'Wins / podiums',
+  bestOverallRank: 'Best overall rank',
+  worldCupSeasons: 'Seasons with World Cup points',
+  worldCupPoints: 'World Cup points',
+  born: 'Born',
+  club: 'Club',
   competitionWinsNote: () =>
     'Wins and podiums are individual World Cup competitions over the whole career, as counted by FIS.',
   trophies: 'Trophies',

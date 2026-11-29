@@ -1555,6 +1555,106 @@ a[href^='http']:not(.icon-button)::after {
   color: var(--pal-text-muted);
 }
 
+/* Card over a person: larger portrait, country, birth date, achievements.
+   It is a popover (top layer) tied to the hovered name by anchor positioning,
+   and flips to the other side when it would leave the viewport. */
+
+.person-card-anchor {
+  anchor-name: --person-card;
+}
+
+.person-card {
+  position: fixed;
+  position-anchor: --person-card;
+  inset: auto;
+  top: anchor(bottom);
+  left: anchor(left);
+  position-try-fallbacks:
+    flip-block,
+    flip-inline,
+    flip-block flip-inline;
+  width: max-content;
+  max-width: min(24rem, calc(100vw - 2rem));
+  margin: 0.375rem 0;
+  padding: 0.75rem;
+  border: 1px solid var(--pal-border);
+  border-radius: var(--pal-radius);
+  background: var(--pal-bg);
+  color: var(--pal-text);
+  font-size: var(--pal-font-size-sm);
+  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.25);
+  pointer-events: none;
+}
+
+/* On a narrow screen the card takes the whole width and only its vertical
+   place follows the name. */
+@media (max-width: 40rem) {
+  .person-card {
+    right: 1rem;
+    left: 1rem;
+    width: auto;
+    max-width: none;
+    position-try-fallbacks: flip-block;
+  }
+}
+
+.person-card:popover-open {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.person-card__photo {
+  flex: none;
+  /* Small portraits keep their own size instead of being blown up. */
+  width: auto;
+  max-width: 7.5rem;
+  height: auto;
+  max-height: 11rem;
+  border-radius: var(--pal-radius);
+  background: var(--pal-button-bg);
+}
+
+.person-card__body {
+  min-width: 0;
+}
+
+.person-card__name {
+  margin: 0;
+  font-size: var(--pal-font-size-base);
+  font-weight: var(--pal-font-weight-semibold);
+}
+
+.person-card__country {
+  margin: 0.125rem 0 0;
+  color: var(--pal-text-muted);
+}
+
+.person-card__facts {
+  margin: 0.5rem 0 0;
+}
+
+.person-card__fact {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: space-between;
+}
+
+.person-card__fact + .person-card__fact {
+  margin-top: 0.25rem;
+}
+
+.person-card__label {
+  flex: none;
+  color: var(--pal-text-muted);
+}
+
+.person-card__value {
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
 /* Wide tables scroll inside their frame instead of widening the page. */
 .table-wrap--scroll {
   overflow-x: auto;

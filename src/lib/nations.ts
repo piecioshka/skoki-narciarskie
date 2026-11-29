@@ -1,5 +1,4 @@
-import { z } from 'zod';
-import rawCareers from '../data/careers.json';
+import { getCareer } from './careers';
 import { toPersonKey } from './people';
 import type { CompetitionKind } from './schema';
 import { getSeasons } from './seasons';
@@ -53,13 +52,6 @@ export interface NationSummary {
   athletes: AthleteSummary[];
   teamResults: TeamResult[];
 }
-
-const careers = z
-  .record(
-    z.string(),
-    z.object({ wins: z.number(), second: z.number(), third: z.number() }),
-  )
-  .parse(rawCareers);
 
 const TEAM_KINDS: CompetitionKind[] = ['team', 'super-team', 'mixed-team'];
 
@@ -116,7 +108,7 @@ function addTournamentWins(athletes: AthleteSummary[]): void {
  */
 function addCompetitionResults(athletes: AthleteSummary[]): void {
   for (const athlete of athletes) {
-    const career = careers[String(athlete.fisCompetitorId)];
+    const career = getCareer(athlete.fisCompetitorId);
 
     if (career) {
       athlete.wins = career.wins;

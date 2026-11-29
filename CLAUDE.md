@@ -15,6 +15,7 @@ A public static site with the Ski Jumping World Cup schedule: next competition w
 - `src/pages/[lang]/` holds the views, `e2e/specs/` drives the built site
 - `src/data/programs/` and `src/assets/programs/` hold the gallery of handwritten programs
 - `src/data/standings/` is refreshed by `npm run standings`, `src/data/teams/` is edited by hand
+- `src/lib/person-cards.ts` builds the hover card of every person; `/[lang]/people.json` carries it to `src/scripts/person-card.ts`
 - `tmp/` takes logs, screenshots and throwaway scripts, and is ignored by git
 
 ## Conventions

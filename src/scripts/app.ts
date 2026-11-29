@@ -13,6 +13,7 @@ import { setupPosterExport } from './poster-export';
 import { setupAlertLog } from './alert-log';
 import { setupLiveFavicon } from './live-favicon';
 import { getLang, store } from './page';
+import { setupPersonCard } from './person-card';
 import { setupStartAlerts } from './start-alerts';
 
 const MAX_UPCOMING_EVENTS = 3;
@@ -509,6 +510,7 @@ function setup(): void {
   showLocalTimes();
 
   setupAlertLog();
+  setupPersonCard();
 
   const checkStartAlerts = setupStartAlerts();
   const updateFavicon = setupLiveFavicon();

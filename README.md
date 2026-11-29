@@ -19,6 +19,7 @@ Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy kon
 - 🗺️ Mapy miejsc zawodów i wszystkich skoczni
 - 🌐 Strony reprezentacji: punkty, trofea i wyniki drużynowe zawodników każdego kraju
 - 🧑‍🏫 Kadry i sztaby szkoleniowe 11 reprezentacji
+- 🪪 Dymek zawodnika i trenera: większe zdjęcie, kraj, data urodzenia i osiągnięcia _(po najechaniu kursorem)_
 - ⚖️ Sędziowie i delegaci techniczni zawodów
 - 🖼️ Galeria odręcznych programów na każdy weekend
 - 🌍 Godziny w strefie czasowej widza _(przeliczane w przeglądarce)_

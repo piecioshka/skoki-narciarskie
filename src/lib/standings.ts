@@ -24,14 +24,24 @@ export function getStandings(seasonId: string): Standings | undefined {
   return allStandings.find((item) => item.season === seasonId);
 }
 
+const allTeams = Object.values(teamsFiles).map((raw) => teamsSchema.parse(raw));
+
+/** Squads of every nation in every season the data has. */
+export function getAllTeams(): { nation: string; squads: NationTeams }[] {
+  return allTeams.flatMap((file) =>
+    Object.entries(file.nations).map(([nation, squads]) => ({
+      nation,
+      squads: { ...squads, season: file.season },
+    })),
+  );
+}
+
 /** Squads of one nation for a season, if they are in the data. */
 export function getTeams(
   seasonId: string,
   nation: string,
 ): NationTeams | undefined {
-  const file = Object.values(teamsFiles)
-    .map((raw) => teamsSchema.parse(raw))
-    .find((item) => item.season === seasonId);
+  const file = allTeams.find((item) => item.season === seasonId);
   const squads = file?.nations[nation];
 
   return squads ? { ...squads, season: seasonId } : undefined;
@@ -43,6 +53,11 @@ export function getStandingsSeasons(): string[] {
 }
 
 const coaches = coachesSchema.parse(rawCoaches);
+
+/** Tenures of the head coaches, keyed by FIS nation code. */
+export function getCoachTenures(): typeof coaches {
+  return coaches;
+}
 
 /** Head coach of a nation in a season, when the data knows it. */
 export function getHeadCoach(

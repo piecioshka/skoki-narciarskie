@@ -156,6 +156,17 @@ Wszystkie zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach. Au
 
 Portret trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika.
 
+Klucz osoby nie rozróżnia transliteracji: `Hoerl` i `Hörl` albo `Haare` i `Håre` trafiają na ten sam portret (`toLooseKey` w `src/lib/people.ts`).
+
+## Dymek osoby
+
+Najechanie kursorem na osobę z portretem (albo fokus klawiaturą na jej linku) pokazuje dymek: większe zdjęcie, kraj, datę urodzenia, klub i osiągnięcia. `Esc` go chowa.
+
+- dane składa `src/lib/person-cards.ts` z klasyfikacji, `careers.json`, turniejów, kadr i trenerów, raz na język
+- trafiają do jednego pliku na język, `/[lang]/people.json` (`src/pages/[lang]/people.json.ts`), który skrypt strony pobiera dopiero przy pierwszym najechaniu
+- `src/scripts/person-card.ts` wiąże dymek z każdym elementem `data-person` (dodaje go komponent `Avatar`); nowe miejsce z portretem dostaje dymek bez dodatkowej pracy
+- dymek to popover pozycjonowany przez CSS anchor positioning (`.person-card` w `global.css`), bez liczenia pozycji w JS; przeglądarka bez tej funkcji po prostu go nie pokazuje
+
 ## Reprezentacje
 
 Strony `/[lang]/nations/` i `/[lang]/nations/[kod]/` nie mają własnych danych: `src/lib/nations.ts` sumuje punkty z plików klasyfikacji (od 2000/2001), liczy Kryształowe Kule, zwycięstwa w turniejach oraz zwycięstwa, podia i wyniki drużynowe z zaimportowanych sezonów.
@@ -166,7 +177,8 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 
 ## Kariery, trenerzy i składy
 
-- `npm run careers` pobiera z biografii FIS zwycięstwa i podia w konkursach indywidualnych PŚ dla zawodników, którzy choć raz skończyli sezon w czołowej trzydziestce, i zapisuje je do `src/data/careers.json`.
+- `npm run careers` pobiera biografię FIS każdego zawodnika z danych (klasyfikacje, wyniki konkursów, polskie listy startowe) i zapisuje do `src/data/careers.json` zwycięstwa i podia w konkursach indywidualnych PŚ, datę urodzenia i klub. To kilkaset zapytań w odstępach 3 s, więc pierwszy przebieg trwa ok. 25 minut; kolejne korzystają z `tmp/fis-cache/`.
+- `src/data/people.json` trzyma daty urodzenia z Wikidata, pod tym samym kluczem co portrety: osób bez biografii FIS w danych (trenerzy, sztab, dawni zwycięzcy turniejów) oraz zawodników, którym FIS podaje tylko rok urodzenia. Pełna data z FIS ma pierwszeństwo, a data z Wikidata trafia do pliku tylko wtedy, gdy zgadza się z rokiem z FIS.
 - `src/data/coaches.json` to trenerzy główni reprezentacji jako kadencje pełnych sezonów (`from`, `to`); sezon należy do trenera, który go zaczynał. Sezony bez pewnego źródła zostają bez wpisu.
 - `src/data/teams/<sezon>.json` trzyma kadry wszystkich krajów pod kluczem `nations` (kod FIS). Grupa może mieć własną nazwę (`name`), inaczej dostaje ogólną etykietę według `id` (`a`, `b`, `national`).
 

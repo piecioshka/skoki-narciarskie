@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parsePodiums } from './fis-careers';
+import { parsePodiums, parseProfile } from './fis-careers';
 
 function podiumsPage(rows: [number, number, number, number, number][]) {
   const body = rows
@@ -36,6 +36,44 @@ describe('parsePodiums', () => {
       wins: 0,
       second: 0,
       third: 0,
+    });
+  });
+});
+
+function profilePage(birthdate: string, club: string) {
+  return `
+    <div class="athlete-profile__team spacer__section">${club}</div>
+    <ul class="profile-info">
+      <li class="profile-info__entry" id="FIS Code">
+        <span class="profile-info__field">FIS Code</span>
+        <span class="profile-info__value">8281</span>
+      </li>
+      <li class="profile-info__entry" id="Birthdate">
+        <span class="profile-info__field">Birthdate</span>
+        <span class="profile-info__value hidden-xs">${birthdate}</span>
+        <span class="profile-info__value hidden-sm-up">2006</span>
+      </li>
+    </ul>`;
+}
+
+describe('parseProfile', () => {
+  it('reads the birth date as an ISO date and the club', () => {
+    expect(parseProfile(profilePage('12-01-2006', 'SC Kitzb&amp;hel'))).toEqual(
+      { birthDate: '2006-01-12', club: 'SC Kitzb&hel' },
+    );
+  });
+
+  it('keeps only the year when FIS gives no day', () => {
+    expect(parseProfile(profilePage('1987', ''))).toEqual({
+      birthDate: '1987',
+      club: null,
+    });
+  });
+
+  it('gives nulls for a page without a profile', () => {
+    expect(parseProfile('<p>Not found</p>')).toEqual({
+      birthDate: null,
+      club: null,
     });
   });
 });
