@@ -48,7 +48,7 @@ interface Dictionary {
   nationsCupTitle: (season: string) => string;
   nationsCupLead: string;
   nationsCupNotStarted: string;
-  onlyPoles: string;
+  filterByNation: string;
   rank: string;
   athlete: string;
   country: string;
@@ -282,7 +282,7 @@ const pl: Dictionary = {
     'Oficjalna klasyfikacja drużynowa FIS: punkty wszystkich zawodników danego kraju w Pucharze Świata mężczyzn, razem z konkursami drużynowymi.',
   nationsCupNotStarted:
     'Sezon jeszcze się nie zaczął. Puchar Narodów pojawi się po pierwszym konkursie.',
-  onlyPoles: 'Tylko Polacy',
+  filterByNation: 'Filtruj według kraju',
   rank: 'Miejsce',
   athlete: 'Zawodnik',
   country: 'Kraj',
@@ -588,7 +588,7 @@ const en: Dictionary = {
     "The official FIS team classification: points of all athletes of a country in the men's World Cup, team competitions included.",
   nationsCupNotStarted:
     'The season has not started yet. The Nations Cup will appear after the first competition.',
-  onlyPoles: 'Poles only',
+  filterByNation: 'Filter by country',
   rank: 'Rank',
   athlete: 'Athlete',
   country: 'Country',

@@ -13,7 +13,7 @@ Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy kon
 - 📺 Linki do polskich nadawców i do wyników na żywo w serwisie FIS
 - 🗄️ Archiwum poprzednich sezonów z podium każdego konkursu
 - 📖 Zasady skoków objaśnione na schematach
-- 🏆 Klasyfikacja generalna od sezonu 2000/2001 _(z filtrem "Tylko Polacy")_
+- 🏆 Klasyfikacja generalna od sezonu 2000/2001 _(z datą urodzenia i filtrem krajów)_
 - 🥇 Profile turniejów: Turniej Czterech Skoczni, Raw Air, Planica7 i inne, z zasadami i zwycięzcami
 - 🏔️ Profile skoczni ze zdjęciem: punkt K, rozmiar, rekord, parametry profilu, ciekawostki i rozegrane konkursy
 - 🗺️ Mapy miejsc zawodów i wszystkich skoczni

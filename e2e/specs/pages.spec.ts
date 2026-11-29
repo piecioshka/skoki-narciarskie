@@ -97,36 +97,48 @@ test.describe('standings', () => {
     );
   });
 
-  test('"Tylko Polacy" hides athletes from other countries', async ({
+  test('nation tags leave only the athletes of the pressed countries', async ({
     page,
   }) => {
     await page.goto('/pl/2025-2026/standings/');
 
-    const button = page.getByRole('button', { name: 'Tylko Polacy' });
+    const tags = page.getByRole('group', { name: 'Filtruj według kraju' });
+    const poland = tags.getByRole('button', { name: /POL/ });
     const visibleRows = page.locator('.table__row:visible');
 
+    await expect(tags.getByRole('button').first()).toContainText('POL');
+    await expect(poland).toContainText('8');
     await expect(visibleRows).toHaveCount(77);
-    await button.click();
-    await expect(button).toHaveAttribute('aria-pressed', 'true');
+    await poland.click();
+    await expect(poland).toHaveAttribute('aria-pressed', 'true');
     await expect(visibleRows).toHaveCount(8);
     await expect(visibleRows.first()).toContainText('Kacper Tomasiak');
-    await button.click();
+    await tags.getByRole('button', { name: /SLO/ }).click();
+    await expect(visibleRows.first()).toContainText('Domen Prevc');
+    await expect(
+      page.locator(
+        '.table__row:visible:not([data-nation="POL"]):not([data-nation="SLO"])',
+      ),
+    ).toHaveCount(0);
+    await tags.getByRole('button', { name: /SLO/ }).click();
+    await poland.click();
     await expect(visibleRows).toHaveCount(77);
   });
 
-  test('"Tylko Polacy" is remembered when switching seasons', async ({
+  test('pressed nation tags are remembered when switching seasons', async ({
     page,
   }) => {
     await page.goto('/pl/2022-2023/standings/');
-    await page.getByRole('button', { name: 'Tylko Polacy' }).click();
+    await page.getByRole('button', { name: /POL/ }).click();
     await page
       .locator('.season-switch')
       .getByRole('link', { name: '2021/2022' })
       .click();
     await expect(page).toHaveURL(/\/2021-2022\/standings\/$/);
-    await expect(
-      page.getByRole('button', { name: 'Tylko Polacy' }),
-    ).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.getByRole('button', { name: /POL/ })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
     await expect(
       page.locator('.table__row:visible:not(.table__row--home)'),
     ).toHaveCount(0);
@@ -145,6 +157,7 @@ test.describe('standings', () => {
       'Miejsce',
       'Zawodnik',
       'Kraj',
+      'Data urodzenia',
       'Punkty',
     ]);
   });

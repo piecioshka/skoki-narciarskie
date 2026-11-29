@@ -2,6 +2,7 @@ import type { ImageMetadata } from 'astro';
 import { z } from 'zod';
 import rawAvatars from '../data/avatars.json';
 import rawPeople from '../data/people.json';
+import { getCareer } from './careers';
 
 // Portraits of athletes and coaches from Wikimedia Commons, keyed by the
 // person's name without diacritics (FIS spells names in plain ASCII).
@@ -73,6 +74,24 @@ export function getKnownBirthDate(name: string): string | undefined {
 
   return (birthDates[key] ?? birthDatesByLooseKey.get(toLooseKey(key)))
     ?.birthDate;
+}
+
+/**
+ * Birth date of a person: an ISO date, or only the year when no source has
+ * more. FIS gives most athletes only the year, so a full date wins.
+ */
+export function getBirthDate(
+  name: string,
+  fisCompetitorId?: number,
+): string | undefined {
+  const fisDate =
+    fisCompetitorId === undefined
+      ? undefined
+      : getCareer(fisCompetitorId)?.birthDate;
+
+  return fisDate && fisDate.length > 4
+    ? fisDate
+    : (getKnownBirthDate(name) ?? fisDate);
 }
 
 export function getInitials(name: string): string {

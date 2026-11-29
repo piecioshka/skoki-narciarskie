@@ -126,6 +126,8 @@ Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko ty
 
 `npm run standings` pobiera tabelę Pucharu Świata mężczyzn z FIS i zapisuje ją do `src/data/standings/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem: `npm run standings -- 2025-2026`). Uruchom po każdym konkursie i zacommituj wynik. Zanim sezon się zacznie, strona pokazuje końcową tabelę poprzedniego sezonu.
 
+Nad tabelą stoją tagi krajów (`src/scripts/nation-filter.ts`): wciśnięte zostawiają w tabeli tylko zawodników tych krajów, a wybór jest pamiętany w `localStorage` między sezonami. Kolumna z datą urodzenia bierze dane z `getBirthDate` (`src/lib/people.ts`) i znika na wąskim ekranie.
+
 ## Puchar Narodów
 
 `npm run nations-cup` pobiera z FIS Puchar Narodów Pucharu Świata mężczyzn (`cupcode=NC-WC`) i zapisuje go do `src/data/nations-cup/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem). Co godzinę robi to workflow `refresh-data.yml`. `npm run nations-cup -- --all` sprawdza wszystkie sezony z `src/data/standings/` przez cache w `tmp/fis-cache/`. FIS publikuje Puchar Narodów od sezonu 2018/2019. Gdy strona FIS pokazuje inny puchar, skrypt nie zapisuje pliku, więc starsze sezony nie mają stron; wyjątkiem jest najnowszy sezon, który przed pierwszym konkursem dostaje plik z pustym `rows` i `updatedAt: null`. Oba skrypty (`standings` i `nations-cup`) nigdy nie zastępują zapisanych wierszy pustą tabelą i nie zmieniają pliku, gdy tabela się nie zmieniła, więc `updatedAt` to dzień ostatniej zmiany.

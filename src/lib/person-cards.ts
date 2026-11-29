@@ -6,7 +6,7 @@ import { getCareer } from './careers';
 import { formatThousands } from './hills';
 import { getNationFlag, getNationName } from './links';
 import { getNations, type AthleteSummary } from './nations';
-import { getKnownBirthDate, toLooseKey, toPersonKey } from './people';
+import { getBirthDate, toLooseKey, toPersonKey } from './people';
 import { getSeasons } from './seasons';
 import {
   getAllTeams,
@@ -210,12 +210,7 @@ function toCard(draft: Draft, name: string, lang: Lang): PersonCard {
     draft.fisCompetitorId === undefined
       ? undefined
       : getCareer(draft.fisCompetitorId);
-  // FIS gives most athletes only a birth year; a full date wins.
-  const fisDate = career?.birthDate;
-  const birthDate =
-    fisDate && fisDate.length > 4
-      ? fisDate
-      : (getKnownBirthDate(name) ?? fisDate);
+  const birthDate = getBirthDate(name, draft.fisCompetitorId);
   const trophies = draft.summary?.tournamentWins.length
     ? draft.summary.tournamentWins
     : draft.tournamentWins;

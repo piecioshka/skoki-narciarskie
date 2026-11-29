@@ -91,4 +91,19 @@ test.describe('person card', () => {
     await expect(page.locator('#person-card')).toContainText('Łukasz Kruczek');
     await expect(page.locator('#person-card')).toContainText('Trener główny');
   });
+
+  test('standings have a birth date column, hidden on a narrow screen', async ({
+    page,
+  }) => {
+    await page.goto('/pl/2025-2026/standings/');
+
+    const row = page.locator('.table__row', { hasText: 'Kamil Stoch' });
+    const header = page.getByRole('columnheader', { name: 'Data urodzenia' });
+
+    await expect(header).toBeVisible();
+    await expect(row.locator('.table__cell--date')).toHaveText('1987-05-25');
+    await page.setViewportSize({ width: 400, height: 700 });
+    await expect(header).toBeHidden();
+    await expect(row.locator('.table__cell--date')).toBeHidden();
+  });
 });

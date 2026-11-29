@@ -2,7 +2,8 @@
 import { t, type Lang } from '../i18n';
 import { nationPath } from '../lib/paths';
 import Avatar from './Avatar.astro';
-import { getAthleteUrl, getNationFlag } from '../lib/links';
+import { getAthleteUrl, getNationFlag, getNationName } from '../lib/links';
+import { getBirthDate } from '../lib/people';
 import type { Standings } from '../lib/schema';
 
 interface Props {
@@ -12,12 +13,40 @@ interface Props {
 
 const { lang, standings } = Astro.props;
 const dict = t(lang);
+const counts = new Map<string, number>();
+
+for (const row of standings.rows) {
+  counts.set(row.nation, (counts.get(row.nation) ?? 0) + 1);
+}
+
+// Poland first, then the countries with the most athletes in the table.
+const nations = [...counts]
+  .map(([code, count]) => ({ code, count }))
+  .sort(
+    (a, b) =>
+      Number(b.code === 'POL') - Number(a.code === 'POL') ||
+      b.count - a.count ||
+      a.code.localeCompare(b.code),
+  );
 ---
 
-<div class="table-tools">
-  <button class="button js-home-only" type="button" aria-pressed="false">
-    🇵🇱 {dict.onlyPoles}
-  </button>
+<div
+  class="nation-filter js-nation-filter"
+  role="group"
+  aria-label={dict.filterByNation}
+>
+  {nations.map((nation) => (
+    <button
+      class="nation-filter__tag js-nation-tag"
+      type="button"
+      aria-pressed="false"
+      data-nation={nation.code}
+      title={getNationName(lang, nation.code)}
+    >
+      {`${getNationFlag(nation.code)} ${nation.code}`.trim()}
+      <span class="nation-filter__count">{nation.count}</span>
+    </button>
+  ))}
 </div>
 <div class="table-wrap">
   <table class="table">
@@ -32,6 +61,9 @@ const dict = t(lang);
         <th class="table__cell" scope="col">
           {dict.country}
         </th>
+        <th class="table__cell table__cell--wide-only" scope="col">
+          {dict.born}
+        </th>
         <th class="table__cell table__cell--number" scope="col">
           {dict.points}
         </th>
@@ -44,6 +76,7 @@ const dict = t(lang);
             'table__row',
             row.nation === 'POL' && 'table__row--home',
           ]}
+          data-nation={row.nation}
         >
           <td class="table__cell table__cell--number">{row.rank}</td>
           <td class="table__cell">
@@ -58,6 +91,12 @@ const dict = t(lang);
             <a class="table__link" href={nationPath(lang, row.nation)}>
               {`${getNationFlag(row.nation)} ${row.nation}`}
             </a>
+          </td>
+          <td class="table__cell table__cell--date table__cell--wide-only">
+            {getBirthDate(
+              `${row.givenName} ${row.familyName}`,
+              row.fisCompetitorId,
+            )}
           </td>
           <td class="table__cell table__cell--number table__cell--strong">
             {row.points}

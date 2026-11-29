@@ -1091,6 +1091,17 @@ th.table__cell {
   white-space: nowrap;
 }
 
+.table__cell--wide-only {
+  white-space: nowrap;
+}
+
+/* Columns a narrow screen has no room for. */
+@media (max-width: 40rem) {
+  .table__cell--wide-only {
+    display: none;
+  }
+}
+
 .table__cell--strong {
   font-weight: var(--pal-font-weight-semibold);
 }
@@ -1207,18 +1218,56 @@ th.table__cell {
   color: var(--brand-text);
 }
 
-.table-wrap--home-only .table__row:not(.table__row--home) {
-  display: none;
+/* Nation tags over the standings: pressed ones filter the table. */
+
+.nation-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-bottom: 0.75rem;
 }
 
-/* With only one nation left the highlight no longer tells anything apart. */
-.table-wrap--home-only .table__row--home {
+.nation-filter__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid var(--pal-border);
+  border-radius: 999px;
+  background: none;
+  color: var(--pal-text);
+  font: inherit;
+  font-size: var(--pal-font-size-sm);
+  cursor: pointer;
+}
+
+.nation-filter__tag:hover {
+  background: var(--pal-button-bg-hover);
+}
+
+.nation-filter__tag[aria-pressed='true'] {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--brand-text);
+}
+
+.nation-filter__count {
+  color: var(--pal-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.nation-filter__tag[aria-pressed='true'] .nation-filter__count {
+  color: inherit;
+}
+
+/* With the table filtered the highlight no longer tells anything apart. */
+.table-wrap--filtered .table__row--home {
   background: none;
 }
 
 /* Every table highlights the row under the pointer. */
 .table__row:hover,
-.table-wrap--home-only .table__row--home:hover {
+.table-wrap--filtered .table__row--home:hover {
   background: var(--pal-button-bg-hover);
 }
 

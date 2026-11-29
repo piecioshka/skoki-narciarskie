@@ -12,6 +12,7 @@ import { countdown, formatLocal, isSameLocalDay } from '../lib/time';
 import { setupPosterExport } from './poster-export';
 import { setupAlertLog } from './alert-log';
 import { setupLiveFavicon } from './live-favicon';
+import { setupNationFilters } from './nation-filter';
 import { getLang, store } from './page';
 import { setupPersonCard } from './person-card';
 import { setupStartAlerts } from './start-alerts';
@@ -259,32 +260,6 @@ function read(key: string): string | null {
   }
 }
 
-function applyHomeOnly(button: HTMLElement, pressed: boolean): void {
-  // The table follows its toolbar, so the filter stays per table.
-  const table = button.closest('.table-tools')?.nextElementSibling;
-
-  button.setAttribute('aria-pressed', String(pressed));
-  table?.classList.toggle('table-wrap--home-only', pressed);
-}
-
-function setupHomeOnlyFilters(): void {
-  const buttons = all('.js-home-only');
-  // The choice is remembered, so it survives switching between seasons.
-  const remembered = read(STORAGE_KEYS.homeOnly) === 'true';
-
-  for (const button of buttons) {
-    applyHomeOnly(button, remembered);
-    button.addEventListener('click', () => {
-      const pressed = button.getAttribute('aria-pressed') !== 'true';
-
-      store(STORAGE_KEYS.homeOnly, String(pressed));
-      for (const other of buttons) {
-        applyHomeOnly(other, pressed);
-      }
-    });
-  }
-}
-
 function setupViewToggles(): void {
   for (const button of all('.js-view-toggle')) {
     const {
@@ -491,7 +466,7 @@ function setup(): void {
   setupSeasonSelects();
   openExternalLinksInNewTab();
   setupSharedWatchPanels();
-  setupHomeOnlyFilters();
+  setupNationFilters();
   setupViewToggles();
   setupPosterFormats();
   setupPosterExport({
