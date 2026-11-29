@@ -641,6 +641,32 @@ test.describe('nations', () => {
     await expect(page).toHaveURL(/\/pl\/nations\/pol\/$/);
   });
 
+  test('index highlights Poland like the Poles in the standings', async ({
+    page,
+  }) => {
+    await page.goto('/pl/nations/');
+
+    const home = page.locator('#nations-flat .table__row--home');
+
+    await expect(home).toHaveCount(1);
+    await expect(home).toContainText('Polska');
+
+    const color = await home.evaluate(
+      (node) => getComputedStyle(node).backgroundColor,
+    );
+
+    await page.goto('/pl/2025-2026/standings/');
+    await expect(page.locator('.table__row--home').first()).toHaveCSS(
+      'background-color',
+      color,
+    );
+    // The view grouped by continent marks it as well.
+    await page.goto('/pl/nations/');
+    await expect(
+      page.locator('#nations-grouped .table__row--home'),
+    ).toHaveCount(1);
+  });
+
   test('navigation fits one line beside the logo on a desktop', async ({
     page,
   }) => {
