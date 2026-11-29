@@ -156,9 +156,9 @@ test.describe('standings', () => {
     await expect(page.locator('th')).toHaveText([
       'Miejsce',
       'Zawodnik',
+      'Punkty',
       'Kraj',
       'Wiek',
-      'Punkty',
     ]);
   });
 });
