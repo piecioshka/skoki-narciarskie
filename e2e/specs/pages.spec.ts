@@ -18,10 +18,10 @@ test.describe('navigation', () => {
     await expect(nav.getByRole('link')).toHaveText([
       'Terminarz',
       'Klasyfikacja',
-      'Galeria',
-      'Skocznie',
       'Reprezentacje',
+      'Skocznie',
       'Turnieje',
+      'Galeria',
       'Zasady',
     ]);
     await nav.getByRole('link', { name: 'Reprezentacje' }).click();

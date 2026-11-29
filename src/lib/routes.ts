@@ -143,11 +143,11 @@ export const NAV: readonly NavEntry[] = [
     hint: ({ dict }) => dict.shortcutStandings,
   },
   {
-    section: 'gallery',
-    shortcut: 'g',
-    route: (seasonId) => ({ name: 'gallery', seasonId }),
-    label: ({ dict }) => dict.navGallery,
-    hint: ({ dict }) => dict.shortcutGallery,
+    section: 'nations',
+    shortcut: 'n',
+    route: () => ({ name: 'nations' }),
+    label: ({ dict }) => dict.nationsTitle,
+    hint: ({ dict }) => dict.shortcutNations,
   },
   {
     section: 'hills',
@@ -157,18 +157,18 @@ export const NAV: readonly NavEntry[] = [
     hint: ({ dict }) => dict.shortcutHills,
   },
   {
-    section: 'nations',
-    shortcut: 'n',
-    route: () => ({ name: 'nations' }),
-    label: ({ dict }) => dict.nationsTitle,
-    hint: ({ dict }) => dict.shortcutNations,
-  },
-  {
     section: 'tournaments',
     shortcut: 'u',
     route: () => ({ name: 'tournaments' }),
     label: ({ dict }) => dict.navTournaments,
     hint: ({ dict }) => dict.shortcutTournaments,
+  },
+  {
+    section: 'gallery',
+    shortcut: 'g',
+    route: (seasonId) => ({ name: 'gallery', seasonId }),
+    label: ({ dict }) => dict.navGallery,
+    hint: ({ dict }) => dict.shortcutGallery,
   },
   {
     section: 'rules',
