@@ -11,6 +11,8 @@ import {
   droppedMarks,
   hasEventSummary,
   type CompetitionRef,
+  type HomeCompetition,
+  type HomeResult,
   type StandingChange,
 } from '../../../../../lib/event-summary';
 import {
@@ -102,6 +104,11 @@ const movementClass = (row: StandingChange): string =>
       : 'move move--down';
 const winnerPhoto = (name: string | undefined) =>
   name ? getAvatar(name) : undefined;
+// Out of a qualification: no start in the competition that follows.
+const isOut = (competition: HomeCompetition, athlete: HomeResult): boolean =>
+  competition.kind === 'qualification' &&
+  athlete.status === 'ranked' &&
+  !athlete.advanced;
 const flops = [...data.flops, ...data.disqualified];
 ---
 
@@ -224,7 +231,12 @@ const flops = [...data.flops, ...data.disqualified];
                   </thead>
                   <tbody>
                     {competition.athletes.map((athlete) => (
-                      <tr class="table__row">
+                      <tr
+                        class:list={[
+                          'table__row',
+                          isOut(competition, athlete) && 'table__row--out',
+                        ]}
+                      >
                         <td class="table__cell table__cell--number">
                           {athlete.status === 'disqualified'
                             ? text.disqualifiedShort
@@ -237,13 +249,11 @@ const flops = [...data.flops, ...data.disqualified];
                             <Avatar name={athlete.name} />
                             <span>
                               {display(athlete.name)}
-                              {competition.kind === 'qualification' &&
-                                athlete.status === 'ranked' &&
-                                !athlete.advanced && (
-                                  <span class="summary-podium__detail">
-                                    {text.noAdvance}
-                                  </span>
-                                )}
+                              {isOut(competition, athlete) && (
+                                <span class="summary-podium__detail">
+                                  {text.noAdvance}
+                                </span>
+                              )}
                             </span>
                           </span>
                         </td>

@@ -1753,6 +1753,11 @@ a[href^='http']:not(.icon-button)::after {
   margin: 0;
 }
 
+/* An athlete who did not get through a qualification is dimmed. */
+.table__row--out .table__cell {
+  opacity: 0.55;
+}
+
 /* Five judges' marks; the two that do not count are greyed out. */
 .judge-marks {
   display: inline-flex;

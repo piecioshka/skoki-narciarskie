@@ -140,6 +140,34 @@ test.describe('event summary', () => {
     }
   });
 
+  test('dims the Poles who did not get through a qualification', async ({
+    page,
+  }) => {
+    await page.goto('/pl/2026-2027/ruka/summary/');
+
+    const rows = page.locator('[data-home="7801"] .table__row');
+    const out = page.locator('[data-home="7801"] .table__row--out');
+
+    await expect(rows).toHaveCount(6);
+    await expect(out).toHaveCount(3);
+    for (const row of await out.all()) {
+      await expect(row).toContainText('bez awansu');
+      await expect(row.locator('.table__cell').first()).toHaveCSS(
+        'opacity',
+        '0.55',
+      );
+    }
+    await expect(rows.first()).not.toContainText('bez awansu');
+    await expect(rows.first().locator('.table__cell').first()).toHaveCSS(
+      'opacity',
+      '1',
+    );
+    // A competition has no such rows: everyone in it did qualify.
+    await expect(
+      page.locator('[data-home="7802"] .table__row--out'),
+    ).toHaveCount(0);
+  });
+
   test('colors the climbs green and the drops red', async ({ page }) => {
     await page.goto('/pl/2026-2027/ruka/summary/');
 
