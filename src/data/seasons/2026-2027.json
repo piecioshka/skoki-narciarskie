@@ -529,6 +529,10 @@
           "fisCodex": "0007",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/61f39b21-9ccc-45bd-8ac5-3fdb85804c05.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/22d7ad9f-1297-4edf-b429-0a2cdc17c5b1.pdf"
             },
@@ -543,6 +547,26 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/018c8116-839a-4cb2-a3b3-1b9c317238b3.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/6e960c54-a605-4f7f-a66b-d7bf539bf3a5.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a633b0f1-2be1-49c9-9463-a1cb697f93f1.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/0e2fec5e-e1aa-4a2d-ae29-566d47a3e8f7.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/e41f38e2-753b-4e9e-93a8-ab7d7da2c4df.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/63c00d4c-6bf7-4856-a136-b299e6de2752.pdf"
             }
           ]
         }
