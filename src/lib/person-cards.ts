@@ -197,10 +197,6 @@ function careerFacts(summary: AthleteSummary, lang: Lang): PersonFact[] {
         ]
       : []),
     { label: dict.bestOverallRank, value: String(summary.bestRank) },
-    {
-      label: dict.worldCupSeasons,
-      value: `${summary.seasons} (${seasonRange(summary.firstSeason, summary.lastSeason)})`,
-    },
     { label: dict.worldCupPoints, value: formatThousands(summary.points) },
   ];
 }

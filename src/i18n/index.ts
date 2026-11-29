@@ -125,7 +125,6 @@ interface Dictionary {
   bestRank: string;
   competitionWins: string;
   bestOverallRank: string;
-  worldCupSeasons: string;
   worldCupPoints: string;
   born: string;
   club: string;
@@ -386,7 +385,6 @@ const pl: Dictionary = {
   bestRank: 'Najlepsze miejsce',
   competitionWins: 'Zwycięstwa / podia',
   bestOverallRank: 'Najlepsze miejsce w PŚ',
-  worldCupSeasons: 'Sezony z punktami PŚ',
   worldCupPoints: 'Punkty PŚ',
   born: 'Data urodzenia',
   club: 'Klub',
@@ -692,7 +690,6 @@ const en: Dictionary = {
   bestRank: 'Best rank',
   competitionWins: 'Wins / podiums',
   bestOverallRank: 'Best overall rank',
-  worldCupSeasons: 'Seasons with World Cup points',
   worldCupPoints: 'World Cup points',
   born: 'Born',
   club: 'Club',

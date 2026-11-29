@@ -20,6 +20,14 @@ describe('buildPersonCards', () => {
     );
   });
 
+  it('does not list the seasons with World Cup points', () => {
+    expect(
+      [...cards.values()].flatMap((card) =>
+        card.facts.filter((fact) => /sezon/i.test(fact.label)),
+      ),
+    ).toEqual([]);
+  });
+
   it('lists the teams a head coach led', () => {
     const card = cards.get('lukasz kruczek');
 
