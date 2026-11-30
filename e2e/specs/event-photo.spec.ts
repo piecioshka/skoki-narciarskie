@@ -68,6 +68,6 @@ test.describe('event photo', () => {
         document.documentElement.clientWidth,
     );
 
-    expect(overflow).toBe(0);
+    expect(overflow).toBeLessThanOrEqual(0);
   });
 });

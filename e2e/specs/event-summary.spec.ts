@@ -44,7 +44,7 @@ test.describe('event summary', () => {
           document.documentElement.clientWidth,
       );
 
-      expect(overflow).toBe(0);
+      expect(overflow).toBeLessThanOrEqual(0);
       await expect(
         page.locator('.event-card[data-event="ruka"] .event-card__summary'),
       ).toBeVisible();
@@ -221,7 +221,7 @@ test.describe('event summary', () => {
           document.documentElement.clientWidth,
       );
 
-      expect(overflow).toBe(0);
+      expect(overflow).toBeLessThanOrEqual(0);
     });
   }
 });
