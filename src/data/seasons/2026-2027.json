@@ -1344,7 +1344,13 @@
           "fisCodex": "0051"
         }
       ],
-      "officials": []
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/243756f3-171f-4590-9af3-1c92b9f83f3b.pdf"
+        }
+      ]
     },
     {
       "slug": "vikersund",
