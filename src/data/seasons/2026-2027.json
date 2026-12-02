@@ -616,7 +616,13 @@
           "date": "2026-12-04",
           "time": "18:00",
           "status": "scheduled",
-          "fisCodex": "0318"
+          "fisCodex": "0318",
+          "documents": [
+            {
+              "label": "Media Stats",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/9f9900be-c029-43d3-953c-c9fea615cf2e.pdf"
+            }
+          ]
         },
         {
           "fisRaceId": 7805,
@@ -625,7 +631,13 @@
           "date": "2026-12-05",
           "time": "16:00",
           "status": "scheduled",
-          "fisCodex": "0319"
+          "fisCodex": "0319",
+          "documents": [
+            {
+              "label": "Media Stats",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/b276b669-1ed7-43d1-bc14-676edc0dc805.pdf"
+            }
+          ]
         },
         {
           "fisRaceId": 8015,
@@ -643,7 +655,13 @@
           "date": "2026-12-06",
           "time": "15:40",
           "status": "scheduled",
-          "fisCodex": "0008"
+          "fisCodex": "0008",
+          "documents": [
+            {
+              "label": "Media Stats",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/f6fbca84-bb6d-482b-9ca6-4d3c96595064.pdf"
+            }
+          ]
         }
       ],
       "officials": [
