@@ -55,6 +55,20 @@
         }
       ]
     },
+    "tvp1": {
+      "name": "TVP1",
+      "options": [
+        {
+          "type": "antenna"
+        },
+        {
+          "type": "online",
+          "name": "TVP VOD",
+          "url": "https://vod.tvp.pl/live,1/tvp-1,399697",
+          "free": true
+        }
+      ]
+    },
     "tvp": {
       "name": "TVP Sport",
       "options": [
@@ -607,8 +621,17 @@
       "countryCode": "PL",
       "hillName": "Skocznia im. Adama Małysza",
       "timeZone": "Europe/Warsaw",
-      "channels": ["tvp"],
+      "channels": ["eurosport", "tvp1"],
       "competitions": [
+        {
+          "fisRaceId": null,
+          "kind": "training",
+          "hillSize": 134,
+          "date": "2026-12-04",
+          "time": "09:30",
+          "status": "scheduled",
+          "channels": []
+        },
         {
           "fisRaceId": 7804,
           "kind": "qualification",
@@ -616,6 +639,7 @@
           "date": "2026-12-04",
           "time": "18:00",
           "status": "scheduled",
+          "channels": ["eurosport", "tvp"],
           "fisCodex": "0318",
           "documents": [
             {
@@ -646,6 +670,7 @@
           "date": "2026-12-06",
           "time": "14:00",
           "status": "scheduled",
+          "channels": ["eurosport"],
           "fisCodex": "0080"
         },
         {

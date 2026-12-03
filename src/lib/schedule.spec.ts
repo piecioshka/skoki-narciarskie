@@ -187,9 +187,10 @@ describe('season data', () => {
   it('has unique slugs and race identifiers', () => {
     const current = getCurrentSeason();
     const slugs = current.events.map((item) => item.slug);
-    const races = current.events.flatMap((item) =>
-      item.competitions.map((entry) => entry.fisRaceId),
-    );
+    // Official training has no race id, so several entries may hold null.
+    const races = current.events
+      .flatMap((item) => item.competitions.map((entry) => entry.fisRaceId))
+      .filter((id) => id !== null);
 
     expect(new Set(slugs).size).toBe(slugs.length);
     expect(new Set(races).size).toBe(races.length);
