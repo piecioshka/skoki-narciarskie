@@ -57,7 +57,7 @@ const hasSummary = hasEventSummary(event, getResults);
   </a>
   {hasSummary && (
     <a
-      class="button event-card__summary"
+      class="button button--summary event-card__summary"
       href={eventSummaryPath(lang, season.id, event.slug)}
       aria-label={`${summaryTexts[lang].button}: ${event.city}`}
     >
