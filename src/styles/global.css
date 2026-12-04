@@ -23,6 +23,8 @@
   --live-soft: #fde8ea;
   --free: #136c34;
   --free-soft: #def5e5;
+  --watch: #5b21b6;
+  --watch-soft: #ede9fe;
 }
 
 :root[data-theme='dark'] {
@@ -40,6 +42,8 @@
   --live-soft: #40191e;
   --free: #7ee2a0;
   --free-soft: #173323;
+  --watch: #c9b8ff;
+  --watch-soft: #2f2452;
 }
 
 *,
@@ -561,6 +565,17 @@ body {
   user-select: none;
 }
 
+.watch__summary,
+.watch__summary:hover {
+  border-color: var(--watch);
+  background: var(--watch-soft);
+  color: var(--watch);
+}
+
+.watch__summary:hover {
+  filter: brightness(1.1);
+}
+
 .watch__summary::-webkit-details-marker {
   display: none;
 }
@@ -568,7 +583,6 @@ body {
 .watch__channel-names {
   overflow: hidden;
   text-overflow: ellipsis;
-  color: var(--pal-text-muted);
   font-weight: var(--pal-font-weight-regular);
 }
 
