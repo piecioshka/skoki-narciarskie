@@ -4,7 +4,6 @@ import Badges from '../../../../components/Badges.astro';
 import CompetitionLinks from '../../../../components/CompetitionLinks.astro';
 import Icon from '../../../../components/Icon.astro';
 import SlotTime from '../../../../components/SlotTime.astro';
-import TrainingTable from '../../../../components/TrainingTable.astro';
 import { getCountryName, LANGUAGES, t, type Lang } from '../../../../i18n';
 import Layout from '../../../../layouts/Layout.astro';
 import {
@@ -34,7 +33,6 @@ import {
 } from '../../../../lib/paths';
 import { hasEventSummary } from '../../../../lib/event-summary';
 import { getResults } from '../../../../lib/results';
-import { getTrainingResults } from '../../../../lib/trainings';
 import { summary as summaryTexts } from '../../../../i18n/summary';
 import { getEventTournaments } from '../../../../lib/tournaments';
 import type { Season, SeasonEvent } from '../../../../lib/schema';
@@ -75,11 +73,6 @@ const nationName = (nation: string): string => {
   return countryCode ? getCountryName(lang, countryCode) : nation;
 };
 const tournaments = getEventTournaments(season.id, event.slug);
-const trainings = event.competitions.flatMap((competition) => {
-  const results = getTrainingResults(competition);
-
-  return results ? [{ date: competition.date, results }] : [];
-});
 const programs = getPrograms(season.id).filter(
   (program) => program.eventSlug === event.slug,
 );
@@ -286,15 +279,6 @@ const jsonLd = {
       {dict.timeZoneNote} <span class="js-time-zone">Europe/Warsaw</span>
     </p>
   </section>
-
-  {trainings.map(({ date, results }) => (
-    <section class="section" aria-labelledby={`training-${date}`}>
-      <h3 class="section__title" id={`training-${date}`}>
-        {dict.trainingResults}, {date}
-      </h3>
-      <TrainingTable lang={lang} results={results} />
-    </section>
-  ))}
 
   <PastWinners lang={lang} event={event} />
 

@@ -13,6 +13,15 @@ describe('routePath', () => {
       { name: 'event-summary', seasonId: '2026-2027', slug: 'ruka' },
       '/2026-2027/ruka/summary/',
     ],
+    [
+      {
+        name: 'event-results',
+        seasonId: '2026-2027',
+        slug: 'ruka',
+        page: 'individual-2026-11-28',
+      },
+      '/2026-2027/ruka/results/individual-2026-11-28/',
+    ],
     [{ name: 'standings', seasonId: '2026-2027' }, '/2026-2027/standings/'],
     [{ name: 'gallery', seasonId: '2026-2027' }, '/2026-2027/gallery/'],
     [{ name: 'tournaments' }, '/tournaments/'],

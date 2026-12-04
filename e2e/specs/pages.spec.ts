@@ -6,6 +6,8 @@ const PAGES = [
   '/pl/2025-2026/nations-cup/',
   '/pl/2026-2027/gallery/',
   '/pl/2026-2027/wisla/',
+  '/pl/2026-2027/ruka/results/individual-2026-11-28/',
+  '/pl/2026-2027/lillehammer/results/mixed-team-2026-11-20/',
   '/pl/countdown/',
 ];
 

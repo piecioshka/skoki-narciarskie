@@ -7,6 +7,7 @@ export type Route =
   | { name: 'season'; seasonId: string }
   | { name: 'event'; seasonId: string; slug: string }
   | { name: 'event-summary'; seasonId: string; slug: string }
+  | { name: 'event-results'; seasonId: string; slug: string; page: string }
   | { name: 'standings'; seasonId: string }
   | { name: 'gallery'; seasonId: string }
   | { name: 'tournaments' }
@@ -42,6 +43,8 @@ export function routePath(route: Route): string {
       return `/${route.seasonId}/${route.slug}/`;
     case 'event-summary':
       return `/${route.seasonId}/${route.slug}/summary/`;
+    case 'event-results':
+      return `/${route.seasonId}/${route.slug}/results/${route.page}/`;
     case 'standings':
       return `/${route.seasonId}/standings/`;
     case 'gallery':
@@ -82,6 +85,7 @@ export function sectionOf(route: Route): NavSection | undefined {
     case 'season':
     case 'event':
     case 'event-summary':
+    case 'event-results':
       return 'schedule';
     case 'standings':
     case 'gallery':

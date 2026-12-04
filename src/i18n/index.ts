@@ -129,9 +129,6 @@ interface Dictionary {
   born: string;
   age: string;
   sort: string;
-  trainingResults: string;
-  trainingRound: (round: number) => string;
-  distance: string;
   /** Explains the age column of a finished season. */
   ageAtSeasonEnd: string;
   ageToday: string;
@@ -397,9 +394,6 @@ const pl: Dictionary = {
   born: 'Data urodzenia',
   age: 'Wiek',
   sort: 'Sortuj',
-  trainingResults: 'Wyniki treningu',
-  trainingRound: (round) => `Seria ${round}`,
-  distance: 'Odległość',
   ageAtSeasonEnd: 'Wiek na koniec sezonu',
   ageToday: 'Wiek dzisiaj',
   club: 'Klub',
@@ -709,9 +703,6 @@ const en: Dictionary = {
   born: 'Born',
   age: 'Age',
   sort: 'Sort',
-  trainingResults: 'Training results',
-  trainingRound: (round) => `Round ${round}`,
-  distance: 'Distance',
   ageAtSeasonEnd: 'Age at the end of the season',
   ageToday: 'Age today',
   club: 'Club',

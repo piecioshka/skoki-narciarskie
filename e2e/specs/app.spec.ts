@@ -428,21 +428,66 @@ test.describe('event page', () => {
     );
   });
 
-  test('shows the training results and sorts them by round', async ({
+  test('links the results of each training and round to their pages', async ({
     page,
   }) => {
-    await openAt(page, '/pl/2026-2027/wisla/', BEFORE_SEASON);
+    await openAt(
+      page,
+      '/pl/2026-2027/wisla/',
+      new Date('2026-12-04T20:00:00Z'),
+    );
+
+    const program = page.locator('.competition-list').first();
+
+    await expect(
+      program.locator('.links__item--results a[href*="/results/"]'),
+    ).toHaveText([
+      'Wyniki 1. treningu',
+      'Wyniki 2. treningu',
+      'Wyniki kwalifikacji',
+    ]);
+    await program.getByRole('link', { name: 'Wyniki 2. treningu' }).click();
     await page.waitForLoadState('load');
 
-    const table = page.locator('.training-table');
-    const rows = table.locator('tbody tr');
+    const rows = page.locator('.results-table tbody tr');
 
     await expect(rows).toHaveCount(65);
-    await expect(rows.first()).toContainText('134,0 m');
-    await table.getByRole('button', { name: 'Odległość' }).first().click();
-    await expect(rows.first()).toContainText('138,5 m');
+    await expect(rows.first()).toContainText('138,0 m');
+    await page.getByRole('button', { name: 'Miejsce' }).click();
+    await expect(rows.first()).toContainText('98,5 m');
     // Athletes who did not start stay at the end.
     await expect(rows.last()).toContainText('DNS');
+  });
+
+  for (const path of [
+    'wisla/results/qualification-2026-12-04/',
+    'ruka/results/individual-2026-11-28/',
+    'lillehammer/results/mixed-team-2026-11-20/',
+  ]) {
+    test(`shows every column of ${path} on a phone`, async ({ page }) => {
+      await page.setViewportSize({ width: 400, height: 900 });
+      await page.goto(`/pl/2026-2027/${path}`);
+
+      const hidden = await page
+        .locator('.results-wrap')
+        .evaluate((element) => element.scrollWidth - element.clientWidth);
+
+      expect(hidden).toBe(0);
+    });
+  }
+
+  test('splits a competition into rounds and the final result', async ({
+    page,
+  }) => {
+    await page.goto(
+      '/pl/2026-2027/lillehammer/results/individual-2026-11-21-round-2/',
+    );
+
+    const rows = page.locator('.results-table tbody tr');
+
+    await expect(rows).toHaveCount(30);
+    await page.getByRole('link', { name: 'Wyniki konkursu' }).click();
+    await expect(rows).toHaveCount(50);
   });
 
   test('folds every way to watch under one summary', async ({ page }) => {

@@ -1,5 +1,7 @@
 ---
 import { t, type Lang } from '../i18n';
+import { results as resultsTexts } from '../i18n/results';
+import { getResultPages } from '../lib/event-results';
 import {
   getChannelIds,
   getChannels,
@@ -7,6 +9,7 @@ import {
   getResultsUrl,
   watchPanelId,
 } from '../lib/links';
+import { eventResultsPath } from '../lib/paths';
 import type { Competition, Season, SeasonEvent } from '../lib/schema';
 import Icon from './Icon.astro';
 import WatchPanel from './WatchPanel.astro';
@@ -33,6 +36,9 @@ const {
 } = Astro.props;
 const dict = t(lang);
 const resultsUrl = getResultsUrl(competition);
+const resultPages = getResultPages(event).filter(
+  (page) => page.competition === competition,
+);
 const channels = getChannels(season, event, competition);
 const panelId = sharedPanel
   ? watchPanelId(getChannelIds(season, event, competition))
@@ -67,6 +73,17 @@ const panelId = sharedPanel
         {dict.liveResults}
       </a>
     </li>
+    {resultPages.map((page) => (
+      <li class="links__item links__item--results">
+        <a
+          class="button"
+          href={eventResultsPath(lang, season.id, event.slug, page.slug)}
+        >
+          <Icon name="list" />
+          {resultsTexts[lang].label(page)}
+        </a>
+      </li>
+    ))}
     {(competition.documents ?? []).map((document) => (
       <li class="links__item links__item--document">
         <a class="button" href={document.url}>
