@@ -630,7 +630,13 @@
           "date": "2026-12-04",
           "time": "09:30",
           "status": "scheduled",
-          "channels": []
+          "channels": [],
+          "documents": [
+            {
+              "label": "Results Training",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/158fff72-8756-47ba-a012-ca43692705c0.pdf"
+            }
+          ]
         },
         {
           "fisRaceId": 7804,
