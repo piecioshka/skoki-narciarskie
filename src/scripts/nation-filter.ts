@@ -4,8 +4,6 @@
 import { STORAGE_KEYS } from '../config';
 import { readStored, store } from './page';
 
-const FILTERED_CLASS = 'table-wrap--filtered';
-
 function readSelection(): Set<string> {
   try {
     const parsed: unknown = JSON.parse(
@@ -39,7 +37,6 @@ function apply(group: HTMLElement, selection: ReadonlySet<string>): void {
       String(active.has(tag.dataset['nation'] ?? '')),
     );
   }
-  table?.classList.toggle(FILTERED_CLASS, active.size > 0);
   for (const row of table?.querySelectorAll<HTMLElement>('[data-nation]') ??
     []) {
     row.hidden = active.size > 0 && !active.has(row.dataset['nation'] ?? '');

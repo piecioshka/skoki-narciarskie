@@ -1375,15 +1375,9 @@ th.table__cell {
   color: inherit;
 }
 
-/* With the table filtered the highlight no longer tells anything apart. */
-.table-wrap--filtered .table__row--home {
-  background: none;
-}
-
 /* Every table highlights the row under the pointer. */
 .table__row:hover,
-.results-table__member:hover,
-.table-wrap--filtered .table__row--home:hover {
+.results-table__member:hover {
   background: var(--pal-button-bg-hover);
 }
 
