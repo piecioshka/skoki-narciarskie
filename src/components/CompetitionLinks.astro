@@ -85,6 +85,16 @@ const panelId = sharedPanel
         </a>
       </li>
     ))}
+    {resultsUrl && (
+      <li class="links__item links__item--results">
+        <a class="button button--results-fis" href={resultsUrl}>
+          <Icon name="list" />
+          {competition.kind === 'qualification'
+            ? dict.qualificationResults
+            : dict.results}
+        </a>
+      </li>
+    )}
     {orderDocuments(competition.documents ?? []).map((document) => (
       <li class="links__item links__item--document">
         <a
@@ -99,16 +109,6 @@ const panelId = sharedPanel
         </a>
       </li>
     ))}
-    {resultsUrl && (
-      <li class="links__item links__item--results">
-        <a class="button button--results-fis" href={resultsUrl}>
-          <Icon name="list" />
-          {competition.kind === 'qualification'
-            ? dict.qualificationResults
-            : dict.results}
-        </a>
-      </li>
-    )}
   </ul>
   <slot />
 </div>
