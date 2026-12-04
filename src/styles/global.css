@@ -2009,6 +2009,11 @@ a[href^='http']:not(.icon-button)::after {
     padding-inline: 0.25rem;
     font-size: var(--pal-font-size-sm);
   }
+
+  /* Wide system fonts need the room "1. seria" takes in one line. */
+  .results-table th.table__cell {
+    white-space: normal;
+  }
 }
 
 .country-group + .country-group {
