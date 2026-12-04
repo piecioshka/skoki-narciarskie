@@ -649,6 +649,10 @@
           "fisCodex": "0318",
           "documents": [
             {
+              "label": "Qualification Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/20f4c910-d511-4b41-b25a-c3373ccd3aed.pdf"
+            },
+            {
               "label": "Start List Qualification",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/aa3f0612-8d2c-46d4-863a-e77f8baf3daa.pdf"
             },
@@ -667,6 +671,10 @@
           "status": "scheduled",
           "fisCodex": "0319",
           "documents": [
+            {
+              "label": "Start List 1st Round",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/3c1ee668-ddc0-46b0-9024-60b5e14edd29.pdf"
+            },
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/b276b669-1ed7-43d1-bc14-676edc0dc805.pdf"
