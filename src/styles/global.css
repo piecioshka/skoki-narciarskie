@@ -523,6 +523,15 @@ body {
   list-style: none;
 }
 
+/* A long document name wraps instead of widening a narrow page. */
+@media (max-width: 40rem) {
+  .links__item .button {
+    height: auto;
+    min-height: var(--pal-control-height);
+    white-space: normal;
+  }
+}
+
 .links__note {
   display: inline-flex;
   margin: 0;
