@@ -45,7 +45,7 @@ jobs:
         continue-on-error: true
       - run: npm run standings
       - run: npm run nations-cup
-      - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup src/data/results
+      - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup src/data/results src/data/trainings
 
       - name: Commit and publish
         env:

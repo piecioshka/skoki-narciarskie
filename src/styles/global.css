@@ -1932,6 +1932,11 @@ a[href^='http']:not(.icon-button)::after {
   min-width: 44rem;
 }
 
+/* Each round of a training is a group of columns. */
+.training-table__round {
+  border-left: 1px solid var(--pal-border);
+}
+
 .country-group + .country-group {
   margin-top: 2rem;
 }

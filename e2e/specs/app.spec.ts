@@ -428,6 +428,23 @@ test.describe('event page', () => {
     );
   });
 
+  test('shows the training results and sorts them by round', async ({
+    page,
+  }) => {
+    await openAt(page, '/pl/2026-2027/wisla/', BEFORE_SEASON);
+    await page.waitForLoadState('load');
+
+    const table = page.locator('.training-table');
+    const rows = table.locator('tbody tr');
+
+    await expect(rows).toHaveCount(65);
+    await expect(rows.first()).toContainText('134,0 m');
+    await table.getByRole('button', { name: 'Odległość' }).first().click();
+    await expect(rows.first()).toContainText('138,5 m');
+    // Athletes who did not start stay at the end.
+    await expect(rows.last()).toContainText('DNS');
+  });
+
   test('folds every way to watch under one summary', async ({ page }) => {
     await openAt(page, '/pl/2026-2027/lillehammer/', BEFORE_SEASON);
 

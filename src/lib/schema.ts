@@ -401,6 +401,31 @@ export const competitionResultsSchema = z.object({
   nationsStanding: z.array(standingRowSchema).optional(),
 });
 
+// Results of an official training, parsed from the FIS "Results Training" PDF
+// by `npm run results` (src/lib/fis-training.ts describes the fields).
+export const trainingResultsSchema = z.object({
+  // Ties the results to the training, which has no FIS race id.
+  sourceUrl: z.url(),
+  athletes: z
+    .array(
+      z.object({
+        givenName: z.string(),
+        familyName: z.string().min(1),
+        nation: z.string().regex(/^[A-Z]{3}$/),
+        jumps: z.array(
+          z.object({
+            round: z.number().int().positive(),
+            distance: z.number(),
+            points: z.number(),
+            rank: z.number().int().positive(),
+          }),
+        ),
+      }),
+    )
+    .min(1),
+});
+
+export type TrainingResults = z.infer<typeof trainingResultsSchema>;
 export type CompetitionResults = z.infer<typeof competitionResultsSchema>;
 export type ResultAthlete = z.infer<typeof resultAthleteSchema>;
 export type ResultTeam = z.infer<typeof resultTeamSchema>;

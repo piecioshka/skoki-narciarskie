@@ -1,0 +1,1214 @@
+{
+  "sourceUrl": "https://www.fis-ski.com/DB/v2/download/competition-attachment/158fff72-8756-47ba-a012-ca43692705c0.pdf",
+  "athletes": [
+    {
+      "givenName": "Stephan",
+      "familyName": "Embacher",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 134,
+          "points": 111.3,
+          "rank": 1
+        },
+        {
+          "round": 2,
+          "distance": 138,
+          "points": 95.1,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "givenName": "Domen",
+      "familyName": "Prevc",
+      "nation": "SLO",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 138.5,
+          "points": 109.8,
+          "rank": 2
+        },
+        {
+          "round": 2,
+          "distance": 133,
+          "points": 83.9,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "givenName": "Isak Andreas",
+      "familyName": "Langmo",
+      "nation": "NOR",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 135.5,
+          "points": 107.7,
+          "rank": 3
+        },
+        {
+          "round": 2,
+          "distance": 129.5,
+          "points": 81.3,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "givenName": "Kristoffer Eriksen",
+      "familyName": "Sundal",
+      "nation": "NOR",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 131,
+          "points": 105.1,
+          "rank": 4
+        },
+        {
+          "round": 2,
+          "distance": 131,
+          "points": 83.2,
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "givenName": "Halvor Egner",
+      "familyName": "Granerud",
+      "nation": "NOR",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 134.5,
+          "points": 101.7,
+          "rank": 5
+        },
+        {
+          "round": 2,
+          "distance": 129.5,
+          "points": 77.9,
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "givenName": "Marius",
+      "familyName": "Lindvik",
+      "nation": "NOR",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 133,
+          "points": 100.6,
+          "rank": 6
+        },
+        {
+          "round": 2,
+          "distance": 131.5,
+          "points": 79.7,
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "givenName": "Jan",
+      "familyName": "Hoerl",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 132,
+          "points": 99.6,
+          "rank": 7
+        },
+        {
+          "round": 2,
+          "distance": 131.5,
+          "points": 81.7,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "givenName": "Clemens",
+      "familyName": "Aigner",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 130,
+          "points": 98.2,
+          "rank": 8
+        },
+        {
+          "round": 2,
+          "distance": 128.5,
+          "points": 74,
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "givenName": "Daniel",
+      "familyName": "Tschofenig",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 130,
+          "points": 97.6,
+          "rank": 9
+        },
+        {
+          "round": 2,
+          "distance": 132,
+          "points": 81.3,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "givenName": "Timi",
+      "familyName": "Zajc",
+      "nation": "SLO",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 135,
+          "points": 96.7,
+          "rank": 10
+        },
+        {
+          "round": 2,
+          "distance": 128,
+          "points": 76.1,
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "givenName": "Gregor",
+      "familyName": "Deschwanden",
+      "nation": "SUI",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 128,
+          "points": 94.5,
+          "rank": 11
+        },
+        {
+          "round": 2,
+          "distance": 131.5,
+          "points": 76.6,
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "givenName": "Sandro",
+      "familyName": "Hauswirth",
+      "nation": "SUI",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 128,
+          "points": 93.1,
+          "rank": 12
+        },
+        {
+          "round": 2,
+          "distance": 127.5,
+          "points": 74,
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "givenName": "Kacper",
+      "familyName": "Tomasiak",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 129,
+          "points": 92.6,
+          "rank": 13
+        },
+        {
+          "round": 2,
+          "distance": 134,
+          "points": 81.6,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "givenName": "Anze",
+      "familyName": "Lanisek",
+      "nation": "SLO",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 125,
+          "points": 89.7,
+          "rank": 14
+        },
+        {
+          "round": 2,
+          "distance": 133,
+          "points": 83.7,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "givenName": "Ilya",
+      "familyName": "Mizernykh",
+      "nation": "KAZ",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 135,
+          "points": 89.4,
+          "rank": 15
+        },
+        {
+          "round": 2,
+          "distance": 130.5,
+          "points": 70.5,
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "givenName": "Maximilian",
+      "familyName": "Ortner",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 126,
+          "points": 89.2,
+          "rank": 16
+        },
+        {
+          "round": 2,
+          "distance": 129,
+          "points": 76.3,
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "givenName": "Vladimir",
+      "familyName": "Zografski",
+      "nation": "BUL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 132.5,
+          "points": 87.9,
+          "rank": 17
+        },
+        {
+          "round": 2,
+          "distance": 123.5,
+          "points": 58.9,
+          "rank": 42
+        }
+      ]
+    },
+    {
+      "givenName": "Tate",
+      "familyName": "Frantz",
+      "nation": "USA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 132,
+          "points": 87.7,
+          "rank": 18
+        },
+        {
+          "round": 2,
+          "distance": 134,
+          "points": 76.2,
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "givenName": "Artti",
+      "familyName": "Aigro",
+      "nation": "EST",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 131,
+          "points": 87.7,
+          "rank": 18
+        },
+        {
+          "round": 2,
+          "distance": 132,
+          "points": 80.9,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "givenName": "Stefan",
+      "familyName": "Kraft",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 129.5,
+          "points": 87.5,
+          "rank": 20
+        },
+        {
+          "round": 2,
+          "distance": 124.5,
+          "points": 69,
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "givenName": "Piotr",
+      "familyName": "Zyla",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 135,
+          "points": 87.3,
+          "rank": 21
+        },
+        {
+          "round": 2,
+          "distance": 115,
+          "points": 42.3,
+          "rank": 57
+        }
+      ]
+    },
+    {
+      "givenName": "Raffael",
+      "familyName": "Zimmermann",
+      "nation": "AUT",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 119.5,
+          "points": 84.6,
+          "rank": 22
+        },
+        {
+          "round": 2,
+          "distance": 120.5,
+          "points": 66.4,
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "givenName": "Henry",
+      "familyName": "Loher",
+      "nation": "USA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 128,
+          "points": 84.4,
+          "rank": 23
+        },
+        {
+          "round": 2,
+          "distance": 131.5,
+          "points": 81.6,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "givenName": "Johann Andre",
+      "familyName": "Forfang",
+      "nation": "NOR",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 127,
+          "points": 83.8,
+          "rank": 24
+        },
+        {
+          "round": 2,
+          "distance": 130,
+          "points": 69.9,
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "givenName": "Pawel",
+      "familyName": "Wasek",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 126,
+          "points": 83.8,
+          "rank": 24
+        },
+        {
+          "round": 2,
+          "distance": 129.5,
+          "points": 72.3,
+          "rank": 22
+        }
+      ]
+    },
+    {
+      "givenName": "Rok",
+      "familyName": "Oblak",
+      "nation": "SLO",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 124.5,
+          "points": 83.7,
+          "rank": 26
+        },
+        {
+          "round": 2,
+          "distance": 125.5,
+          "points": 62.6,
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "givenName": "Naoki",
+      "familyName": "Nakamura",
+      "nation": "JPN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 122.5,
+          "points": 83.3,
+          "rank": 27
+        },
+        {
+          "round": 2,
+          "distance": 128,
+          "points": 72,
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "givenName": "Ryoyu",
+      "familyName": "Kobayashi",
+      "nation": "JPN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 121.5,
+          "points": 83,
+          "rank": 28
+        },
+        {
+          "round": 2,
+          "distance": 129,
+          "points": 73.9,
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "givenName": "Antti",
+      "familyName": "Aalto",
+      "nation": "FIN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 125.5,
+          "points": 82.9,
+          "rank": 29
+        },
+        {
+          "round": 2,
+          "distance": 124.5,
+          "points": 67,
+          "rank": 31
+        }
+      ]
+    },
+    {
+      "givenName": "Andreas",
+      "familyName": "Wellinger",
+      "nation": "GER",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 129.5,
+          "points": 81.5,
+          "rank": 30
+        },
+        {
+          "round": 2,
+          "distance": 127.5,
+          "points": 65.9,
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "givenName": "Luca",
+      "familyName": "Roth",
+      "nation": "GER",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 124.5,
+          "points": 80.4,
+          "rank": 31
+        },
+        {
+          "round": 2,
+          "distance": 129.5,
+          "points": 70.3,
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "givenName": "Killian",
+      "familyName": "Peier",
+      "nation": "SUI",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 122.5,
+          "points": 80.3,
+          "rank": 32
+        },
+        {
+          "round": 2,
+          "distance": 122.5,
+          "points": 57.5,
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "givenName": "Valentin",
+      "familyName": "Foubert",
+      "nation": "FRA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 123.5,
+          "points": 80.3,
+          "rank": 32
+        },
+        {
+          "round": 2,
+          "distance": 121,
+          "points": 60.1,
+          "rank": 37
+        }
+      ]
+    },
+    {
+      "givenName": "Pius",
+      "familyName": "Paschke",
+      "nation": "GER",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 123,
+          "points": 80.1,
+          "rank": 34
+        },
+        {
+          "round": 2,
+          "distance": 127,
+          "points": 71.6,
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "givenName": "Kasperi",
+      "familyName": "Valto",
+      "nation": "FIN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 131,
+          "points": 79.7,
+          "rank": 35
+        },
+        {
+          "round": 2,
+          "distance": 128,
+          "points": 67.3,
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "givenName": "Philipp",
+      "familyName": "Raimund",
+      "nation": "GER",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 124,
+          "points": 79.4,
+          "rank": 36
+        },
+        {
+          "round": 2,
+          "distance": 127.5,
+          "points": 75.4,
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "givenName": "Felix",
+      "familyName": "Hoffmann",
+      "nation": "GER",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 119,
+          "points": 79.3,
+          "rank": 37
+        },
+        {
+          "round": 2,
+          "distance": 123.5,
+          "points": 59.2,
+          "rank": 39
+        }
+      ]
+    },
+    {
+      "givenName": "Niko",
+      "familyName": "Kytosaho",
+      "nation": "FIN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 121.5,
+          "points": 79.1,
+          "rank": 38
+        },
+        {
+          "round": 2,
+          "distance": 123,
+          "points": 58.6,
+          "rank": 43
+        }
+      ]
+    },
+    {
+      "givenName": "Klemens",
+      "familyName": "Joniak",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 127,
+          "points": 78.4,
+          "rank": 39
+        },
+        {
+          "round": 2,
+          "distance": 120.5,
+          "points": 51.9,
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "givenName": "Dawid",
+      "familyName": "Kubacki",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 123,
+          "points": 77.4,
+          "rank": 40
+        },
+        {
+          "round": 2,
+          "distance": 117.5,
+          "points": 46.6,
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "givenName": "Jason",
+      "familyName": "Colby",
+      "nation": "USA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 125.5,
+          "points": 77.4,
+          "rank": 40
+        },
+        {
+          "round": 2,
+          "distance": 128.5,
+          "points": 66,
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "givenName": "Roman",
+      "familyName": "Koudelka",
+      "nation": "CZE",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 126,
+          "points": 77.3,
+          "rank": 42
+        },
+        {
+          "round": 2,
+          "distance": 128,
+          "points": 67.2,
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "givenName": "Aleksander",
+      "familyName": "Zniszczol",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 127,
+          "points": 73.6,
+          "rank": 43
+        },
+        {
+          "round": 2,
+          "distance": 126,
+          "points": 63.1,
+          "rank": 35
+        }
+      ]
+    },
+    {
+      "givenName": "Yukiya",
+      "familyName": "Sato",
+      "nation": "JPN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 119,
+          "points": 73.5,
+          "rank": 44
+        },
+        {
+          "round": 2,
+          "distance": 122,
+          "points": 56.1,
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "givenName": "Maciej",
+      "familyName": "Kot",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 119,
+          "points": 72.4,
+          "rank": 45
+        },
+        {
+          "round": 2,
+          "distance": 121,
+          "points": 55.3,
+          "rank": 46
+        }
+      ]
+    },
+    {
+      "givenName": "Kaimar",
+      "familyName": "Vagul",
+      "nation": "EST",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 119.5,
+          "points": 71.2,
+          "rank": 46
+        },
+        {
+          "round": 2,
+          "distance": 119.5,
+          "points": 52.7,
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "givenName": "Kamil",
+      "familyName": "Waszek",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 131,
+          "points": 70.1,
+          "rank": 47
+        },
+        {
+          "round": 2,
+          "distance": 125,
+          "points": 59.3,
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "givenName": "Karl",
+      "familyName": "Geiger",
+      "nation": "GER",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 118.5,
+          "points": 67,
+          "rank": 48
+        },
+        {
+          "round": 2,
+          "distance": 118,
+          "points": 49.8,
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "givenName": "Remo",
+      "familyName": "Imhof",
+      "nation": "SUI",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 117,
+          "points": 66.3,
+          "rank": 49
+        },
+        {
+          "round": 2,
+          "distance": 129,
+          "points": 75.3,
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "givenName": "Jakub",
+      "familyName": "Wolny",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 115.5,
+          "points": 66.2,
+          "rank": 50
+        },
+        {
+          "round": 2,
+          "distance": 123.5,
+          "points": 59.1,
+          "rank": 40
+        }
+      ]
+    },
+    {
+      "givenName": "Kevin",
+      "familyName": "Bickner",
+      "nation": "USA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 116,
+          "points": 65,
+          "rank": 51
+        },
+        {
+          "round": 2,
+          "distance": 120,
+          "points": 53.8,
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "givenName": "Szymon",
+      "familyName": "Sarniak",
+      "nation": "POL",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 126.5,
+          "points": 64.2,
+          "rank": 52
+        },
+        {
+          "round": 2,
+          "distance": 124.5,
+          "points": 59.1,
+          "rank": 40
+        }
+      ]
+    },
+    {
+      "givenName": "Hektor",
+      "familyName": "Kapustik",
+      "nation": "SVK",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 117,
+          "points": 62.7,
+          "rank": 53
+        },
+        {
+          "round": 2,
+          "distance": 117,
+          "points": 46.8,
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "givenName": "Yuto",
+      "familyName": "Nakamura",
+      "nation": "JPN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 112,
+          "points": 60.9,
+          "rank": 54
+        },
+        {
+          "round": 2,
+          "distance": 115.5,
+          "points": 45.9,
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "givenName": "Jules",
+      "familyName": "Chervet",
+      "nation": "FRA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 114,
+          "points": 59.8,
+          "rank": 55
+        },
+        {
+          "round": 2,
+          "distance": 114.5,
+          "points": 43.7,
+          "rank": 55
+        }
+      ]
+    },
+    {
+      "givenName": "Giovanni",
+      "familyName": "Bresadola",
+      "nation": "ITA",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 118,
+          "points": 58.6,
+          "rank": 56
+        },
+        {
+          "round": 2,
+          "distance": 115,
+          "points": 43.4,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "givenName": "Eetu",
+      "familyName": "Nousiainen",
+      "nation": "FIN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 111,
+          "points": 55.3,
+          "rank": 57
+        },
+        {
+          "round": 2,
+          "distance": 116.5,
+          "points": 45.4,
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "givenName": "Vitaliy",
+      "familyName": "Kalinichenko",
+      "nation": "UKR",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 112.5,
+          "points": 51.9,
+          "rank": 58
+        },
+        {
+          "round": 2,
+          "distance": 110.5,
+          "points": 34,
+          "rank": 59
+        }
+      ]
+    },
+    {
+      "givenName": "Juri",
+      "familyName": "Kesseli",
+      "nation": "SUI",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 112,
+          "points": 49.7,
+          "rank": 59
+        },
+        {
+          "round": 2,
+          "distance": 109.5,
+          "points": 33.2,
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "givenName": "Daniel Andrei",
+      "familyName": "Cacina",
+      "nation": "ROU",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 103.5,
+          "points": 46.7,
+          "rank": 60
+        },
+        {
+          "round": 2,
+          "distance": 107.5,
+          "points": 29,
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "givenName": "Svyatoslav",
+      "familyName": "Nazarenko",
+      "nation": "KAZ",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 108,
+          "points": 38.8,
+          "rank": 61
+        },
+        {
+          "round": 2,
+          "distance": 98.5,
+          "points": 12.2,
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "givenName": "Tarik",
+      "familyName": "Vanwieren",
+      "nation": "CAN",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 94,
+          "points": 26.1,
+          "rank": 62
+        },
+        {
+          "round": 2,
+          "distance": 113,
+          "points": 40.5,
+          "rank": 58
+        }
+      ]
+    },
+    {
+      "givenName": "Nurshat",
+      "familyName": "Tursunzhanov",
+      "nation": "KAZ",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 87.5,
+          "points": 9.9,
+          "rank": 63
+        },
+        {
+          "round": 2,
+          "distance": 99,
+          "points": 15.3,
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "givenName": "Danil",
+      "familyName": "Vassilyev",
+      "nation": "KAZ",
+      "jumps": []
+    },
+    {
+      "givenName": "Ren",
+      "familyName": "Nikaido",
+      "nation": "JPN",
+      "jumps": []
+    }
+  ]
+}
