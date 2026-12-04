@@ -497,6 +497,32 @@ test.describe('event page', () => {
     await expect(visible).toHaveCount(5);
   });
 
+  test('sorts results by judge points and wind', async ({ page }) => {
+    await page.goto('/pl/2026-2027/wisla/results/qualification-2026-12-04/');
+    await page.waitForLoadState('load');
+
+    const numbers = async (column: number): Promise<number[]> =>
+      (
+        await page
+          .locator(`.results-table tbody td:nth-child(${column})`)
+          .allTextContents()
+      )
+        .filter((text) => text.trim() !== '')
+        .map((text) => Number.parseFloat(text.trim().replace(',', '.')));
+
+    for (const [name, column] of [
+      ['Noty', 4],
+      ['Wiatr', 5],
+    ] as const) {
+      await page.getByRole('button', { name }).click();
+
+      const values = await numbers(column);
+
+      expect(values.length).toBeGreaterThan(60);
+      expect(values).toEqual([...values].sort((a, b) => b - a));
+    }
+  });
+
   test('splits a competition into rounds and the final result', async ({
     page,
   }) => {

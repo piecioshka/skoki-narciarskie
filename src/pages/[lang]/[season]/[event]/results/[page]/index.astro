@@ -174,15 +174,32 @@ const hasJumps = page.rows.some((row) => row.jump);
               )}
             </th>
           ))}
-          {hasJumps &&
-            [text.judgePoints, text.wind, text.gate].map((name) => (
+          {hasJumps && (
+            <>
+              {[
+                { key: 'judges', label: text.judgePoints },
+                { key: 'wind', label: text.wind },
+              ].map(({ key, label: name }) => (
+                <th
+                  class="table__cell table__cell--number table__cell--wide-only"
+                  scope="col"
+                >
+                  <SortButton
+                    sortKey={key}
+                    label={name}
+                    hint={dict.sort}
+                    first="descending"
+                  />
+                </th>
+              ))}
               <th
                 class="table__cell table__cell--number table__cell--wide-only"
                 scope="col"
               >
-                {name}
+                {text.gate}
               </th>
-            ))}
+            </>
+          )}
           <th class="table__cell table__cell--number" scope="col">
             {dict.points}
           </th>
@@ -198,6 +215,8 @@ const hasJumps = page.rows.some((row) => row.jump);
               ]}
               data-nation={row.nation}
               data-sort-rank={row.rank}
+              data-sort-judges={row.jump?.judgePoints}
+              data-sort-wind={row.jump?.wind}
               {...Object.fromEntries(
                 columns.map((column) => [
                   `data-sort-distance-${column}`,
