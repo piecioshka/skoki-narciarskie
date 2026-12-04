@@ -394,7 +394,7 @@ test.describe('event page', () => {
     await expect(rows).toHaveCount(6);
     await expect(rows.nth(1)).toContainText('Kwalifikacje');
     await expect(
-      rows.nth(1).getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
+      rows.nth(1).getByRole('link', { name: 'Wyniki kwalifikacji (HTML)' }),
     ).toHaveAttribute('href', /raceid=7796/);
   });
 
@@ -406,7 +406,7 @@ test.describe('event page', () => {
     await expect(row.locator('.js-phase')).toHaveText('Zakończony');
     await expect(row.locator('.watch')).toBeHidden();
     await expect(
-      row.getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
+      row.getByRole('link', { name: 'Wyniki kwalifikacji (HTML)' }),
     ).toBeVisible();
   });
 

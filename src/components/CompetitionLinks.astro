@@ -103,7 +103,9 @@ const panelId = sharedPanel
       <li class="links__item links__item--results">
         <a class="button" href={resultsUrl}>
           <Icon name="list" />
-          {dict.results}
+          {competition.kind === 'qualification'
+            ? dict.qualificationResults
+            : dict.results}
         </a>
       </li>
     )}

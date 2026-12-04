@@ -166,6 +166,7 @@ interface Dictionary {
   watchFree: string;
   liveResults: string;
   results: string;
+  qualificationResults: string;
   eventPage: string;
   fisEventPage: string;
   /** FIS attachment labels; an unknown label is shown as FIS wrote it. */
@@ -435,6 +436,7 @@ const pl: Dictionary = {
   watchFree: 'bezpłatnie',
   liveResults: 'Wyniki na żywo',
   results: 'Wyniki oficjalne (HTML)',
+  qualificationResults: 'Wyniki kwalifikacji (HTML)',
   eventPage: 'Program zawodów',
   fisEventPage: 'Strona zawodów w FIS',
   documentLabels: {
@@ -755,6 +757,7 @@ const en: Dictionary = {
   watchFree: 'free',
   liveResults: 'Live results',
   results: 'Official results (HTML)',
+  qualificationResults: 'Qualification results (HTML)',
   eventPage: 'Event program',
   fisEventPage: 'Event page at FIS',
   documentLabels: {},
