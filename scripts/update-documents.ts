@@ -1,12 +1,18 @@
 // Fetches the PDF attachments (start lists, results, media stats, event
-// program) from the FIS event pages and writes them to the season file.
+// program) from the FIS event pages and the Poles on each published start list
+// from the race pages, and writes them to the season file.
 // Usage: npm run documents -- [season] [event slug]
 // Without a slug it checks every event that has not finished yet.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createFisClient, FIS_URL } from '../src/lib/fis-client.ts';
 import { assignDocuments, parseDocuments } from '../src/lib/fis-documents.ts';
+import {
+  hasStartList,
+  parseAthletes,
+  withKnownSpelling,
+} from '../src/lib/fis-start-list.ts';
 import { latestSeason, SEASONS_DIR } from '../src/lib/season-files.ts';
-import { seasonSchema } from '../src/lib/schema.ts';
+import { seasonSchema, teamsSchema } from '../src/lib/schema.ts';
 import { writeJson } from '../src/lib/write-json.ts';
 
 // No cache: the hourly refresh must always see the current pages.
@@ -52,6 +58,41 @@ async function fetchDocuments(eventId: number) {
   );
 }
 
+// FIS writes names in plain ASCII; the national teams and the lists already in
+// the season file have them with Polish letters.
+const spellings = [
+  ...data.events.flatMap((event) =>
+    event.competitions.flatMap((item) => item.polishAthletes),
+  ),
+  ...readTeamAthletes(),
+].map((athlete) => athlete.name);
+
+function readTeamAthletes(): { name: string }[] {
+  const teamsFile = new URL(`../teams/${season}.json`, SEASONS_DIR);
+
+  if (!existsSync(teamsFile)) {
+    return [];
+  }
+  const teams = teamsSchema.parse(JSON.parse(readFileSync(teamsFile, 'utf8')));
+
+  return (teams.nations['POL']?.teams ?? []).flatMap((team) => team.athletes);
+}
+
+async function fetchPolishAthletes(raceId: number) {
+  const athletes = parseAthletes(
+    await fis.get(
+      `${FIS_URL}/general/results.html?sectorcode=JP&raceid=${raceId}`,
+    ),
+  );
+
+  return athletes
+    .filter((athlete) => athlete.nation === 'POL')
+    .map(({ name, fisCompetitorId }) => ({
+      name: withKnownSpelling(name, spellings),
+      fisCompetitorId,
+    }));
+}
+
 function writeDocuments(
   target: unknown,
   documents: { label: string; url: string }[] | undefined,
@@ -79,12 +120,28 @@ for (const [index, event] of data.events.entries()) {
         : undefined;
 
     writeDocuments(rawEvent, updated.documents);
-    updated.competitions.forEach((competition, position) => {
-      writeDocuments(
-        Array.isArray(rawCompetitions) ? rawCompetitions[position] : undefined,
-        competition.documents,
-      );
-    });
+    for (const [position, competition] of updated.competitions.entries()) {
+      const target: unknown = Array.isArray(rawCompetitions)
+        ? rawCompetitions[position]
+        : undefined;
+
+      writeDocuments(target, competition.documents);
+      if (competition.fisRaceId !== null && hasStartList(competition)) {
+        const athletes = await fetchPolishAthletes(competition.fisRaceId);
+
+        // The PDF can be out before the race page has its list.
+        if (
+          athletes.length > 0 &&
+          typeof target === 'object' &&
+          target !== null
+        ) {
+          Reflect.set(target, 'polishAthletes', athletes);
+        }
+        console.log(
+          `${event.slug} ${competition.fisRaceId}: ${athletes.length} Poles`,
+        );
+      }
+    }
     console.log(
       `${event.slug}: ${updated.documents?.length ?? 0} event documents, ${updated.competitions.reduce((sum, item) => sum + (item.documents?.length ?? 0), 0)} competition documents`,
     );

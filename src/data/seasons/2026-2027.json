@@ -249,6 +249,10 @@
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/271896f3-aecb-4340-bd64-d0e53b9c0440.pdf"
             },
             {
+              "label": "Start List Qualification",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/f7960662-fd60-474c-b451-73c5ae611b77.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/318f709f-81cd-4947-a137-8b337091a4a1.pdf"
             },
@@ -317,32 +321,36 @@
             {
               "label": "Speed Analysis",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ba6d76b5-65a1-48fe-899f-830338e384df.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ee7862ad-b6fa-435f-b2d2-df402333402c.pdf"
             }
           ],
           "polishAthletes": [
             {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
               "name": "Klemens Joniak",
               "fisCompetitorId": 229687
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
             },
             {
               "name": "Paweł Wąsek",
               "fisCompetitorId": 182407
             },
             {
-              "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
-            },
-            {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
-            },
-            {
               "name": "Dawid Kubacki",
               "fisCompetitorId": 111251
             },
             {
-              "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
             }
           ]
         },
@@ -390,6 +398,24 @@
             {
               "label": "Nations Cup Standing",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/b33a7700-2e0e-4355-a1b5-7c80d05ac2d7.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/9add80e8-7d44-4173-9794-71b90d81917f.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
             }
           ]
         }
@@ -453,6 +479,32 @@
               "label": "Equipment Control Report",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/8b219f13-f989-4994-bda9-0d95f07bb324.pdf"
             }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            }
           ]
         },
         {
@@ -512,6 +564,20 @@
               "label": "Equipment Control Report",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/beb81521-b955-4f37-9cd8-a740875503a6.pdf"
             }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            }
           ]
         },
         {
@@ -534,6 +600,32 @@
             {
               "label": "Equipment Control Report",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/d166fb3a-8c48-4d70-ba4a-eb6bb67cb643.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251
             }
           ]
         },
@@ -589,6 +681,28 @@
             {
               "label": "Equipment Control Report",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ef908bf2-d4c6-4b6e-b51a-c6a4801ec4cf.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
             }
           ]
         }
@@ -660,6 +774,48 @@
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/9f9900be-c029-43d3-953c-c9fea615cf2e.pdf"
             }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            }
           ]
         },
         {
@@ -678,6 +834,32 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/b276b669-1ed7-43d1-bc14-676edc0dc805.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },

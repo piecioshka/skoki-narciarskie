@@ -1098,7 +1098,7 @@ test.describe('polish athletes', () => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto('/pl/2026-2027/lillehammer/');
 
-    await expect(page.locator('.competition .athletes')).toHaveCount(4);
+    await expect(page.locator('.competition .athletes')).toHaveCount(5);
 
     const mixed = page.locator('.competition', {
       hasText: 'Konkurs drużyn mieszanych',

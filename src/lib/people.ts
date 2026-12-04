@@ -3,6 +3,9 @@ import { z } from 'zod';
 import rawAvatars from '../data/avatars.json';
 import rawPeople from '../data/people.json';
 import { getCareer } from './careers';
+import { toPersonKey } from './person-key';
+
+export { toPersonKey };
 
 // Portraits of athletes and coaches from Wikimedia Commons, keyed by the
 // person's name without diacritics (FIS spells names in plain ASCII).
@@ -29,21 +32,6 @@ const images = import.meta.glob<ImageMetadata>(
   '../assets/people/*.{jpg,jpeg,png,webp}',
   { eager: true, import: 'default' },
 );
-
-/** Folds a name to the key used in avatars.json: "Piotr Żyła" -> "piotr zyla". */
-export function toPersonKey(name: string): string {
-  return name
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/ł/g, 'l')
-    .replace(/ø/g, 'o')
-    .replace(/æ/g, 'ae')
-    .replace(/ß/g, 'ss')
-    .replace(/[^a-z ]+/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
 
 /**
  * Folds the transliterations of one name to the same key: FIS writes "Hoerl"

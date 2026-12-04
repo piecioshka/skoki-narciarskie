@@ -22,7 +22,7 @@ Serwer deweloperski startuje na pierwszym wolnym porcie od 3000.
 - `npm run format` / `npm run format:check` - Prettier
 - `npm run standings` - pobiera klasyfikację generalną z FIS do `src/data/standings/`
 - `npm run nations-cup` - pobiera Puchar Narodów z FIS do `src/data/nations-cup/`; `npm run nations-cup -- --all` sprawdza wszystkie sezony, które mają plik klasyfikacji
-- `npm run documents` - pobiera z FIS pliki PDF zawodów (program, listy startowe, wyniki, Media Stats) dla nadchodzących i trwających zawodów; jedne zawody: `npm run documents -- 2026-2027 lillehammer`
+- `npm run documents` - pobiera z FIS pliki PDF zawodów (program, listy startowe, wyniki, Media Stats) oraz Polaków z opublikowanych list startowych (`polishAthletes`) dla nadchodzących i trwających zawodów; jedne zawody: `npm run documents -- 2026-2027 lillehammer`
 - `npm run import-season -- 2025-2026` - importuje zakończony sezon z FIS (zawody, konkursy mężczyzn i mieszane, podia)
 - `npm run ci` - wszystko, co uruchamia CI; ten sam skrypt odpala hook `pre-push`
 

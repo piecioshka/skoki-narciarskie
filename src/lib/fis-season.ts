@@ -27,7 +27,8 @@ export function slugify(city: string): string {
     .replace(/^-|-$/g, '');
 }
 
-function splitRows(html: string): string[] {
+/** Table rows of a FIS page, each as a fragment of HTML. */
+export function splitRows(html: string): string[] {
   return html.split(/<(?:a|div)[^>]*class="table-row[^"]*"/).slice(1);
 }
 
