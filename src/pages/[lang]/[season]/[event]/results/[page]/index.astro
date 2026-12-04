@@ -212,6 +212,7 @@ const hasJumps = page.rows.some((row) => row.jump);
               class:list={[
                 'table__row',
                 row.nation === 'POL' && 'table__row--home',
+                row.status !== 'ranked' && 'table__row--out',
               ]}
               data-nation={row.nation}
               data-sort-rank={row.rank}

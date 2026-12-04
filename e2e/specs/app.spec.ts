@@ -457,6 +457,10 @@ test.describe('event page', () => {
     await expect(rows.first()).toContainText('98,5 m');
     // Athletes who did not start stay at the end.
     await expect(rows.last()).toContainText('DNS');
+    await expect(rows.last().locator('td').first()).toHaveCSS(
+      'opacity',
+      '0.55',
+    );
   });
 
   for (const path of [

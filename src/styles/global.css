@@ -1833,7 +1833,7 @@ a[href^='http']:not(.icon-button)::after {
   margin: 0;
 }
 
-/* An athlete who did not get through a qualification is dimmed. */
+/* Dimmed: out of a qualification, disqualified or did not start. */
 .table__row--out .table__cell {
   opacity: 0.55;
 }
