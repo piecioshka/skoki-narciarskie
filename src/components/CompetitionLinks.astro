@@ -7,6 +7,7 @@ import {
   getChannels,
   getLiveUrl,
   getResultsUrl,
+  orderDocuments,
   watchPanelId,
 } from '../lib/links';
 import { eventResultsPath } from '../lib/paths';
@@ -84,7 +85,7 @@ const panelId = sharedPanel
         </a>
       </li>
     ))}
-    {(competition.documents ?? []).map((document) => (
+    {orderDocuments(competition.documents ?? []).map((document) => (
       <li class="links__item links__item--document">
         <a
           class:list={[

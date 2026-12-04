@@ -6,6 +6,7 @@ import {
   getLiveUrl,
   getResultsUrl,
   watchPanelId,
+  orderDocuments,
 } from './links';
 import {
   competitionSchema,
@@ -166,3 +167,35 @@ function base(): Omit<Competition, 'results' | 'polishAthletes'> {
     status: 'scheduled',
   };
 }
+
+describe('orderDocuments', () => {
+  const order = (...labels: string[]): string[] =>
+    orderDocuments(labels.map((label) => ({ label }))).map(
+      (item) => item.label,
+    );
+
+  it('puts the second start list right after the first', () => {
+    expect(
+      order(
+        'Official Results',
+        'Start List Final Round',
+        'Results 1st Round',
+        'Start List 1st Round',
+        'Media Stats',
+      ),
+    ).toEqual([
+      'Official Results',
+      'Results 1st Round',
+      'Start List 1st Round',
+      'Start List Final Round',
+      'Media Stats',
+    ]);
+  });
+
+  it('keeps the order when there is no first start list', () => {
+    expect(order('Start List Final Round', 'Media Stats')).toEqual([
+      'Start List Final Round',
+      'Media Stats',
+    ]);
+  });
+});

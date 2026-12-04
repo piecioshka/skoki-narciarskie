@@ -134,3 +134,27 @@ export function getNationName(lang: string, nation: string): string {
         nation)
     : nation;
 }
+
+const FIRST_START_LIST = 'Start List 1st Round';
+const SECOND_START_LISTS = ['Start List 2nd Round', 'Start List Final Round'];
+
+/**
+ * Documents in the order of FIS, which puts the newest first, but with the
+ * start list of the second round right after the one of the first.
+ */
+export function orderDocuments<T extends { label: string }>(
+  documents: readonly T[],
+): T[] {
+  const isSecond = (item: T): boolean =>
+    SECOND_START_LISTS.includes(item.label);
+
+  return documents.some((item) => item.label === FIRST_START_LIST)
+    ? documents.flatMap((item) =>
+        item.label === FIRST_START_LIST
+          ? [item, ...documents.filter(isSecond)]
+          : isSecond(item)
+            ? []
+            : [item],
+      )
+    : [...documents];
+}
