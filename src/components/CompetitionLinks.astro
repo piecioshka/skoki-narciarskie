@@ -90,7 +90,7 @@ const panelId = sharedPanel
         <a
           class:list={[
             'button',
-            document.label.includes('Results') && 'button--results-pdf',
+            document.label.includes('Results') && 'button--results-fis',
           ]}
           href={document.url}
         >
@@ -101,7 +101,7 @@ const panelId = sharedPanel
     ))}
     {resultsUrl && (
       <li class="links__item links__item--results">
-        <a class="button" href={resultsUrl}>
+        <a class="button button--results-fis" href={resultsUrl}>
           <Icon name="list" />
           {competition.kind === 'qualification'
             ? dict.qualificationResults

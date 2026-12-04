@@ -11,8 +11,8 @@
   /* Result buttons keep their blues in both themes. */
   --results: #1d4ed8;
   --results-text: #ffffff;
-  --results-pdf: #a9c5ff;
-  --results-pdf-text: #10131a;
+  --results-fis: #a9c5ff;
+  --results-fis-text: #10131a;
   --gold-soft: #fdf1d7;
   --gold-on-soft: #7a4d00;
   --silver-soft: #e9ecf1;
@@ -345,11 +345,11 @@ body {
   color: var(--results-text);
 }
 
-.button--results-pdf,
-.button--results-pdf:hover {
-  border-color: var(--results-pdf);
-  background: var(--results-pdf);
-  color: var(--results-pdf-text);
+.button--results-fis,
+.button--results-fis:hover {
+  border-color: var(--results-fis);
+  background: var(--results-fis);
+  color: var(--results-fis-text);
 }
 
 .button--summary {
@@ -363,7 +363,7 @@ body {
 }
 
 .button--results:hover,
-.button--results-pdf:hover {
+.button--results-fis:hover {
   filter: brightness(1.1);
 }
 
