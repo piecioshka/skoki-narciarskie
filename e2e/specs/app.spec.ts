@@ -476,26 +476,6 @@ test.describe('event page', () => {
     });
   }
 
-  test('highlights the row and the column under the pointer', async ({
-    page,
-  }) => {
-    await page.goto(
-      '/pl/2026-2027/ruka/results/individual-2026-11-28-round-1/',
-    );
-
-    const rows = page.locator('.results-table tbody tr');
-    const tinted = (row: number, column: number) =>
-      expect(rows.nth(row).locator('td').nth(column));
-    const plain = await rows
-      .nth(2)
-      .evaluate((row) => getComputedStyle(row).backgroundColor);
-
-    await rows.nth(2).locator('td').nth(6).hover();
-    await expect(rows.nth(2)).not.toHaveCSS('background-color', plain);
-    await tinted(0, 6).toHaveCSS('background-image', /linear-gradient/);
-    await tinted(0, 5).toHaveCSS('background-image', 'none');
-  });
-
   test('splits a competition into rounds and the final result', async ({
     page,
   }) => {

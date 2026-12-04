@@ -1374,21 +1374,6 @@ th.table__cell {
   background: var(--pal-button-bg-hover);
 }
 
-/* And the column, when it has a header. The tint is an image, so it lies over
-   the color of the row. The widest table has seven columns. */
-@media (hover: hover) {
-  .table:has(> thead):has(tr > :nth-child(1):hover) tr > :nth-child(1),
-  .table:has(> thead):has(tr > :nth-child(2):hover) tr > :nth-child(2),
-  .table:has(> thead):has(tr > :nth-child(3):hover) tr > :nth-child(3),
-  .table:has(> thead):has(tr > :nth-child(4):hover) tr > :nth-child(4),
-  .table:has(> thead):has(tr > :nth-child(5):hover) tr > :nth-child(5),
-  .table:has(> thead):has(tr > :nth-child(6):hover) tr > :nth-child(6),
-  .table:has(> thead):has(tr > :nth-child(7):hover) tr > :nth-child(7) {
-    --column-tint: color-mix(in srgb, var(--brand) 12%, transparent);
-    background-image: linear-gradient(var(--column-tint), var(--column-tint));
-  }
-}
-
 /* Hill: technical data and facts */
 
 .hills {
