@@ -476,6 +476,27 @@ test.describe('event page', () => {
     });
   }
 
+  test('filters results by country, team members included', async ({
+    page,
+  }) => {
+    await page.goto('/pl/2026-2027/wisla/results/qualification-2026-12-04/');
+    await page.waitForLoadState('load');
+
+    const visible = page.locator('.results-table tbody tr:visible');
+    const tag = page.locator('.js-nation-tag[data-nation="POL"]');
+    const count = Number(
+      await tag.locator('.nation-filter__count').textContent(),
+    );
+
+    expect(await visible.count()).toBeGreaterThan(count);
+    await tag.click();
+    await expect(visible).toHaveCount(count);
+
+    // The choice is remembered: the Polish team and its four members.
+    await page.goto('/pl/2026-2027/lillehammer/results/mixed-team-2026-11-20/');
+    await expect(visible).toHaveCount(5);
+  });
+
   test('splits a competition into rounds and the final result', async ({
     page,
   }) => {

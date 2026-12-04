@@ -1,6 +1,7 @@
 ---
 import Avatar from '../../../../../../components/Avatar.astro';
 import Icon from '../../../../../../components/Icon.astro';
+import NationFilter from '../../../../../../components/NationFilter.astro';
 import SortButton from '../../../../../../components/SortButton.astro';
 import {
   getCountryName,
@@ -140,6 +141,7 @@ const hasJumps = page.rows.some((row) => row.jump);
       ))}
   </nav>
 
+  <NationFilter lang={lang} rowNations={page.rows.map((row) => row.nation)} />
   <div class="table-wrap results-wrap">
     <table class="table results-table">
       <thead>
@@ -194,6 +196,7 @@ const hasJumps = page.rows.some((row) => row.jump);
                 'table__row',
                 row.nation === 'POL' && 'table__row--home',
               ]}
+              data-nation={row.nation}
               data-sort-rank={row.rank}
               {...Object.fromEntries(
                 columns.map((column) => [
@@ -248,6 +251,7 @@ const hasJumps = page.rows.some((row) => row.jump);
                   'results-table__member',
                   row.nation === 'POL' && 'table__row--home',
                 ]}
+                data-nation={row.nation}
               >
                 <td class="table__cell" />
                 <td class="table__cell">{display(member.name)}</td>

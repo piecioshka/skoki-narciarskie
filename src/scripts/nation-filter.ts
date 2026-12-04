@@ -1,6 +1,6 @@
-// Nation tags over a standings table: pressing some leaves only the athletes
+// Nation tags over standings and results: pressing some leaves only the rows
 // of those countries; with none pressed the whole table shows. The choice is
-// remembered, so it survives switching between seasons.
+// remembered, so it survives switching between seasons and rounds.
 import { STORAGE_KEYS } from '../config';
 import { readStored, store } from './page';
 

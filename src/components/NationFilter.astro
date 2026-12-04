@@ -1,0 +1,48 @@
+---
+// Nation tags that filter the table right after them, see nation-filter.ts.
+import { t, type Lang } from '../i18n';
+import { getNationFlag, getNationName } from '../lib/links';
+
+interface Props {
+  lang: Lang;
+  /** FIS nation code of every row of the table. */
+  rowNations: string[];
+}
+
+const { lang, rowNations } = Astro.props;
+const dict = t(lang);
+const counts = new Map<string, number>();
+
+for (const nation of rowNations) {
+  counts.set(nation, (counts.get(nation) ?? 0) + 1);
+}
+
+// Poland first, then the countries with the most athletes in the table.
+const nations = [...counts]
+  .map(([code, count]) => ({ code, count }))
+  .sort(
+    (a, b) =>
+      Number(b.code === 'POL') - Number(a.code === 'POL') ||
+      b.count - a.count ||
+      a.code.localeCompare(b.code),
+  );
+---
+
+<div
+  class="nation-filter js-nation-filter"
+  role="group"
+  aria-label={dict.filterByNation}
+>
+  {nations.map((nation) => (
+    <button
+      class="nation-filter__tag js-nation-tag"
+      type="button"
+      aria-pressed="false"
+      data-nation={nation.code}
+      title={getNationName(lang, nation.code)}
+    >
+      {`${getNationFlag(nation.code)} ${nation.code}`.trim()}
+      <span class="nation-filter__count">{nation.count}</span>
+    </button>
+  ))}
+</div>

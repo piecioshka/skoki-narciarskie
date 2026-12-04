@@ -2,8 +2,9 @@
 import { t, type Lang } from '../i18n';
 import { nationPath } from '../lib/paths';
 import Avatar from './Avatar.astro';
+import NationFilter from './NationFilter.astro';
 import SortButton from './SortButton.astro';
-import { getAthleteUrl, getNationFlag, getNationName } from '../lib/links';
+import { getAthleteUrl, getNationFlag } from '../lib/links';
 import { getBirthDate } from '../lib/people';
 import { getCurrentSeason } from '../lib/seasons';
 import { getAge } from '../lib/time';
@@ -52,41 +53,12 @@ const ages = standings.rows.map((row) => {
           : `~${Number(ageDay.slice(0, 4)) - Number(birthDate)}`,
   };
 });
-const counts = new Map<string, number>();
-
-for (const row of standings.rows) {
-  counts.set(row.nation, (counts.get(row.nation) ?? 0) + 1);
-}
-
-// Poland first, then the countries with the most athletes in the table.
-const nations = [...counts]
-  .map(([code, count]) => ({ code, count }))
-  .sort(
-    (a, b) =>
-      Number(b.code === 'POL') - Number(a.code === 'POL') ||
-      b.count - a.count ||
-      a.code.localeCompare(b.code),
-  );
 ---
 
-<div
-  class="nation-filter js-nation-filter"
-  role="group"
-  aria-label={dict.filterByNation}
->
-  {nations.map((nation) => (
-    <button
-      class="nation-filter__tag js-nation-tag"
-      type="button"
-      aria-pressed="false"
-      data-nation={nation.code}
-      title={getNationName(lang, nation.code)}
-    >
-      {`${getNationFlag(nation.code)} ${nation.code}`.trim()}
-      <span class="nation-filter__count">{nation.count}</span>
-    </button>
-  ))}
-</div>
+<NationFilter
+  lang={lang}
+  rowNations={standings.rows.map((row) => row.nation)}
+/>
 <div class="table-wrap">
   <table class="table">
     <thead>
