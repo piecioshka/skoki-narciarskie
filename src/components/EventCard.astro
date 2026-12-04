@@ -61,6 +61,7 @@ const hasSummary = hasEventSummary(event, getResults);
       href={eventSummaryPath(lang, season.id, event.slug)}
       aria-label={`${summaryTexts[lang].button}: ${event.city}`}
     >
+      <Icon name="trophy" />
       {summaryTexts[lang].shortButton}
     </a>
   )}

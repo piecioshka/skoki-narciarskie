@@ -8,13 +8,11 @@
   --brand-text: #ffffff;
   --brand-soft: #e8eefc;
   --brand-on-soft: #173ea8;
-  /* Result and summary buttons keep their colors in both themes. */
+  /* Result buttons keep their blues in both themes. */
   --results: #1d4ed8;
   --results-text: #ffffff;
   --results-pdf: #a9c5ff;
   --results-pdf-text: #10131a;
-  --summary: #fbdce8;
-  --summary-text: #10131a;
   --gold-soft: #fdf1d7;
   --gold-on-soft: #7a4d00;
   --silver-soft: #e9ecf1;
@@ -350,15 +348,14 @@ body {
   color: var(--results-pdf-text);
 }
 
-.button--summary,
-.button--summary:hover {
-  border-color: var(--summary);
-  background: var(--summary);
-  color: var(--summary-text);
+.button--summary {
+  border-color: var(--free);
+  background: none;
+  color: var(--free);
 }
 
 .button--summary:hover {
-  filter: brightness(0.95);
+  background: var(--free-soft);
 }
 
 .button--results:hover,
