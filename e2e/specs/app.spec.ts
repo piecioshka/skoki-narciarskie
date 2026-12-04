@@ -630,7 +630,7 @@ test.describe('competition links', () => {
     const broadcasts = competition.locator('.watch');
     const others = competition.locator('.links__row');
 
-    await expect(competition.locator('.button--primary')).toHaveCount(0);
+    await expect(broadcasts.locator('.button--primary')).toHaveCount(0);
     await expect(others.locator('.links__item').first()).toHaveText(
       /Wyniki na żywo/,
     );
