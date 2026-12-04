@@ -9,6 +9,7 @@ interface ResultsText {
   wind: string;
   gate: string;
   distance: string;
+  round: (round: number) => string;
   source: string;
 }
 
@@ -27,6 +28,7 @@ export const results: Record<Lang, ResultsText> = {
     wind: 'Wiatr',
     gate: 'Belka',
     distance: 'Odległość',
+    round: (round) => `${round}. seria`,
     source: 'Źródło: FIS (PDF)',
   },
   en: {
@@ -43,6 +45,7 @@ export const results: Record<Lang, ResultsText> = {
     wind: 'Wind',
     gate: 'Gate',
     distance: 'Distance',
+    round: (round) => `Round ${round}`,
     source: 'Source: FIS (PDF)',
   },
 };

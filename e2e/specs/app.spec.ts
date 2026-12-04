@@ -65,7 +65,7 @@ test.describe('home page', () => {
       next.getByRole('link', { name: 'Wyniki na żywo' }),
     ).toBeHidden();
     await expect(
-      next.getByRole('link', { name: 'Wyniki', exact: true }),
+      next.getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
     ).toBeHidden();
   });
 
@@ -394,7 +394,7 @@ test.describe('event page', () => {
     await expect(rows).toHaveCount(6);
     await expect(rows.nth(1)).toContainText('Kwalifikacje');
     await expect(
-      rows.nth(1).getByRole('link', { name: 'Wyniki', exact: true }),
+      rows.nth(1).getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
     ).toHaveAttribute('href', /raceid=7796/);
   });
 
@@ -406,7 +406,7 @@ test.describe('event page', () => {
     await expect(row.locator('.js-phase')).toHaveText('Zakończony');
     await expect(row.locator('.watch')).toBeHidden();
     await expect(
-      row.getByRole('link', { name: 'Wyniki', exact: true }),
+      row.getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
     ).toBeVisible();
   });
 
@@ -421,7 +421,7 @@ test.describe('event page', () => {
     await expect(training).toContainText('Oficjalny trening');
     await expect(training).toContainText('Bez transmisji w telewizji');
     await expect(
-      training.getByRole('link', { name: 'Wyniki', exact: true }),
+      training.getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
     ).toHaveCount(0);
     await expect(mixed.locator('.watch__channel-names')).toHaveText(
       'Eurosport 1, TTV',
@@ -488,6 +488,13 @@ test.describe('event page', () => {
     await expect(rows).toHaveCount(30);
     await page.getByRole('link', { name: 'Wyniki konkursu' }).click();
     await expect(rows).toHaveCount(50);
+    await expect(page.locator('.results-table th')).toHaveText([
+      'Miejsce',
+      'Zawodnik',
+      '1. seria',
+      '2. seria',
+      'Punkty',
+    ]);
   });
 
   test('folds every way to watch under one summary', async ({ page }) => {
@@ -630,7 +637,7 @@ test.describe('competition links', () => {
     const broadcasts = competition.locator('.watch');
     const others = competition.locator('.links__row');
 
-    await expect(broadcasts.locator('.button--primary')).toHaveCount(0);
+    await expect(competition.locator('.button--primary')).toHaveCount(0);
     await expect(others.locator('.links__item').first()).toHaveText(
       /Wyniki na żywo/,
     );

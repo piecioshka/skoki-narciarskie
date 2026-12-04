@@ -74,8 +74,8 @@ const meta = [
   .join(' · ');
 const decimal = (value: number, digits = 1): string =>
   value.toFixed(digits).replace('.', lang === 'pl' ? ',' : '.');
-const metres = (values: number[]): string =>
-  values.map((value) => `${decimal(value)}\u00a0m`).join(' / ');
+const metres = (value: number | undefined): string =>
+  value === undefined ? '' : `${decimal(value)}\u00a0m`;
 const place = (row: ResultRow): string | number =>
   row.status === 'disqualified'
     ? summaryText.disqualifiedShort
@@ -83,6 +83,20 @@ const place = (row: ResultRow): string | number =>
       ? summaryText.notStartedShort
       : (row.rank ?? '');
 const isTeam = page.rows.some((row) => row.members.length > 0);
+// One column per round, numbered from 1.
+const columns = Array.from(
+  {
+    length: Math.max(
+      ...page.rows.flatMap((row) => [
+        row.distances.length,
+        ...row.members.map((member) => member.distances.length),
+      ]),
+    ),
+  },
+  (_, index) => index + 1,
+);
+const columnLabel = (column: number): string =>
+  columns.length === 1 ? text.distance : text.round(column);
 const hasJumps = page.rows.some((row) => row.jump);
 ---
 
@@ -144,16 +158,20 @@ const hasJumps = page.rows.some((row) => row.jump);
           <th class="table__cell" scope="col">
             {isTeam ? dict.country : dict.athlete}
           </th>
-          {!isTeam && (
+          {columns.map((column) => (
             <th class="table__cell table__cell--number" scope="col">
-              <SortButton
-                sortKey="distance"
-                label={text.distance}
-                hint={dict.sort}
-                first="descending"
-              />
+              {isTeam ? (
+                columnLabel(column)
+              ) : (
+                <SortButton
+                  sortKey={`distance-${column}`}
+                  label={columnLabel(column)}
+                  hint={dict.sort}
+                  first="descending"
+                />
+              )}
             </th>
-          )}
+          ))}
           {hasJumps &&
             [text.judgePoints, text.wind, text.gate].map((name) => (
               <th
@@ -170,67 +188,78 @@ const hasJumps = page.rows.some((row) => row.jump);
       </thead>
       <tbody>
         {page.rows.map((row) => (
-          <tr
-            class:list={[
-              'table__row',
-              row.nation === 'POL' && 'table__row--home',
-            ]}
-            data-sort-rank={row.rank}
-            data-sort-distance={
-              row.distances.length > 0 ? Math.max(...row.distances) : undefined
-            }
-          >
-            <td class="table__cell table__cell--number">{place(row)}</td>
-            <td class="table__cell">
-              {row.name ? (
-                <span class="person">
-                  <Avatar name={row.name} />
-                  <span>
-                    {getNationFlag(row.nation)} {display(row.name)}
-                    {row.out && (
-                      <span class="summary-podium__detail">
-                        {summaryText.noAdvance}
-                      </span>
-                    )}
-                  </span>
-                </span>
-              ) : (
-                <>
-                  {getNationFlag(row.nation)} {getNationName(lang, row.nation)}
-                  {row.members.map((member) => (
-                    <span class="summary-podium__detail">
-                      {[display(member.name), metres(member.distances)]
-                        .filter(Boolean)
-                        .join(': ')}
+          <>
+            <tr
+              class:list={[
+                'table__row',
+                row.nation === 'POL' && 'table__row--home',
+              ]}
+              data-sort-rank={row.rank}
+              {...Object.fromEntries(
+                columns.map((column) => [
+                  `data-sort-distance-${column}`,
+                  row.distances[column - 1],
+                ]),
+              )}
+            >
+              <td class="table__cell table__cell--number">{place(row)}</td>
+              <td class="table__cell">
+                {row.name ? (
+                  <span class="person">
+                    <Avatar name={row.name} />
+                    <span>
+                      {getNationFlag(row.nation)} {display(row.name)}
+                      {row.out && (
+                        <span class="summary-podium__detail">
+                          {summaryText.noAdvance}
+                        </span>
+                      )}
                     </span>
-                  ))}
+                  </span>
+                ) : (
+                  `${getNationFlag(row.nation)} ${getNationName(lang, row.nation)}`
+                )}
+              </td>
+              {columns.map((column) => (
+                <td class="table__cell table__cell--number">
+                  {metres(row.distances[column - 1])}
+                </td>
+              ))}
+              {hasJumps && (
+                <>
+                  <td class="table__cell table__cell--number table__cell--wide-only">
+                    {row.jump && decimal(row.jump.judgePoints)}
+                  </td>
+                  <td class="table__cell table__cell--number table__cell--wide-only">
+                    {row.jump && `${decimal(row.jump.wind, 2)} m/s`}
+                  </td>
+                  <td class="table__cell table__cell--number table__cell--wide-only">
+                    {row.jump?.gate}
+                  </td>
                 </>
               )}
-            </td>
-            {!isTeam && (
-              <td class="table__cell table__cell--number">
-                {row.distances.map((distance) => (
-                  <span class="results-table__jump">{metres([distance])}</span>
-                ))}
+              <td class="table__cell table__cell--number table__cell--strong">
+                {row.status === 'ranked' && decimal(row.points)}
               </td>
-            )}
-            {hasJumps && (
-              <>
-                <td class="table__cell table__cell--number table__cell--wide-only">
-                  {row.jump && decimal(row.jump.judgePoints)}
-                </td>
-                <td class="table__cell table__cell--number table__cell--wide-only">
-                  {row.jump && `${decimal(row.jump.wind, 2)} m/s`}
-                </td>
-                <td class="table__cell table__cell--number table__cell--wide-only">
-                  {row.jump?.gate}
-                </td>
-              </>
-            )}
-            <td class="table__cell table__cell--number table__cell--strong">
-              {row.status === 'ranked' && decimal(row.points)}
-            </td>
-          </tr>
+            </tr>
+            {row.members.map((member) => (
+              <tr
+                class:list={[
+                  'results-table__member',
+                  row.nation === 'POL' && 'table__row--home',
+                ]}
+              >
+                <td class="table__cell" />
+                <td class="table__cell">{display(member.name)}</td>
+                {columns.map((column) => (
+                  <td class="table__cell table__cell--number">
+                    {metres(member.distances[column - 1])}
+                  </td>
+                ))}
+                <td class="table__cell" />
+              </tr>
+            ))}
+          </>
         ))}
       </tbody>
     </table>

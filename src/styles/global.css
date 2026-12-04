@@ -8,6 +8,11 @@
   --brand-text: #ffffff;
   --brand-soft: #e8eefc;
   --brand-on-soft: #173ea8;
+  /* Result buttons keep their blues in both themes. */
+  --results: #1d4ed8;
+  --results-text: #ffffff;
+  --results-pdf: #a9c5ff;
+  --results-pdf-text: #10131a;
   --gold-soft: #fdf1d7;
   --gold-on-soft: #7a4d00;
   --silver-soft: #e9ecf1;
@@ -326,6 +331,25 @@ body {
 
 .button--primary:hover {
   background: var(--brand);
+  filter: brightness(1.1);
+}
+
+.button--results,
+.button--results:hover {
+  border-color: var(--results);
+  background: var(--results);
+  color: var(--results-text);
+}
+
+.button--results-pdf,
+.button--results-pdf:hover {
+  border-color: var(--results-pdf);
+  background: var(--results-pdf);
+  color: var(--results-pdf-text);
+}
+
+.button--results:hover,
+.button--results-pdf:hover {
   filter: brightness(1.1);
 }
 
@@ -1932,9 +1956,15 @@ a[href^='http']:not(.icon-button)::after {
   min-width: 44rem;
 }
 
-/* Jumps of one athlete stand one under another. */
-.results-table__jump {
-  display: block;
+/* Members of a team stand below it, without lines between them. */
+.results-table__member .table__cell {
+  padding-top: 0;
+  font-size: var(--pal-font-size-sm);
+  color: var(--pal-text-muted);
+}
+
+.results-table__member + .table__row {
+  border-top: 1px solid var(--pal-border);
 }
 
 .results-wrap {
@@ -1948,7 +1978,8 @@ a[href^='http']:not(.icon-button)::after {
   }
 
   .results-table .table__cell {
-    padding-inline: 0.375rem;
+    padding-inline: 0.25rem;
+    font-size: var(--pal-font-size-sm);
   }
 }
 

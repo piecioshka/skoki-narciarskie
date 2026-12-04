@@ -349,7 +349,7 @@ test.describe('season archive', () => {
     ]);
     await expect(row).toContainText('skocznia duża');
     await expect(
-      row.getByRole('link', { name: 'Wyniki', exact: true }),
+      row.getByRole('link', { name: 'Wyniki oficjalne (HTML)' }),
     ).toBeVisible();
     await expect(
       row.getByRole('link', { name: 'Wyniki na żywo' }),

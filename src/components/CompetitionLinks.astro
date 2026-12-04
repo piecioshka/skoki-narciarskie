@@ -76,7 +76,7 @@ const panelId = sharedPanel
     {resultPages.map((page) => (
       <li class="links__item links__item--results">
         <a
-          class="button button--primary"
+          class="button button--results"
           href={eventResultsPath(lang, season.id, event.slug, page.slug)}
         >
           <Icon name="list" />
@@ -86,7 +86,13 @@ const panelId = sharedPanel
     ))}
     {(competition.documents ?? []).map((document) => (
       <li class="links__item links__item--document">
-        <a class="button" href={document.url}>
+        <a
+          class:list={[
+            'button',
+            document.label.includes('Results') && 'button--results-pdf',
+          ]}
+          href={document.url}
+        >
           <Icon name="file-text" />
           {dict.documentLabels[document.label] ?? document.label} (PDF)
         </a>

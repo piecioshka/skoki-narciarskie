@@ -434,7 +434,7 @@ const pl: Dictionary = {
   watchPayTv: 'Telewizja kablowa i satelitarna',
   watchFree: 'bezpłatnie',
   liveResults: 'Wyniki na żywo',
-  results: 'Wyniki',
+  results: 'Wyniki oficjalne (HTML)',
   eventPage: 'Program zawodów',
   fisEventPage: 'Strona zawodów w FIS',
   documentLabels: {
@@ -744,7 +744,7 @@ const en: Dictionary = {
   watchPayTv: 'Cable and satellite TV',
   watchFree: 'free',
   liveResults: 'Live results',
-  results: 'Results',
+  results: 'Official results (HTML)',
   eventPage: 'Event program',
   fisEventPage: 'Event page at FIS',
   documentLabels: {},
