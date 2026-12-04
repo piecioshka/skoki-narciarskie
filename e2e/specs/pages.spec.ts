@@ -1115,6 +1115,20 @@ test.describe('polish athletes', () => {
     expect(list!.y).toBeCloseTo(info!.y, -1);
   });
 
+  test('Poles out of a qualification are greyed out', async ({ page }) => {
+    await page.goto('/pl/2026-2027/wisla/');
+
+    const lists = page.locator('.competition .athletes');
+    const out = lists.first().locator('.people__item--out .people__name');
+    await expect(out).toHaveText([
+      'Klemens Joniak',
+      'Szymon Sarniak',
+      'Dawid Kubacki',
+      'Piotr Żyła',
+    ]);
+    await expect(lists.nth(1).locator('.people__item--out')).toHaveCount(0);
+  });
+
   test('a competition before its start list has no list', async ({ page }) => {
     await page.goto('/pl/2026-2027/lahti/');
     await expect(page.locator('.athletes')).toHaveCount(0);

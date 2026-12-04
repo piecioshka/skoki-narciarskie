@@ -1549,6 +1549,16 @@ th.table__cell--label {
   padding: 0.25rem 0;
 }
 
+/* Did not get through the qualification. */
+.people__item--out .people__name:not(:hover) {
+  color: var(--pal-text-muted);
+}
+
+.people__item--out .avatar {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
 @media (min-width: 721px) {
   .competition--athletes {
     display: grid;

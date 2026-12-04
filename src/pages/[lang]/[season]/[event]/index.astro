@@ -35,7 +35,7 @@ import { hasEventSummary } from '../../../../lib/event-summary';
 import { getResults } from '../../../../lib/results';
 import { summary as summaryTexts } from '../../../../i18n/summary';
 import { getEventTournaments } from '../../../../lib/tournaments';
-import type { Season, SeasonEvent } from '../../../../lib/schema';
+import type { Competition, Season, SeasonEvent } from '../../../../lib/schema';
 import {
   getEventEnd,
   getEventRange,
@@ -88,6 +88,17 @@ const squadLinks = new Map(
 const athleteUrl = (athlete: { name: string; fisCompetitorId: number }) =>
   squadLinks.get(toPersonKey(athlete.name)) ??
   getAthleteUrl(athlete.fisCompetitorId);
+/** Names of the athletes who did not get through a qualification. */
+const getEliminated = (competition: Competition): Set<string> =>
+  new Set(
+    competition.kind === 'qualification'
+      ? (getResults(competition.fisRaceId)?.athletes ?? [])
+          .filter((athlete) => !athlete.advanced)
+          .map((athlete) =>
+            toPersonKey(`${athlete.givenName} ${athlete.familyName}`),
+          )
+      : [],
+  );
 const hillText = describeEventHill(event, dict.hillTypes);
 const title = `${event.city} ${formatSeasonLabel(season.id)}`;
 const description = `${dict.types[event.type]}: ${event.city} (${country}), ${range.start} - ${range.end}. ${hillText}`;
@@ -189,6 +200,7 @@ const jsonLd = {
         <ul class="competition-list">
           {day.competitions.map((competition) => {
             const slot = getSlot(event, competition);
+            const eliminated = getEliminated(competition);
 
             return (
               <li
@@ -242,14 +254,23 @@ const jsonLd = {
                       {`${dict.polishAthletes} (${competition.polishAthletes.length})`}
                     </p>
                     <ul class="people athletes__list">
-                      {competition.polishAthletes.map((athlete) => (
-                        <li class="people__item">
-                          <PersonName
-                            name={athlete.name}
-                            url={athleteUrl(athlete)}
-                          />
-                        </li>
-                      ))}
+                      {competition.polishAthletes.map((athlete) => {
+                        const out = eliminated.has(toPersonKey(athlete.name));
+
+                        return (
+                          <li
+                            class:list={[
+                              'people__item',
+                              out && 'people__item--out',
+                            ]}
+                          >
+                            <PersonName
+                              name={athlete.name}
+                              url={athleteUrl(athlete)}
+                            />
+                          </li>
+                        );
+                      })}
                     </ul>
                   </div>
                 )}
