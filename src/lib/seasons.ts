@@ -1,4 +1,6 @@
-import { seasonSchema, type Season } from './schema';
+import { podiumFromResults } from './podium';
+import { getResults } from './results';
+import { seasonSchema, type Competition, type Season } from './schema';
 
 // One JSON file per season: adding a season means adding a file here.
 const files = import.meta.glob('../data/seasons/*.json', {
@@ -6,8 +8,30 @@ const files = import.meta.glob('../data/seasons/*.json', {
   import: 'default',
 });
 
+// Kinds that end without a podium.
+const NO_PODIUM: Competition['kind'][] = ['qualification', 'training'];
+
+// A podium missing from the season file comes from the full results, so a
+// competition read by `npm run results` shows it like the imported ones.
+function withPodium(competition: Competition): Competition {
+  if (competition.results.length > 0 || NO_PODIUM.includes(competition.kind)) {
+    return competition;
+  }
+  return {
+    ...competition,
+    results: podiumFromResults(getResults(competition.fisRaceId)),
+  };
+}
+
 const seasons: Season[] = Object.values(files)
   .map((raw) => seasonSchema.parse(raw))
+  .map((season) => ({
+    ...season,
+    events: season.events.map((event) => ({
+      ...event,
+      competitions: event.competitions.map(withPodium),
+    })),
+  }))
   .sort((a, b) => b.id.localeCompare(a.id));
 
 export function getSeasons(): Season[] {
