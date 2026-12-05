@@ -839,6 +839,10 @@
           "fisCodex": "0319",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/72d279dd-3a3a-49e7-b49d-5968359c015a.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/eafc1ab9-c791-4526-845c-5e269a8352e7.pdf"
             },
@@ -857,12 +861,32 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/b276b669-1ed7-43d1-bc14-676edc0dc805.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a0ec7f8a-b88e-4624-bc6e-aa1c0cfe248f.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a4d852f6-de60-402b-8fc6-be44402f6860.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/56787907-d87f-4863-bf65-162a9cddcef3.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a51838cc-2166-4a13-a297-d404b8347c84.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ae571548-97f6-47a7-9d1e-78176b7e885f.pdf"
             }
           ],
           "polishAthletes": [
             {
-              "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             },
             {
               "name": "Aleksander Zniszczoł",
@@ -873,16 +897,16 @@
               "fisCompetitorId": 118113
             },
             {
-              "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
-            },
-            {
               "name": "Paweł Wąsek",
               "fisCompetitorId": 182407
             },
             {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
             }
           ]
         },
