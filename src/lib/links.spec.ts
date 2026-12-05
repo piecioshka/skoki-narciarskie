@@ -152,6 +152,29 @@ describe('getLiveUrl', () => {
     ).toBe('https://live.fis-ski.com/jp-0002/results-pda.htm');
   });
 
+  it('links training to the qualification of the same day', () => {
+    const training = competitionSchema.parse({
+      ...base(),
+      kind: 'training',
+      fisRaceId: null,
+    });
+    const event = {
+      competitions: [
+        training,
+        competitionSchema.parse({ ...base(), fisCodex: '0316' }),
+        competitionSchema.parse({
+          ...base(),
+          kind: 'individual',
+          fisCodex: '0317',
+        }),
+      ],
+    };
+
+    expect(getLiveUrl(training, event)).toBe(
+      'https://live.fis-ski.com/jp-0316/results-pda.htm',
+    );
+  });
+
   it('falls back to the FIS live list without a codex', () => {
     expect(getLiveUrl(competitionSchema.parse(base()))).toBe(FIS_LIVE_URL);
   });

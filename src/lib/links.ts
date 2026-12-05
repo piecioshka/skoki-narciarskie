@@ -5,13 +5,37 @@ const FIS = 'https://www.fis-ski.com/DB';
 export const FIS_LIVE_URL = `${FIS}/ski-jumping/live.html`;
 
 /**
- * Live scoring of a single competition, or the FIS list of live competitions
- * when the codex is not known (training, imported seasons).
+ * Codex of a competition on FIS live scoring. Training has none of its own:
+ * FIS runs it under the codex of the qualification held the same day.
  */
-export function getLiveUrl(competition: Competition): string {
-  return competition.fisCodex === undefined
+function getLiveCodex(
+  competition: Competition,
+  event?: Pick<SeasonEvent, 'competitions'>,
+): string | undefined {
+  if (competition.fisCodex !== undefined || competition.kind !== 'training') {
+    return competition.fisCodex;
+  }
+  return event?.competitions.find(
+    (item) =>
+      item.kind === 'qualification' &&
+      item.date === competition.date &&
+      item.fisCodex !== undefined,
+  )?.fisCodex;
+}
+
+/**
+ * Live scoring of a single competition, or the FIS list of live competitions
+ * when the codex is not known (imported seasons).
+ */
+export function getLiveUrl(
+  competition: Competition,
+  event?: Pick<SeasonEvent, 'competitions'>,
+): string {
+  const codex = getLiveCodex(competition, event);
+
+  return codex === undefined
     ? FIS_LIVE_URL
-    : `https://live.fis-ski.com/jp-${competition.fisCodex}/results-pda.htm`;
+    : `https://live.fis-ski.com/jp-${codex}/results-pda.htm`;
 }
 
 /**

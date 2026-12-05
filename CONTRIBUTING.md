@@ -106,7 +106,7 @@ Plik `src/data/seasons/<sezon>.json`:
   - `documents` - PDF-y całych zawodów (np. "Event Program"), `officials` - sędziowie i delegaci
   - `competitions[]` - `fisRaceId` (`null` dla treningu), `kind` (`training`, `qualification`, `individual`, `team`, `super-team`, `mixed-team`), `hillSize`, `date`, `time`, `status`, opcjonalnie:
     - `channels` - własna lista kanałów konkursu; bez pola obowiązuje lista zawodów, pusta lista znaczy "bez transmisji"
-    - `fisCodex` - kodeks konkursu do wyników na żywo
+    - `fisCodex` - kodeks konkursu do wyników na żywo; trening go nie ma, bo FIS prowadzi go pod kodeksem kwalifikacji z tego samego dnia
     - `documents` - PDF-y konkursu (listy startowe, wyniki, Media Stats), wpisywane przez `npm run documents`
     - `polishAthletes` - Polacy z listy startowej FIS
     - `results` - podium; w sezonach importowanych z FIS jest w pliku, w bieżącym bierze się z pełnych wyników (`podiumFromResults` w `src/lib/podium.ts`)
