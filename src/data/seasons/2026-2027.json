@@ -918,7 +918,55 @@
           "time": "14:00",
           "status": "scheduled",
           "channels": ["eurosport"],
-          "fisCodex": "0080"
+          "fisCodex": "0080",
+          "documents": [
+            {
+              "label": "Start List Qualification",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/2802a585-2938-49c7-8fd7-97e63d56b195.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            }
+          ]
         },
         {
           "fisRaceId": 7806,
