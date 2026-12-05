@@ -451,6 +451,21 @@
       "channels": ["eurosport", "tvn"],
       "competitions": [
         {
+          "fisRaceId": null,
+          "kind": "training",
+          "hillSize": 142,
+          "date": "2026-11-27",
+          "time": "15:45",
+          "status": "scheduled",
+          "channels": [],
+          "documents": [
+            {
+              "label": "Results Training",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a693e34f-fdbc-4a1a-9885-293dbd987bdc.pdf"
+            }
+          ]
+        },
+        {
           "fisRaceId": 7801,
           "kind": "qualification",
           "hillSize": 142,
@@ -466,10 +481,6 @@
             {
               "label": "Start List Qualification",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/4e7ad4c6-ae2e-4eac-9df2-b674c18333cd.pdf"
-            },
-            {
-              "label": "Results Training",
-              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a693e34f-fdbc-4a1a-9885-293dbd987bdc.pdf"
             },
             {
               "label": "Media Stats",
