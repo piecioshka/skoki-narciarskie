@@ -21,10 +21,14 @@ Serwer deweloperski startuje na pierwszym wolnym porcie od 3000.
 - `npm run lint` - ESLint
 - `npm run format` / `npm run format:check` - Prettier
 - `npm run standings` - pobiera klasyfikację generalną z FIS do `src/data/standings/`
+- `npm run results` - czyta PDF-y wyników FIS rozegranych konkursów i treningów do `src/data/results/` i `src/data/trainings/`
 - `npm run nations-cup` - pobiera Puchar Narodów z FIS do `src/data/nations-cup/`; `npm run nations-cup -- --all` sprawdza wszystkie sezony, które mają plik klasyfikacji
 - `npm run documents` - pobiera z FIS pliki PDF zawodów (program, listy startowe, wyniki, Media Stats) oraz Polaków z opublikowanych list startowych (`polishAthletes`) dla nadchodzących i trwających zawodów; jedne zawody: `npm run documents -- 2026-2027 lillehammer`
+- `npm run careers` - pobiera biografie FIS zawodników do `src/data/careers.json` (uruchamiany ręcznie)
 - `npm run import-season -- 2025-2026` - importuje zakończony sezon z FIS (zawody, konkursy mężczyzn i mieszane, podia)
 - `npm run ci` - wszystko, co uruchamia CI; ten sam skrypt odpala hook `pre-push`
+
+`documents`, `results`, `standings` i `nations-cup` co godzinę (o :17) uruchamia workflow `.github/workflows/refresh-data.yml`: zmiany w `src/data/` sam commituje do `main` i publikuje stronę. Ręcznie odpala się je tylko wtedy, gdy dane są potrzebne od razu albo przebieg workflow się nie udał.
 
 ## Architektura
 
@@ -46,6 +50,7 @@ Strona jest w pełni statyczna (Astro, `output: 'static'`). Build nie zna bież�
 - `src/data/nations-cup/` - Puchar Narodów, jeden plik na sezon
 - `src/data/teams/` - kadry reprezentacji ze sztabem
 - `src/data/programs/` i `src/assets/programs/` - metadane i skany odręcznych programów
+- `src/data/results/` i `src/data/trainings/` - pełne wyniki konkursów i treningów
 - `scripts/update-standings.ts` - skrypt aktualizujący klasyfikację
 - `scripts/update-nations-cup.ts` - skrypt aktualizujący Puchar Narodów
 
@@ -55,6 +60,8 @@ Trasy:
 - `/[lang]/` - najbliższy konkurs i trzy kolejne zawody
 - `/[lang]/[season]/` - terminarz sezonu
 - `/[lang]/[season]/[event]/` - program zawodów
+- `/[lang]/[season]/[event]/results/[page]/` - wyniki treningu, kwalifikacji, serii i konkursu
+- `/[lang]/[season]/[event]/summary/` - podsumowanie zakończonych zawodów
 - `/[lang]/[season]/calendar.ics` - kalendarz
 - `/[lang]/[season]/standings/` - klasyfikacja generalna
 - `/[lang]/[season]/nations-cup/` - Puchar Narodów
@@ -63,6 +70,8 @@ Trasy:
 - `/[lang]/tournaments/` i `/[lang]/tournaments/[slug]/` - lista i profile turniejów
 - `/[lang]/hills/` i `/[lang]/hills/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
 - `/[lang]/nations/` i `/[lang]/nations/[kod]/` - reprezentacje
+- `/[lang]/countdown/` - odliczanie do najbliższego konkursu na cały ekran
+- `/[lang]/people.json` - dane dymków osób
 - `/[lang]/credits/` - autorzy zdjęć
 - `/[lang]/rules/` - zasady skoków ze schematami
 - `/[lang]/notifications/` - przełączniki powiadomień
@@ -94,11 +103,17 @@ Plik `src/data/seasons/<sezon>.json`:
   - `fisEventId` - identyfikator wydarzenia w FIS
   - `city`, `countryCode`, `hillName`, `timeZone` (strefa IANA skoczni)
   - `channels` - klucze z `channels` sezonu: kanały pokazujące zawody
-  - `competitions[]` - `fisRaceId`, `kind` (`qualification`, `individual`, `team`, `mixed-team`), `hillSize`, `date`, `time`, `status`, opcjonalnie `channels` (własna lista kanałów konkursu; bez pola obowiązuje lista zawodów, pusta lista znaczy "bez transmisji")
+  - `documents` - PDF-y całych zawodów (np. "Event Program"), `officials` - sędziowie i delegaci
+  - `competitions[]` - `fisRaceId` (`null` dla treningu), `kind` (`training`, `qualification`, `individual`, `team`, `super-team`, `mixed-team`), `hillSize`, `date`, `time`, `status`, opcjonalnie:
+    - `channels` - własna lista kanałów konkursu; bez pola obowiązuje lista zawodów, pusta lista znaczy "bez transmisji"
+    - `fisCodex` - kodeks konkursu do wyników na żywo
+    - `documents` - PDF-y konkursu (listy startowe, wyniki, Media Stats), wpisywane przez `npm run documents`
+    - `polishAthletes` - Polacy z listy startowej FIS
+    - `results` - podium; w sezonach importowanych z FIS jest w pliku, w bieżącym bierze się z pełnych wyników (`podiumFromResults` w `src/lib/podium.ts`)
 
 `date` i `time` są w czasie lokalnym skoczni. `time: null` oznacza, że godzina nie jest jeszcze znana; strona pokazuje wtedy samą datę. `status` przyjmuje `scheduled`, `cancelled` albo `moved`.
 
-Linki do wyników powstają z `fisRaceId`, więc nie wpisuje się ich ręcznie.
+Linki do wyników powstają z `fisRaceId`, więc nie wpisuje się ich ręcznie. Trening ma własny wiersz z `fisRaceId: null`; PDF "Results Training" `npm run documents` przypina do treningu z tego samego dnia, więc bez tego wiersza ląduje przy kwalifikacjach, a wyniki treningu nie dostają strony.
 
 ## Aktualizacja danych
 
@@ -124,7 +139,7 @@ Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko ty
 
 ## Klasyfikacja generalna
 
-`npm run standings` pobiera tabelę Pucharu Świata mężczyzn z FIS i zapisuje ją do `src/data/standings/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem: `npm run standings -- 2025-2026`). Uruchom po każdym konkursie i zacommituj wynik. Zanim sezon się zacznie, strona pokazuje końcową tabelę poprzedniego sezonu.
+`npm run standings` pobiera tabelę Pucharu Świata mężczyzn z FIS i zapisuje ją do `src/data/standings/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem: `npm run standings -- 2025-2026`). Co godzinę robi to workflow `refresh-data.yml`. Zanim sezon się zacznie, strona pokazuje końcową tabelę poprzedniego sezonu.
 
 Nad tabelą stoją tagi krajów (`src/scripts/nation-filter.ts`): wciśnięte zostawiają w tabeli tylko zawodników tych krajów, a wybór jest pamiętany w `localStorage` między sezonami. Kolumna "Wiek" liczy lata z daty urodzenia (`getBirthDate` w `src/lib/people.ts`): w trwającym sezonie na dziś (skrypt strony przelicza je w przeglądarce), w zakończonym na 31 marca, czyli koniec sezonu. Gdy znany jest tylko rok urodzenia, wiek ma znak `~`. Data urodzenia jest w podpowiedzi komórki i w dymku, a kolumna znika na wąskim ekranie. Tabelę sortuje się kliknięciem w nagłówek "Miejsce" albo "Wiek" (`src/scripts/table-sort.ts`, komponent `SortButton`): wiersz niesie wartość kolumny w `data-sort-<klucz>`, a wiersze bez wartości zostają na końcu.
 
@@ -150,14 +165,16 @@ Pole `officials` wydarzenia w pliku sezonu: `role` (`technical-delegate`, `techn
 
 ## Zdjęcia i portrety
 
-Wszystkie zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach. Autor, licencja i adres źródła są zapisane przy każdym pliku, a strona `/[lang]/credits/` wypisuje je wszystkie.
+Zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach; wyjątkiem są portrety zawodników z FIS (opis niżej). Autor, licencja i adres źródła są zapisane przy każdym pliku, a strona `/[lang]/credits/` wypisuje je wszystkie.
 
 - skocznie: `src/assets/hills/`, opis w polu `photo` w `src/data/hills.json`
 - turnieje: `src/assets/tournaments/`, pole `photo` w `src/data/tournaments.json`; bez zdjęcia pokazywany jest rysowany baner
 - zawody: `src/assets/events/`, opis w `src/data/event-photos.json` pod slugiem zawodów (`file`, podpis `caption` po polsku i angielsku, autor, licencja, adres źródła). To zdjęcie z konkursu rozegranego w tym miejscu, zwykle z wcześniejszej edycji, dlatego podpis mówi, z którego roku; pokazuje je strona zawodów każdego sezonu i podsumowanie. Zawody bez wpisu nie mają zdjęcia
 - osoby: `src/assets/people/`, indeks w `src/data/avatars.json` pod kluczem z nazwiska bez znaków diakrytycznych (`piotr zyla`); osoba bez zdjęcia dostaje kółko z inicjałami
 
-Portret trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika.
+Portret z Commons trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika.
+
+Zawodnik bez zdjęcia na Commons dostaje portret z FIS: `https://www.fis-ski.com/DB/general/load-competitor-picture/<competitorId>.html`, w indeksie z autorem "FIS", licencją "© FIS" i biografią FIS jako źródłem. FIS dla osoby bez zdjęcia zwraca zaślepkę (sylwetkę) o rozmiarze dokładnie 6250 B, PNG albo JPEG; takich plików się nie dodaje.
 
 Klucz osoby nie rozróżnia transliteracji: `Hoerl` i `Hörl` albo `Haare` i `Håre` trafiają na ten sam portret (`toLooseKey` w `src/lib/people.ts`).
 
@@ -189,7 +206,8 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 - treść liczy `src/lib/event-summary.ts`: podia, miejsca Polaków (także w kwalifikacjach), zmiany w klasyfikacji generalnej i Pucharze Narodów względem stanu sprzed zawodów, wpadki, najwyższe noty sędziów, najdłuższe skoki, największe awanse i spadki w serii finałowej, najmłodszy i najstarszy zawodnik z punktami
 - wpadka to zawodnik z czołowej dziesiątki klasyfikacji generalnej sprzed zawodów (przed pierwszymi zawodami sezonu: z końcowej tabeli poprzedniego), który odpadł w kwalifikacjach albo nie wszedł do serii finałowej, oraz każdy, kto po pierwszej serii był w czołowej szóstce i spadł o co najmniej 8 miejsc
 - teksty strony są w `src/i18n/summary.ts`; powody dyskwalifikacji FIS podaje po angielsku, tłumaczenia dopisuje się w `reasons`
-- zdjęć z samych zawodów nie ma (brak źródła na wolnej licencji): strona pokazuje zdjęcie skoczni i portrety
+- strona pokazuje zdjęcie z zawodów (`src/data/event-photos.json`), a gdy go nie ma, zdjęcie skoczni
+- podium konkursów bieżącego sezonu na stronie zawodów, w tabeli zwycięzców z poprzednich lat, na stronach reprezentacji i w dymkach osób bierze się z tych samych plików wyników (`src/lib/podium.ts`)
 
 ## Kariery, trenerzy i składy
 

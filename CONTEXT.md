@@ -38,6 +38,10 @@ The hill that stands for a whole event (`hillOfEvent`): the largest hill its com
 
 How a competition's hill is written (`competitionHillLabel`): "HS132 (K120)", plain "HS132" when the hill data has no hill of that size, the hill type ("large hill") when the size is unknown, and nothing when neither is known.
 
+### Podium
+
+The first three places of a competition (`results` in the season file). Seasons imported from FIS keep it in the file; for the current season `seasons.ts` fills it from the full results (`podiumFromResults`), so every consumer reads one field. Qualifications and trainings have none.
+
 ### Refresh scripts
 
 The Node scripts in `scripts/` that read FIS pages and write data files: `documents`, `results`, `standings` and `nations-cup` run every hour in GitHub Actions, `import-season` and `careers` are run by hand. Their parsers live in `src/lib/fis-*.ts`, so they are unit-tested without the network.

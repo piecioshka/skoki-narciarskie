@@ -15,10 +15,11 @@ A public static site with the Ski Jumping World Cup schedule: next competition w
 - `src/pages/[lang]/` holds the views, `e2e/specs/` drives the built site
 - `src/data/programs/` and `src/assets/programs/` hold the gallery of handwritten programs
 - `src/data/standings/` is refreshed by `npm run standings`, `src/data/teams/` is edited by hand
-- `src/data/results/` holds full results per competition, written by `npm run results`; `src/lib/event-summary.ts` turns them into the summary page of a finished event
+- `src/data/results/` holds full results per competition, written by `npm run results`; `src/lib/event-summary.ts` turns them into the summary page of a finished event, and `src/lib/podium.ts` fills the podium the season file lacks
 - `src/data/trainings/` holds official training results, also written by `npm run results`
 - `src/lib/result-pages.ts` splits results into the pages linked from the event program
 - `src/lib/person-cards.ts` builds the hover card of every person; `/[lang]/people.json` carries it to `src/scripts/person-card.ts`
+- `.github/workflows/refresh-data.yml` runs `documents`, `results`, `standings` and `nations-cup` every hour and commits the data, so they need no manual run
 - `tmp/` takes logs, screenshots and throwaway scripts, and is ignored by git
 
 ## Conventions
