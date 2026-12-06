@@ -982,6 +982,10 @@
           "fisCodex": "0008",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/982a0bdb-739f-4f1b-8da2-ab41b5e4819b.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/44c7d13b-348c-47ab-8232-1523955c3205.pdf"
             },
@@ -996,28 +1000,48 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/f6fbca84-bb6d-482b-9ca6-4d3c96595064.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/70f9069c-e066-4f26-87f1-ede1dded2ab7.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/bceaef22-eb26-4518-9a21-93d9902ddc83.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/48240098-6c60-4172-a429-ff049d63ebdb.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/ba45db4b-284e-4798-ab03-f9b7daa6c756.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/955b06c8-e727-4dd0-bcd9-2ca7eff4f128.pdf"
             }
           ],
           "polishAthletes": [
             {
-              "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             },
             {
               "name": "Paweł Wąsek",
               "fisCompetitorId": 182407
             },
             {
-              "name": "Maciej Kot",
-              "fisCompetitorId": 118113
-            },
-            {
               "name": "Aleksander Zniszczoł",
               "fisCompetitorId": 128281
             },
             {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
             }
           ]
         }
