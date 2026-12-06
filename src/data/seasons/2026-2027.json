@@ -921,26 +921,38 @@
           "fisCodex": "0080",
           "documents": [
             {
+              "label": "Qualification Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/9525bbb2-9726-47de-86db-6e8411a75590.pdf"
+            },
+            {
               "label": "Start List Qualification",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/2802a585-2938-49c7-8fd7-97e63d56b195.pdf"
             }
           ],
           "polishAthletes": [
             {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
               "name": "Piotr Żyła",
               "fisCompetitorId": 73232
             },
             {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
               "name": "Szymon Sarniak",
               "fisCompetitorId": 279099
-            },
-            {
-              "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
-            },
-            {
-              "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
             },
             {
               "name": "Klemens Joniak",
@@ -949,6 +961,39 @@
             {
               "name": "Jakub Wolny",
               "fisCompetitorId": 149455
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7806,
+          "kind": "individual",
+          "hillSize": 134,
+          "date": "2026-12-06",
+          "time": "15:40",
+          "status": "scheduled",
+          "fisCodex": "0008",
+          "documents": [
+            {
+              "label": "Start List 1st Round",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a7b77bc6-b6fc-42eb-946d-bdc867e0f3d2.pdf"
+            },
+            {
+              "label": "Media Stats",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/f6fbca84-bb6d-482b-9ca6-4d3c96595064.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
             },
             {
               "name": "Paweł Wąsek",
@@ -965,21 +1010,6 @@
             {
               "name": "Kacper Tomasiak",
               "fisCompetitorId": 239625
-            }
-          ]
-        },
-        {
-          "fisRaceId": 7806,
-          "kind": "individual",
-          "hillSize": 134,
-          "date": "2026-12-06",
-          "time": "15:40",
-          "status": "scheduled",
-          "fisCodex": "0008",
-          "documents": [
-            {
-              "label": "Media Stats",
-              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/f6fbca84-bb6d-482b-9ca6-4d3c96595064.pdf"
             }
           ]
         }
