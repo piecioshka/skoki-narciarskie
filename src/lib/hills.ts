@@ -30,6 +30,19 @@ export function formatThousands(value: number): string {
 /** Ski flying hills are HS185 and above; every other hill is below that. */
 const FLYING_MIN_HILL_SIZE = 185;
 
+/** FIS counts a hill of HS110 and above as large. */
+const LARGE_MIN_HILL_SIZE = 110;
+
+export type HillCategory = 'normal' | 'large' | 'flying';
+
+/** Category of a hill by its size, as FIS defines it. */
+export function hillCategory(hill: Pick<Hill, 'hillSize'>): HillCategory {
+  if (hill.hillSize >= FLYING_MIN_HILL_SIZE) {
+    return 'flying';
+  }
+  return hill.hillSize >= LARGE_MIN_HILL_SIZE ? 'large' : 'normal';
+}
+
 /**
  * Slug of the town an event is held in: a second visit to the same town in
  * one season gets a numbered slug ("zakopane-2").

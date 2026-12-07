@@ -28,6 +28,7 @@ describe('routePath', () => {
     [{ name: 'tournament', slug: 'tcs' }, '/turnieje/tcs/'],
     [{ name: 'hills' }, '/skocznie/'],
     [{ name: 'hill', slug: 'wisla' }, '/skocznie/wisla/'],
+    [{ name: 'hills-compare' }, '/skocznie/porownanie/'],
     [{ name: 'nations' }, '/kraje/'],
     [{ name: 'nation', nation: 'POL' }, '/kraje/pol/'],
     [
@@ -72,6 +73,7 @@ describe('sectionOf', () => {
     [{ name: 'gallery', seasonId: '2026-2027' }, 'gallery'],
     [{ name: 'tournament', slug: 'tcs' }, 'tournaments'],
     [{ name: 'hill', slug: 'wisla' }, 'hills'],
+    [{ name: 'hills-compare' }, 'hills'],
     [{ name: 'nation', nation: 'POL' }, 'nations'],
     [{ name: 'nations-cup', seasonId: '2025-2026' }, 'nations'],
     [{ name: 'rules' }, 'rules'],

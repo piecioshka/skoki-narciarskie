@@ -13,6 +13,7 @@ export type Route =
   | { name: 'tournaments' }
   | { name: 'tournament'; slug: string }
   | { name: 'hills' }
+  | { name: 'hills-compare' }
   | { name: 'hill'; slug: string }
   | { name: 'nations' }
   | { name: 'nation'; nation: string }
@@ -55,6 +56,8 @@ export function routePath(route: Route): string {
       return `/turnieje/${route.slug}/`;
     case 'hills':
       return '/skocznie/';
+    case 'hills-compare':
+      return '/skocznie/porownanie/';
     case 'hill':
       return `/skocznie/${route.slug}/`;
     case 'nations':
@@ -97,6 +100,7 @@ export function sectionOf(route: Route): NavSection | undefined {
     case 'tournament':
       return 'tournaments';
     case 'hill':
+    case 'hills-compare':
       return 'hills';
     case 'nation':
     case 'nations-cup':

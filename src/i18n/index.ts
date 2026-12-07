@@ -84,6 +84,25 @@ interface Dictionary {
   shortcutHills: string;
   hillsTitle: string;
   hillsLead: string;
+  hillsCompareLink: string;
+  hillsCompareTitle: string;
+  hillsCompareLead: string;
+  compareColumns: {
+    hill: string;
+    type: string;
+    kPoint: string;
+    hillSize: string;
+    inrun: string;
+    takeoff: string;
+    landing: string;
+    record: string;
+    opened: string;
+    rebuilt: string;
+    capacity: string;
+  };
+  hillCategories: Record<'normal' | 'large' | 'flying', string>;
+  compareTop: string;
+  compareMissing: string;
   hillLocation: string;
   tocTitle: string;
   hillsMap: string;
@@ -345,6 +364,26 @@ export const dict: Dictionary = {
   eventsMap: 'Mapa zawodów',
   groupByCountry: 'Grupuj według kraju',
   hillsLead: 'Obiekty z kalendarza: parametry, rekordy i rozegrane konkursy.',
+  hillsCompareLink: 'Porównaj skocznie',
+  hillsCompareTitle: 'Porównanie skoczni',
+  hillsCompareLead:
+    'Parametry techniczne wszystkich skoczni w jednej tabeli. Kliknij nagłówek kolumny, aby posortować; pogrubiona wartość jest największa w kolumnie.',
+  compareColumns: {
+    hill: 'Skocznia',
+    type: 'Typ',
+    kPoint: 'Punkt K (m)',
+    hillSize: 'HS (m)',
+    inrun: 'Najazd (m)',
+    takeoff: 'Kąt progu (°)',
+    landing: 'Kąt zeskoku (°)',
+    record: 'Rekord (m)',
+    opened: 'Otwarta',
+    rebuilt: 'Przebudowa',
+    capacity: 'Trybuny',
+  },
+  hillCategories: { normal: 'normalna', large: 'duża', flying: 'mamucia' },
+  compareTop: 'największa wartość w kolumnie',
+  compareMissing: 'brak danych',
   hillProfile: 'Profil skoczni',
   hillCompetitions: 'Konkursy na tej skoczni',
   hillTournaments: 'Turnieje',

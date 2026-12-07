@@ -3,6 +3,7 @@ import {
   competitionHillLabel,
   describeEventHill,
   getHillSizes,
+  hillCategory,
   hillOfCompetition,
   hillOfEvent,
   venueKey,
@@ -191,5 +192,19 @@ describe('venueKey', () => {
     expect(venueKey(planica)).not.toBe(
       venueKey(event('planica', [competition({ hillSize: 138 })])),
     );
+  });
+});
+
+describe('hillCategory', () => {
+  it.each([
+    [95, 'normal'],
+    [109, 'normal'],
+    [110, 'large'],
+    [140, 'large'],
+    [184, 'large'],
+    [185, 'flying'],
+    [240, 'flying'],
+  ])('treats HS%i as %s', (hillSize, category) => {
+    expect(hillCategory({ hillSize })).toBe(category);
   });
 });

@@ -1,0 +1,231 @@
+---
+import Icon from '../../../components/Icon.astro';
+import SortButton from '../../../components/SortButton.astro';
+import { dict, getCountryName } from '../../../i18n';
+import Layout from '../../../layouts/Layout.astro';
+import {
+  formatNumber,
+  formatThousands,
+  getAllHills,
+  getHillProfileSlug,
+  hillCategory,
+  type HillCategory,
+} from '../../../lib/hills';
+import { getFlag, getNationFlag } from '../../../lib/links';
+import { hillPath, hillsPath } from '../../../lib/paths';
+import type { Hill } from '../../../lib/schema';
+
+interface Column {
+  key: string;
+  label: string;
+  value: (hill: Hill) => number | null;
+  format: (value: number) => string;
+}
+
+const CATEGORY_ORDER: Record<HillCategory, number> = {
+  normal: 0,
+  large: 1,
+  flying: 2,
+};
+
+const year = (value: number): string => String(value);
+const columns: Column[] = [
+  {
+    key: 'k',
+    label: dict.compareColumns.kPoint,
+    value: (hill) => hill.kPoint,
+    format: formatNumber,
+  },
+  {
+    key: 'hs',
+    label: dict.compareColumns.hillSize,
+    value: (hill) => hill.hillSize,
+    format: formatNumber,
+  },
+  {
+    key: 'inrun',
+    label: dict.compareColumns.inrun,
+    value: (hill) => hill.inrunLength,
+    format: formatNumber,
+  },
+  {
+    key: 'takeoff',
+    label: dict.compareColumns.takeoff,
+    value: (hill) => hill.takeoffAngle,
+    format: formatNumber,
+  },
+  {
+    key: 'landing',
+    label: dict.compareColumns.landing,
+    value: (hill) => hill.landingAngle,
+    format: formatNumber,
+  },
+  {
+    key: 'record',
+    label: dict.compareColumns.record,
+    value: (hill) => hill.record?.distance ?? null,
+    format: formatNumber,
+  },
+  {
+    key: 'opened',
+    label: dict.compareColumns.opened,
+    value: (hill) => hill.opened,
+    format: year,
+  },
+  {
+    key: 'rebuilt',
+    label: dict.compareColumns.rebuilt,
+    value: (hill) => hill.lastRebuilt,
+    format: year,
+  },
+  {
+    key: 'capacity',
+    label: dict.compareColumns.capacity,
+    value: (hill) => hill.capacity,
+    format: (value) => `${dict.about} ${formatThousands(value)}`,
+  },
+];
+
+// Biggest hills first: the order of the HS column sorted descending.
+const hills = [...getAllHills()].sort(
+  (a, b) => b.hillSize - a.hillSize || a.name.localeCompare(b.name, 'pl'),
+);
+const maxima = new Map(
+  columns.map((column) => [
+    column.key,
+    Math.max(
+      ...hills.flatMap((hill) => {
+        const value = column.value(hill);
+
+        return value === null ? [] : [value];
+      }),
+    ),
+  ]),
+);
+---
+
+<Layout
+  title={dict.hillsCompareTitle}
+  description={dict.hillsCompareLead}
+  route={{ name: 'hills-compare' }}
+>
+  <a class="link back-link" href={hillsPath()}>
+    <Icon name="arrow-left" />
+    {dict.hillsTitle}
+  </a>
+  <section class="section" aria-labelledby="compare-title">
+    <h2 class="section__title section__title--page" id="compare-title">
+      {dict.hillsCompareTitle}
+    </h2>
+    <p class="lead">{dict.hillsCompareLead}</p>
+    <div class="table-wrap table-wrap--scroll compare-wrap">
+      <table
+        class="table compare-table"
+        id="hills-compare"
+        aria-labelledby="compare-title"
+      >
+        <thead>
+          <tr>
+            <th class="table__cell compare-table__hill" scope="col">
+              {dict.compareColumns.hill}
+            </th>
+            <th class="table__cell" scope="col">
+              <SortButton
+                sortKey="type"
+                label={dict.compareColumns.type}
+                hint={dict.sort}
+                first="descending"
+              />
+            </th>
+            {columns.map((column) => (
+              <th
+                class="table__cell table__cell--number"
+                scope="col"
+                aria-sort={column.key === 'hs' ? 'descending' : undefined}
+              >
+                <SortButton
+                  sortKey={column.key}
+                  label={column.label}
+                  hint={dict.sort}
+                  first="descending"
+                />
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {hills.map((hill) => {
+            const category = hillCategory(hill);
+
+            return (
+              <tr
+                class:list={[
+                  'table__row',
+                  hill.countryCode === 'PL' && 'table__row--home',
+                ]}
+                data-hill={hill.slug}
+                data-sort-type={CATEGORY_ORDER[category]}
+                {...Object.fromEntries(
+                  columns.map((column) => [
+                    `data-sort-${column.key}`,
+                    column.value(hill) ?? '',
+                  ]),
+                )}
+              >
+                <th class="table__cell compare-table__hill" scope="row">
+                  <a
+                    class="table__link compare-table__name"
+                    href={hillPath(getHillProfileSlug(hill))}
+                  >
+                    {hill.name}
+                  </a>
+                  <span class="compare-table__place">
+                    {`${getFlag(hill.countryCode)} ${hill.city}, ${getCountryName(hill.countryCode)}`}
+                  </span>
+                </th>
+                <td class="table__cell">
+                  <span
+                    class:list={['compare-type', `compare-type--${category}`]}
+                  >
+                    {dict.hillCategories[category]}
+                  </span>
+                </td>
+                {columns.map((column) => {
+                  const value = column.value(hill);
+                  const top =
+                    value !== null && value === maxima.get(column.key);
+
+                  return value === null ? (
+                    <td
+                      class="table__cell table__cell--number compare-table__missing"
+                      title={dict.compareMissing}
+                    >
+                      -
+                    </td>
+                  ) : (
+                    <td
+                      class:list={[
+                        'table__cell',
+                        'table__cell--number',
+                        top && 'table__cell--strong compare-table__top',
+                      ]}
+                      title={top ? dict.compareTop : undefined}
+                      data-column={column.key}
+                    >
+                      {column.format(value)}
+                      {column.key === 'record' && hill.record && (
+                        <span class="compare-table__holder">
+                          {`${getNationFlag(hill.record.nation)} ${hill.record.athlete}`}
+                        </span>
+                      )}
+                    </td>
+                  );
+                })}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</Layout>

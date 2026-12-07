@@ -55,6 +55,10 @@ export function hillsPath(): string {
   return routeUrl({ name: 'hills' });
 }
 
+export function hillsComparePath(): string {
+  return routeUrl({ name: 'hills-compare' });
+}
+
 export function hillPath(slug: string): string {
   return routeUrl({ name: 'hill', slug });
 }

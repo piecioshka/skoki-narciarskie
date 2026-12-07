@@ -67,6 +67,7 @@ Trasy:
 - `/[sezon]/galeria/` - galeria odręcznych programów
 - `/turnieje/` i `/turnieje/[slug]/` - lista i profile turniejów
 - `/skocznie/` i `/skocznie/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
+- `/skocznie/porownanie/` - tabela porównania parametrów technicznych wszystkich skoczni (sortowanie po kolumnach, największa wartość w kolumnie pogrubiona)
 - `/kraje/` i `/kraje/[kod]/` - reprezentacje, kadry A i B Polski ze sztabem na `/kraje/pol/`
 - `/odliczanie/` - odliczanie do najbliższego konkursu na cały ekran
 - `/osoby.json` - dane dymków osób

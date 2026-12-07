@@ -1145,3 +1145,64 @@ test.describe('fis documents', () => {
     ).toBeVisible();
   });
 });
+
+test.describe('hill comparison', () => {
+  test('the hills page links to the comparison table', async ({ page }) => {
+    await page.goto('/skocznie/');
+    await page.locator('#hills-compare-link').click();
+    await expect(page).toHaveURL(/\/skocznie\/porownanie\/$/);
+    await expect(
+      page.getByRole('heading', { name: 'Porównanie skoczni' }),
+    ).toBeVisible();
+    await expect(page.locator('.topbar__nav [aria-current="page"]')).toHaveText(
+      'Skocznie',
+    );
+  });
+
+  test('lists every hill, biggest first, with the top values in bold', async ({
+    page,
+  }) => {
+    await page.goto('/skocznie/porownanie/');
+
+    const rows = page.locator('#hills-compare tbody .table__row');
+
+    await expect(rows).toHaveCount(43);
+    await expect(rows.first().locator('[data-column="hs"]')).toHaveText('240');
+    await expect(rows.first()).toContainText('mamucia');
+    await expect(
+      page.locator('[data-hill="lahti"] [data-column="capacity"]'),
+    ).toHaveClass(/compare-table__top/);
+    await expect(
+      page.locator('[data-hill="wisla"] .compare-table__hill a'),
+    ).toHaveAttribute('href', /^\/skocznie\/[a-z0-9-]+\/$/);
+  });
+
+  test('sorts by a column and back', async ({ page }) => {
+    await page.goto('/skocznie/porownanie/');
+    await page.waitForLoadState('load');
+
+    const rows = page.locator('#hills-compare tbody .table__row');
+    const kPoint = page.locator('#hills-compare .js-sort[data-sort="k"]');
+
+    await kPoint.click();
+    await expect(rows.first().locator('[data-column="k"]')).toHaveText('200');
+    await kPoint.click();
+    await expect(rows.first()).toHaveAttribute('data-hill', 'villach');
+  });
+
+  test('the wide table scrolls inside its frame on a phone', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 400, height: 900 });
+    await page.goto('/skocznie/porownanie/');
+
+    const overflow = await page.evaluate(
+      () =>
+        document.documentElement.scrollWidth -
+        document.documentElement.clientWidth,
+    );
+
+    expect(overflow).toBeLessThanOrEqual(0);
+    await expect(page.locator('.compare-wrap')).toHaveCSS('overflow-x', 'auto');
+  });
+});

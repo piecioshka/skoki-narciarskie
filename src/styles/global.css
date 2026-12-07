@@ -2001,6 +2001,110 @@ a[href^='http']:not(.icon-button)::after {
   min-width: 44rem;
 }
 
+/* Buttons on the right of a section header. */
+.section__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Hill comparison: one wide table, the hill column stays in view. On a
+   wide screen the table grows past the text column, centered on it. */
+.compare-wrap {
+  position: relative;
+  left: 50%;
+  width: max(100%, min(88rem, 100vw - 3rem));
+  translate: -50%;
+}
+
+.table-wrap--scroll .compare-table {
+  min-width: 62rem;
+}
+
+.compare-table th .sort-button {
+  white-space: normal;
+  text-align: inherit;
+}
+
+.compare-table th.table__cell {
+  vertical-align: bottom;
+}
+
+.compare-table .compare-table__hill {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 12rem;
+  background: var(--pal-bg);
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+  text-align: left;
+}
+
+.compare-table thead .compare-table__hill {
+  z-index: 2;
+  background: var(--pal-bg-panel);
+  font-size: var(--pal-font-size-md);
+  font-weight: var(--pal-font-weight-semibold);
+  color: var(--pal-text-muted);
+}
+
+.compare-table .table__row--home .compare-table__hill {
+  background: var(--brand-soft);
+}
+
+.compare-table .table__row:hover .compare-table__hill {
+  background: var(--pal-button-bg-hover);
+}
+
+.compare-table__name {
+  display: block;
+  font-weight: var(--pal-font-weight-semibold);
+}
+
+.compare-table__place,
+.compare-table__holder {
+  display: block;
+  font-size: var(--pal-font-size-sm);
+  color: var(--pal-text-muted);
+}
+
+.compare-table__holder {
+  font-weight: var(--pal-font-weight-regular);
+}
+
+.compare-table__top {
+  color: var(--brand-on-soft);
+}
+
+.compare-table__missing {
+  color: var(--pal-text-muted);
+}
+
+.compare-type {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  font-size: var(--pal-font-size-sm);
+  white-space: nowrap;
+}
+
+.compare-type--normal {
+  background: var(--free-soft);
+  color: var(--free);
+}
+
+.compare-type--large {
+  background: var(--brand-soft);
+  color: var(--brand-on-soft);
+}
+
+.compare-type--flying {
+  background: var(--watch-soft);
+  color: var(--watch);
+}
+
 /* Members of a team stand below it, without lines between them. */
 .results-table__member .table__cell {
   padding-top: 0;
