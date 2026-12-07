@@ -30,7 +30,7 @@ const LEAD_RANK = 6;
 const DROP_PLACES = 8;
 const TOP_LIST = 5;
 /** Only the best thirty of a competition score World Cup points. */
-const SCORING_RANK = 30;
+export const SCORING_RANK = 30;
 
 export interface CompetitionRef {
   fisRaceId: number;

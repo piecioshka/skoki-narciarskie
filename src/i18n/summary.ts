@@ -15,6 +15,7 @@ interface SummaryText {
   distances: string;
   total: string;
   noAdvance: string;
+  outsideScoring: string;
   disqualifiedShort: string;
   notStartedShort: string;
   teamPlace: (rank: number) => string;
@@ -77,6 +78,7 @@ export const summary: Record<Lang, SummaryText> = {
     distances: 'Odległości',
     total: 'Nota',
     noAdvance: 'bez awansu',
+    outsideScoring: 'poza trzydziestką',
     disqualifiedShort: 'DSQ',
     notStartedShort: 'DNS',
     teamPlace: (rank) => `Polska: ${rank}. miejsce`,
@@ -127,6 +129,7 @@ export const summary: Record<Lang, SummaryText> = {
       'Ski too long': 'za długie narty',
       'Suit size': 'za duży kombinezon',
       'Boots sole height': 'za wysoka podeszwa butów',
+      'Helmet missing conformity label': 'brak etykiety homologacji na kasku',
     },
     source: 'Źródło: oficjalne wyniki FIS',
     photosNote:
@@ -146,6 +149,7 @@ export const summary: Record<Lang, SummaryText> = {
     distances: 'Distances',
     total: 'Points',
     noAdvance: 'did not advance',
+    outsideScoring: 'outside the top 30',
     disqualifiedShort: 'DSQ',
     notStartedShort: 'DNS',
     teamPlace: (rank) => `Poland: place ${rank}`,

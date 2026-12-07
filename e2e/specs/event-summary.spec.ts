@@ -20,7 +20,9 @@ test.describe('event summary', () => {
     const ruka = page.locator('.event-card[data-event="ruka"]');
 
     await expect(
-      page.locator('.event-card[data-event="wisla"] .event-card__summary'),
+      page.locator(
+        '.event-card[data-event="titisee-neustadt"] .event-card__summary',
+      ),
     ).toHaveCount(0);
     await expect(ruka.locator('.event-card__summary')).toHaveText(
       'Podsumowanie',
@@ -52,12 +54,12 @@ test.describe('event summary', () => {
   }
 
   test('an event without results has no summary', async ({ page }) => {
-    await page.goto('/pl/2026-2027/wisla/');
+    await page.goto('/pl/2026-2027/titisee-neustadt/');
     await expect(
       page.getByRole('link', { name: 'Podsumowanie zawodów' }),
     ).toHaveCount(0);
 
-    const response = await page.goto('/pl/2026-2027/wisla/summary/');
+    const response = await page.goto('/pl/2026-2027/titisee-neustadt/summary/');
 
     expect(response?.status()).toBe(404);
   });
@@ -162,10 +164,44 @@ test.describe('event summary', () => {
       'opacity',
       '1',
     );
-    // A competition has no such rows: everyone in it did qualify.
-    await expect(
-      page.locator('[data-home="7802"] .table__row--out'),
-    ).toHaveCount(0);
+  });
+
+  test('dims the Poles outside the top 30 of a competition', async ({
+    page,
+  }) => {
+    await page.goto('/pl/2026-2027/wisla/summary/');
+
+    const rows = page.locator('[data-home="7805"] .table__row');
+    const out = page.locator('[data-home="7805"] .table__row--out');
+
+    await expect(rows).toHaveCount(6);
+    await expect(out).toHaveCount(4);
+    for (const row of await out.all()) {
+      await expect(row).toContainText('poza trzydziestką');
+      await expect(row.locator('.table__cell').first()).toHaveCSS(
+        'opacity',
+        '0.55',
+      );
+    }
+    // The 30th place still jumps in the final round.
+    await expect(rows.nth(1)).not.toHaveClass(/table__row--out/);
+  });
+
+  test('marks an unchanged place with a bold dash', async ({ page }) => {
+    await page.goto('/pl/2026-2027/wisla/summary/');
+
+    const same = page.locator('[data-standing="cup"] .move--same').first();
+
+    await expect(same).toHaveText('-');
+    await expect(same).toHaveAttribute('aria-label', 'bez zmian');
+    await expect(same).toHaveCSS('font-weight', '800');
+    await expect(page.locator('[data-standing="cup"]')).not.toContainText(
+      'bez zmian',
+    );
+    // FIS reasons are translated, not shown in English.
+    await expect(page.locator('[data-list="flops"]')).toContainText(
+      'brak etykiety homologacji na kasku',
+    );
   });
 
   test('colors the climbs green and the drops red', async ({ page }) => {

@@ -1854,7 +1854,8 @@ a[href^='http']:not(.icon-button)::after {
   margin: 0;
 }
 
-/* Dimmed: out of a qualification, disqualified or did not start. */
+/* Dimmed: out of a qualification, outside the top 30 of a competition,
+   disqualified or did not start. */
 .table__row--out .table__cell {
   opacity: 0.55;
 }
@@ -1883,6 +1884,11 @@ a[href^='http']:not(.icon-button)::after {
 
 .move--down {
   color: var(--move-down);
+}
+
+/* Same place as before: a bold dash instead of words. */
+.move--same {
+  font-weight: 800;
 }
 
 /* Card over a person: larger portrait, country, birth date, achievements.

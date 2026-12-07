@@ -11,6 +11,7 @@ import {
   buildEventSummary,
   droppedMarks,
   hasEventSummary,
+  SCORING_RANK,
   type CompetitionRef,
   type HomeCompetition,
   type HomeResult,
@@ -92,25 +93,44 @@ const movement = (row: StandingChange): string => {
 
   const places = row.previousRank - row.rank;
 
-  return places === 0
-    ? text.noChange
-    : places > 0
-      ? text.up(places)
-      : text.down(-places);
+  return places === 0 ? '-' : places > 0 ? text.up(places) : text.down(-places);
 };
 const movementClass = (row: StandingChange): string =>
-  row.previousRank === null || row.previousRank === row.rank
+  row.previousRank === null
     ? 'move'
-    : row.previousRank > row.rank
-      ? 'move move--up'
-      : 'move move--down';
+    : row.previousRank === row.rank
+      ? 'move move--same'
+      : row.previousRank > row.rank
+        ? 'move move--up'
+        : 'move move--down';
 const winnerPhoto = (name: string | undefined) =>
   name ? getAvatar(name) : undefined;
 // Out of a qualification: no start in the competition that follows.
-const isOut = (competition: HomeCompetition, athlete: HomeResult): boolean =>
+const missedAdvance = (
+  competition: HomeCompetition,
+  athlete: HomeResult,
+): boolean =>
   competition.kind === 'qualification' &&
   athlete.status === 'ranked' &&
   !athlete.advanced;
+// Outside the top 30 of an individual competition: no final round, no points.
+const missedScoring = (
+  competition: HomeCompetition,
+  athlete: HomeResult,
+): boolean =>
+  competition.kind === 'individual' &&
+  athlete.status === 'ranked' &&
+  athlete.rank !== null &&
+  athlete.rank > SCORING_RANK;
+const outNote = (
+  competition: HomeCompetition,
+  athlete: HomeResult,
+): string | undefined =>
+  missedAdvance(competition, athlete)
+    ? text.noAdvance
+    : missedScoring(competition, athlete)
+      ? text.outsideScoring
+      : undefined;
 const eventPhoto = getEventPhoto(event.slug);
 const flops = [...data.flops, ...data.disqualified];
 ---
@@ -241,7 +261,7 @@ const flops = [...data.flops, ...data.disqualified];
                       <tr
                         class:list={[
                           'table__row',
-                          isOut(competition, athlete) && 'table__row--out',
+                          outNote(competition, athlete) && 'table__row--out',
                         ]}
                       >
                         <td class="table__cell table__cell--number">
@@ -256,9 +276,9 @@ const flops = [...data.flops, ...data.disqualified];
                             <Avatar name={athlete.name} />
                             <span>
                               {display(athlete.name)}
-                              {isOut(competition, athlete) && (
+                              {outNote(competition, athlete) && (
                                 <span class="summary-podium__detail">
-                                  {text.noAdvance}
+                                  {outNote(competition, athlete)}
                                 </span>
                               )}
                             </span>
@@ -343,7 +363,17 @@ const flops = [...data.flops, ...data.disqualified];
                     )}
                   </td>
                   <td class="table__cell">
-                    <span class={movementClass(row)}>{movement(row)}</span>
+                    {row.previousRank === row.rank ? (
+                      <span
+                        class={movementClass(row)}
+                        aria-label={text.noChange}
+                        title={text.noChange}
+                      >
+                        {movement(row)}
+                      </span>
+                    ) : (
+                      <span class={movementClass(row)}>{movement(row)}</span>
+                    )}
                   </td>
                   <td class="table__cell table__cell--number">
                     {row.gained > 0 ? `+${row.gained}` : row.gained}
