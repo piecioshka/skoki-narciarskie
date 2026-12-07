@@ -97,7 +97,7 @@ const movement = (row: StandingChange): string => {
 };
 const movementClass = (row: StandingChange): string =>
   row.previousRank === null
-    ? 'move'
+    ? 'move move--new'
     : row.previousRank === row.rank
       ? 'move move--same'
       : row.previousRank > row.rank
@@ -395,32 +395,49 @@ const flops = [...data.flops, ...data.disqualified];
       {text.flops}
     </h3>
     {flops.length > 0 ? (
-      <ul class="summary-list" data-list="flops">
-        {flops.map((flop) => (
-          <li class="summary-list__item">
-            <span class="person">
-              <Avatar name={flop.name} />
-              <span>
-                <strong>{`${flag(flop.nation)} ${display(flop.name)}`}</strong>
-                {`: ${text.flop[flop.type]({
-                  ...flop,
-                  note: flop.note && (text.reasons[flop.note] ?? flop.note),
-                })}`}
-                <span class="summary-podium__detail">
-                  {[
-                    competitionLabel(flop),
-                    flop.overallRank === undefined
-                      ? ''
-                      : text.overallRank(flop.overallRank),
-                  ]
-                    .filter(Boolean)
-                    .join(' · ')}
-                </span>
-              </span>
-            </span>
-          </li>
-        ))}
-      </ul>
+      <div class="table-wrap" data-list="flops">
+        <table class="table">
+          <thead>
+            <tr>
+              <th class="table__cell" scope="col">
+                {dict.athlete}
+              </th>
+              <th class="table__cell" scope="col">
+                {text.flopWhat}
+              </th>
+              <th class="table__cell" scope="col">
+                {text.competition}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {flops.map((flop) => (
+              <tr class="table__row">
+                <td class="table__cell">
+                  <span class="person">
+                    <Avatar name={flop.name} />
+                    <span>
+                      <strong>{`${flag(flop.nation)} ${display(flop.name)}`}</strong>
+                      {flop.overallRank !== undefined && (
+                        <span class="summary-podium__detail">
+                          {text.overallRank(flop.overallRank)}
+                        </span>
+                      )}
+                    </span>
+                  </span>
+                </td>
+                <td class="table__cell">
+                  {text.flop[flop.type]({
+                    ...flop,
+                    note: flop.note && (text.reasons[flop.note] ?? flop.note),
+                  })}
+                </td>
+                <td class="table__cell">{competitionLabel(flop)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     ) : (
       <p class="note">{text.noFlops}</p>
     )}

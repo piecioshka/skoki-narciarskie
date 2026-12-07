@@ -101,12 +101,17 @@ test.describe('event summary', () => {
 
     const flops = page.locator('[data-list="flops"]');
 
-    await expect(flops).toContainText(
-      'Raffael Zimmermann: nie przeszedł kwalifikacji (56. miejsce)',
-    );
-    await expect(flops).toContainText(
-      'Henry Loher: dyskwalifikacja (za długie narty)',
-    );
+    await expect(flops.locator('th')).toHaveText([
+      'Zawodnik',
+      'Wpadka',
+      'Konkurs',
+    ]);
+    await expect(
+      flops.locator('.table__row', { hasText: 'Raffael Zimmermann' }),
+    ).toContainText('nie przeszedł kwalifikacji (56. miejsce)');
+    await expect(
+      flops.locator('.table__row', { hasText: 'Henry Loher' }),
+    ).toContainText('dyskwalifikacja (za długie narty)');
     await expect(
       page.locator('[data-list="marks"] .table__row').first(),
     ).toContainText('57,0');
@@ -187,6 +192,15 @@ test.describe('event summary', () => {
     await expect(rows.nth(1)).not.toHaveClass(/table__row--out/);
   });
 
+  test('marks a new row in yellow', async ({ page }) => {
+    await page.goto('/pl/2026-2027/wisla/summary/');
+
+    const fresh = page.locator('[data-standing] .move--new').first();
+
+    await expect(fresh).toHaveText('nowy');
+    await expect(fresh).toHaveCSS('color', 'rgb(161, 98, 7)');
+  });
+
   test('marks an unchanged place with a bold dash', async ({ page }) => {
     await page.goto('/pl/2026-2027/wisla/summary/');
 
@@ -241,9 +255,11 @@ test.describe('event summary', () => {
       page.getByRole('heading', { name: 'Summary: Ruka' }),
     ).toBeVisible();
     await expect(page.locator('[data-race="7802"]')).toContainText('304.8 pts');
-    await expect(page.locator('[data-list="flops"]')).toContainText(
-      'Raffael Zimmermann: did not qualify (place 56)',
-    );
+    await expect(
+      page.locator('[data-list="flops"] .table__row', {
+        hasText: 'Raffael Zimmermann',
+      }),
+    ).toContainText('did not qualify (place 56)');
   });
 
   for (const width of [400, 1440]) {

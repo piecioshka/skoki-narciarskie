@@ -20,6 +20,7 @@
   --live: #d9202f;
   --move-up: #15803d;
   --move-down: #c81e2b;
+  --move-new: #a16207;
   --live-soft: #fde8ea;
   --free: #136c34;
   --free-soft: #def5e5;
@@ -39,6 +40,7 @@
   --live: #ff6b78;
   --move-up: #4ade80;
   --move-down: #ff6b78;
+  --move-new: #facc15;
   --live-soft: #40191e;
   --free: #7ee2a0;
   --free-soft: #173323;
@@ -1884,6 +1886,10 @@ a[href^='http']:not(.icon-button)::after {
 
 .move--down {
   color: var(--move-down);
+}
+
+.move--new {
+  color: var(--move-new);
 }
 
 /* Same place as before: a bold dash instead of words. */

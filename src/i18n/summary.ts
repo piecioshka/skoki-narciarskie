@@ -30,6 +30,8 @@ interface SummaryText {
   down: (places: number) => string;
   flops: string;
   flopsNote: string;
+  flopWhat: string;
+  competition: string;
   noFlops: string;
   flop: Record<
     FlopKind,
@@ -93,6 +95,8 @@ export const summary: Record<Lang, SummaryText> = {
     up: (places) => `▲ ${places}`,
     down: (places) => `▼ ${places}`,
     flops: 'Największe wpadki',
+    flopWhat: 'Wpadka',
+    competition: 'Konkurs',
     flopsNote:
       'Zawodnicy z czołowej dziesiątki klasyfikacji generalnej, którzy odpadli w kwalifikacjach albo nie weszli do serii finałowej, oraz ci, którzy po pierwszej serii byli w czołowej szóstce i spadli o co najmniej 8 miejsc.',
     noFlops: 'Bez wpadek: faworyci zrobili swoje.',
@@ -164,6 +168,8 @@ export const summary: Record<Lang, SummaryText> = {
     up: (places) => `▲ ${places}`,
     down: (places) => `▼ ${places}`,
     flops: 'Biggest flops',
+    flopWhat: 'Flop',
+    competition: 'Competition',
     flopsNote:
       'Athletes from the top ten of the overall standings who failed in a qualification or missed the final round, and those who were in the top six after the first round and lost at least 8 places.',
     noFlops: 'No flops: the favourites delivered.',
