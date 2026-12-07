@@ -29,23 +29,23 @@ const rowsOf = (slug: string) =>
 describe('buildResultPages', () => {
   it('makes a page per training, qualification, round and competition', () => {
     expect(pages.map((page) => page.slug)).toEqual([
-      'training-2026-11-20-1',
-      'qualification-2026-11-20',
-      'mixed-team-2026-11-20-round-1',
-      'mixed-team-2026-11-20-round-2',
-      'mixed-team-2026-11-20',
-      'individual-2026-11-21-round-1',
-      'individual-2026-11-21-round-2',
-      'individual-2026-11-21',
-      'qualification-2026-11-22',
-      'individual-2026-11-22-round-1',
-      'individual-2026-11-22-round-2',
-      'individual-2026-11-22',
+      'trening-2026-11-20-1',
+      'kwalifikacje-2026-11-20',
+      'mieszany-2026-11-20-seria-1',
+      'mieszany-2026-11-20-seria-2',
+      'mieszany-2026-11-20',
+      'indywidualny-2026-11-21-seria-1',
+      'indywidualny-2026-11-21-seria-2',
+      'indywidualny-2026-11-21',
+      'kwalifikacje-2026-11-22',
+      'indywidualny-2026-11-22-seria-1',
+      'indywidualny-2026-11-22-seria-2',
+      'indywidualny-2026-11-22',
     ]);
   });
 
   it('lists the finalists alone in the second round, best first', () => {
-    const rows = rowsOf('individual-2026-11-21-round-2');
+    const rows = rowsOf('indywidualny-2026-11-21-seria-2');
 
     expect(rows).toHaveLength(30);
     expect(rows[0]?.rank).toBe(1);
@@ -53,7 +53,7 @@ describe('buildResultPages', () => {
   });
 
   it('ranks teams by the points of the round', () => {
-    const rows = rowsOf('mixed-team-2026-11-20-round-2');
+    const rows = rowsOf('mieszany-2026-11-20-seria-2');
     const points = rows.map((row) => row.points);
 
     expect(rows).toHaveLength(8);
@@ -62,7 +62,7 @@ describe('buildResultPages', () => {
   });
 
   it('puts athletes who skipped the training last', () => {
-    expect(rowsOf('training-2026-11-20-1').at(-1)).toMatchObject({
+    expect(rowsOf('trening-2026-11-20-1').at(-1)).toMatchObject({
       rank: null,
       status: 'not-started',
     });
@@ -84,8 +84,8 @@ describe('buildResultPages', () => {
     );
 
     expect(twice.map((page) => page.slug)).toEqual([
-      'qualification-2026-11-20',
-      'qualification-2026-11-20-no-2',
+      'kwalifikacje-2026-11-20',
+      'kwalifikacje-2026-11-20-nr-2',
     ]);
   });
 });

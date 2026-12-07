@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import { REPOSITORY_URL, STORAGE_KEYS } from '../config';
-import { LANGUAGES, otherLang, t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { rules } from '../i18n/rules';
 import {
   alertsPath,
@@ -18,39 +18,36 @@ import { getCurrentSeason } from '../lib/seasons';
 import { buildStartAlerts } from '../lib/start-alerts';
 
 interface Props {
-  lang: Lang;
   title?: string;
   description?: string;
   route: Route;
   jsonLd?: Record<string, unknown>;
 }
 
-const { lang, title, description, route, jsonLd } = Astro.props;
-const dict = t(lang);
-const other = otherLang(lang);
+const { title, description, route, jsonLd } = Astro.props;
 const season = getCurrentSeason();
 const pageTitle = title ? `${title} | ${dict.siteName}` : dict.siteName;
 const pageDescription = description ?? dict.siteDescription;
 const absolute = (target: string): string =>
   new URL(url(target), Astro.site).href;
 const path = routePath(route);
-const canonical = absolute(`/${lang}${path}`);
+const canonical = absolute(path);
 const activeSection = sectionOf(route);
-const navTexts = { dict, rules: rules[lang] };
+const navTexts = { dict, rules };
 const navLinks = NAV.map((item) => ({
   id: `${item.section}-link`,
   section: item.section,
   key: item.shortcut,
-  href: routeUrl(lang, item.route(season.id)),
+  href: routeUrl(item.route(season.id)),
   label: item.label(navTexts),
   hint: item.hint(navTexts),
 }));
 // Every page carries the season's starts, so a notification fires on
 // whichever page is open.
-const startAlertsText = JSON.stringify(
-  buildStartAlerts(season, lang),
-).replaceAll('<', '\\u003c');
-const flags: Record<Lang, string> = { pl: '🇵🇱', en: '🇬🇧' };
+const startAlertsText = JSON.stringify(buildStartAlerts(season)).replaceAll(
+  '<',
+  '\\u003c',
+);
 const themeKey = STORAGE_KEYS.theme;
 // "<" must not appear raw inside an inline JSON script.
 const jsonLdText = jsonLd
@@ -59,20 +56,13 @@ const jsonLdText = jsonLd
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang="pl">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     <link rel="canonical" href={canonical} />
-    {LANGUAGES.map((code) => (
-      <link
-        rel="alternate"
-        hreflang={code}
-        href={absolute(`/${code}${path}`)}
-      />
-    ))}
     <link
       rel="icon"
       type="image/svg+xml"
@@ -92,11 +82,7 @@ const jsonLdText = jsonLd
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:alt" content={dict.ogImageAlt} />
-    <meta property="og:locale" content={lang === 'pl' ? 'pl_PL' : 'en_US'} />
-    <meta
-      property="og:locale:alternate"
-      content={lang === 'pl' ? 'en_US' : 'pl_PL'}
-    />
+    <meta property="og:locale" content="pl_PL" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={pageDescription} />
@@ -121,7 +107,7 @@ const jsonLdText = jsonLd
       <script is:inline type="application/ld+json" set:html={jsonLdText} />
     )}
   </head>
-  <body data-people-url={peoplePath(lang)}>
+  <body data-people-url={peoplePath()}>
     <a class="skip-link" href="#content">
       {dict.skipToContent}
     </a>
@@ -131,7 +117,7 @@ const jsonLdText = jsonLd
           <a
             class="topbar__logo-link"
             id="home-link"
-            href={homePath(lang)}
+            href={homePath()}
             data-shortcut="h"
           >
             <img
@@ -161,7 +147,7 @@ const jsonLdText = jsonLd
           <a
             class="icon-button icon-button--alerts js-notifications-link"
             id="notifications-link"
-            href={notificationsPath(lang)}
+            href={notificationsPath()}
             data-state="off"
             aria-label={dict.notificationsLabels.off}
             title={dict.notificationsLabels.off}
@@ -169,18 +155,6 @@ const jsonLdText = jsonLd
           >
             <Icon name="bell" class="icon--bell" />
             <Icon name="bell-off" class="icon--bell-off" />
-          </a>
-          <a
-            class="icon-button icon-button--flag"
-            id="language-switch"
-            href={url(`/${other}${path}`)}
-            hreflang={other}
-            data-lang={other}
-            data-shortcut="l"
-            aria-label={dict.switchLanguage}
-            title={dict.switchLanguage}
-          >
-            {flags[lang]}
           </a>
           <button
             class="icon-button"
@@ -210,12 +184,12 @@ const jsonLdText = jsonLd
 
     <footer class="footer">
       <p class="footer__line">
-        <a class="link" href={creditsPath(lang)}>
+        <a class="link" href={creditsPath()}>
           {dict.creditsTitle}
         </a>
       </p>
       <p class="footer__line">
-        <a class="link" id="alerts-link" href={alertsPath(lang)}>
+        <a class="link" id="alerts-link" href={alertsPath()}>
           {dict.alertsTitle}
         </a>
       </p>
@@ -261,12 +235,6 @@ const jsonLdText = jsonLd
             <kbd class="kbd">t</kbd>
           </dt>
           <dd class="shortcuts__label">{dict.shortcuts.theme}</dd>
-        </div>
-        <div class="shortcuts__row">
-          <dt class="shortcuts__key">
-            <kbd class="kbd">l</kbd>
-          </dt>
-          <dd class="shortcuts__label">{dict.shortcuts.language}</dd>
         </div>
         <div class="shortcuts__row">
           <dt class="shortcuts__key">

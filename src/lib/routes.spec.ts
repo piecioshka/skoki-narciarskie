@@ -11,31 +11,34 @@ describe('routePath', () => {
     ],
     [
       { name: 'event-summary', seasonId: '2026-2027', slug: 'ruka' },
-      '/2026-2027/ruka/summary/',
+      '/2026-2027/ruka/podsumowanie/',
     ],
     [
       {
         name: 'event-results',
         seasonId: '2026-2027',
         slug: 'ruka',
-        page: 'individual-2026-11-28',
+        page: 'indywidualny-2026-11-28',
       },
-      '/2026-2027/ruka/results/individual-2026-11-28/',
+      '/2026-2027/ruka/wyniki/indywidualny-2026-11-28/',
     ],
-    [{ name: 'standings', seasonId: '2026-2027' }, '/2026-2027/standings/'],
-    [{ name: 'gallery', seasonId: '2026-2027' }, '/2026-2027/gallery/'],
-    [{ name: 'tournaments' }, '/tournaments/'],
-    [{ name: 'tournament', slug: 'tcs' }, '/tournaments/tcs/'],
-    [{ name: 'hills' }, '/hills/'],
-    [{ name: 'hill', slug: 'wisla' }, '/hills/wisla/'],
-    [{ name: 'nations' }, '/nations/'],
-    [{ name: 'nation', nation: 'POL' }, '/nations/pol/'],
-    [{ name: 'nations-cup', seasonId: '2025-2026' }, '/2025-2026/nations-cup/'],
-    [{ name: 'rules' }, '/rules/'],
-    [{ name: 'credits' }, '/credits/'],
-    [{ name: 'countdown' }, '/countdown/'],
-    [{ name: 'notifications' }, '/notifications/'],
-    [{ name: 'alerts' }, '/alerts/'],
+    [{ name: 'standings', seasonId: '2026-2027' }, '/2026-2027/klasyfikacja/'],
+    [{ name: 'gallery', seasonId: '2026-2027' }, '/2026-2027/galeria/'],
+    [{ name: 'tournaments' }, '/turnieje/'],
+    [{ name: 'tournament', slug: 'tcs' }, '/turnieje/tcs/'],
+    [{ name: 'hills' }, '/skocznie/'],
+    [{ name: 'hill', slug: 'wisla' }, '/skocznie/wisla/'],
+    [{ name: 'nations' }, '/kraje/'],
+    [{ name: 'nation', nation: 'POL' }, '/kraje/pol/'],
+    [
+      { name: 'nations-cup', seasonId: '2025-2026' },
+      '/2025-2026/puchar-narodow/',
+    ],
+    [{ name: 'rules' }, '/zasady/'],
+    [{ name: 'credits' }, '/zrodla/'],
+    [{ name: 'countdown' }, '/odliczanie/'],
+    [{ name: 'notifications' }, '/powiadomienia/'],
+    [{ name: 'alerts' }, '/alerty/'],
   ])('builds the path of %o', (route, path) => {
     expect(routePath(route)).toBe(path);
   });
@@ -43,12 +46,12 @@ describe('routePath', () => {
 
 describe('withBase', () => {
   it('keeps a root path at the site root', () => {
-    expect(withBase('/', '/pl/hills/')).toBe('/pl/hills/');
+    expect(withBase('/', '/skocznie/')).toBe('/skocznie/');
   });
 
   it('puts a subdirectory base in front', () => {
-    expect(withBase('/skoki-narciarskie/', '/pl/hills/')).toBe(
-      '/skoki-narciarskie/pl/hills/',
+    expect(withBase('/skoki-narciarskie/', '/skocznie/')).toBe(
+      '/skoki-narciarskie/skocznie/',
     );
     expect(withBase('/skoki-narciarskie', '/favicon.svg')).toBe(
       '/skoki-narciarskie/favicon.svg',

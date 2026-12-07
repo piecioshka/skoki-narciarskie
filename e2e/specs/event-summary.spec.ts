@@ -2,20 +2,20 @@ import { expect, test } from '@playwright/test';
 
 test.describe('event summary', () => {
   test('a finished event links to its summary', async ({ page }) => {
-    await page.goto('/pl/2026-2027/ruka/');
+    await page.goto('/2026-2027/ruka/');
     await page.getByRole('link', { name: 'Podsumowanie zawodów' }).click();
-    await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/summary\/$/);
+    await expect(page).toHaveURL(/\/2026-2027\/ruka\/podsumowanie\/$/);
     await expect(
       page.getByRole('heading', { name: 'Podsumowanie: Ruka' }),
     ).toBeVisible();
     await page.getByRole('link', { name: 'Program zawodów' }).click();
-    await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/$/);
+    await expect(page).toHaveURL(/\/2026-2027\/ruka\/$/);
   });
 
   test('the schedule has a summary button on finished events only', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/');
+    await page.goto('/2026-2027/');
 
     const ruka = page.locator('.event-card[data-event="ruka"]');
 
@@ -30,7 +30,7 @@ test.describe('event summary', () => {
     await ruka
       .getByRole('link', { name: 'Podsumowanie zawodów: Ruka' })
       .click();
-    await expect(page).toHaveURL(/\/pl\/2026-2027\/ruka\/summary\/$/);
+    await expect(page).toHaveURL(/\/2026-2027\/ruka\/podsumowanie\/$/);
   });
 
   for (const width of [400, 1440]) {
@@ -38,7 +38,7 @@ test.describe('event summary', () => {
       page,
     }) => {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('/pl/2026-2027/');
+      await page.goto('/2026-2027/');
 
       const overflow = await page.evaluate(
         () =>
@@ -54,18 +54,20 @@ test.describe('event summary', () => {
   }
 
   test('an event without results has no summary', async ({ page }) => {
-    await page.goto('/pl/2026-2027/titisee-neustadt/');
+    await page.goto('/2026-2027/titisee-neustadt/');
     await expect(
       page.getByRole('link', { name: 'Podsumowanie zawodów' }),
     ).toHaveCount(0);
 
-    const response = await page.goto('/pl/2026-2027/titisee-neustadt/summary/');
+    const response = await page.goto(
+      '/2026-2027/titisee-neustadt/podsumowanie/',
+    );
 
     expect(response?.status()).toBe(404);
   });
 
   test('shows winners, Poles, standings, flops and marks', async ({ page }) => {
-    await page.goto('/pl/2026-2027/ruka/summary/');
+    await page.goto('/2026-2027/ruka/podsumowanie/');
 
     const winners = page.locator('[data-race="7802"]');
 
@@ -120,7 +122,7 @@ test.describe('event summary', () => {
   test('greys out the highest and the lowest mark of a jump', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/ruka/summary/');
+    await page.goto('/2026-2027/ruka/podsumowanie/');
 
     // Langmo, 2026-11-29: 18,5 19,0 18,5 17,5 19,0.
     const marks = page
@@ -150,7 +152,7 @@ test.describe('event summary', () => {
   test('dims the Poles who did not get through a qualification', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/ruka/summary/');
+    await page.goto('/2026-2027/ruka/podsumowanie/');
 
     const rows = page.locator('[data-home="7801"] .table__row');
     const out = page.locator('[data-home="7801"] .table__row--out');
@@ -174,7 +176,7 @@ test.describe('event summary', () => {
   test('dims the Poles outside the top 30 of a competition', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/wisla/summary/');
+    await page.goto('/2026-2027/wisla/podsumowanie/');
 
     const rows = page.locator('[data-home="7805"] .table__row');
     const out = page.locator('[data-home="7805"] .table__row--out');
@@ -193,7 +195,7 @@ test.describe('event summary', () => {
   });
 
   test('marks a new row in yellow', async ({ page }) => {
-    await page.goto('/pl/2026-2027/wisla/summary/');
+    await page.goto('/2026-2027/wisla/podsumowanie/');
 
     const fresh = page.locator('[data-standing] .move--new').first();
 
@@ -202,7 +204,7 @@ test.describe('event summary', () => {
   });
 
   test('marks an unchanged place with a bold dash', async ({ page }) => {
-    await page.goto('/pl/2026-2027/wisla/summary/');
+    await page.goto('/2026-2027/wisla/podsumowanie/');
 
     const same = page.locator('[data-standing="cup"] .move--same').first();
 
@@ -212,14 +214,14 @@ test.describe('event summary', () => {
     await expect(page.locator('[data-standing="cup"]')).not.toContainText(
       'bez zmian',
     );
-    // FIS reasons are translated, not shown in English.
+    // FIS reasons are translated from English.
     await expect(page.locator('[data-list="flops"]')).toContainText(
       'brak etykiety homologacji na kasku',
     );
   });
 
   test('colors the climbs green and the drops red', async ({ page }) => {
-    await page.goto('/pl/2026-2027/ruka/summary/');
+    await page.goto('/2026-2027/ruka/podsumowanie/');
 
     const climb = page.locator('[data-list="climbs"] .summary-list__item');
     const drop = page.locator('[data-list="drops"] .summary-list__item');
@@ -249,23 +251,10 @@ test.describe('event summary', () => {
     expect(colors[0]).not.toBe(colors[1]);
   });
 
-  test('the English page uses English texts', async ({ page }) => {
-    await page.goto('/en/2026-2027/ruka/summary/');
-    await expect(
-      page.getByRole('heading', { name: 'Summary: Ruka' }),
-    ).toBeVisible();
-    await expect(page.locator('[data-race="7802"]')).toContainText('304.8 pts');
-    await expect(
-      page.locator('[data-list="flops"] .table__row', {
-        hasText: 'Raffael Zimmermann',
-      }),
-    ).toContainText('did not qualify (place 56)');
-  });
-
   for (const width of [400, 1440]) {
     test(`fits a ${width} px wide screen`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('/pl/2026-2027/lillehammer/summary/');
+      await page.goto('/2026-2027/lillehammer/podsumowanie/');
 
       const overflow = await page.evaluate(
         () =>

@@ -1,5 +1,5 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { nationPath } from '../lib/paths';
 import Avatar from './Avatar.astro';
 import NationFilter from './NationFilter.astro';
@@ -12,12 +12,10 @@ import { getBuildNow } from '../lib/timing';
 import type { Standings } from '../lib/schema';
 
 interface Props {
-  lang: Lang;
   standings: Standings;
 }
 
-const { lang, standings } = Astro.props;
-const dict = t(lang);
+const { standings } = Astro.props;
 // A running season shows the age of today (the page script keeps it current);
 // a finished one the age at its end, on 31 March.
 const isCurrent = standings.season === getCurrentSeason().id;
@@ -55,10 +53,7 @@ const ages = standings.rows.map((row) => {
 });
 ---
 
-<NationFilter
-  lang={lang}
-  rowNations={standings.rows.map((row) => row.nation)}
-/>
+<NationFilter rowNations={standings.rows.map((row) => row.nation)} />
 <div class="table-wrap">
   <table class="table">
     <thead>
@@ -112,7 +107,7 @@ const ages = standings.rows.map((row) => {
             {row.points}
           </td>
           <td class="table__cell">
-            <a class="table__link" href={nationPath(lang, row.nation)}>
+            <a class="table__link" href={nationPath(row.nation)}>
               {`${getNationFlag(row.nation)} ${row.nation}`}
             </a>
           </td>

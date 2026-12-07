@@ -2,7 +2,7 @@
 // there is no push server: a notification fires only while some page of the
 // site is open (also in a background tab).
 import { STORAGE_KEYS } from '../config';
-import { t } from '../i18n';
+import { dict } from '../i18n';
 import { isSitePath, type AlertOutcome } from '../lib/alert-log';
 import { url } from '../lib/paths';
 import {
@@ -12,7 +12,7 @@ import {
   type StartAlertsState,
 } from '../lib/start-alerts';
 import { recordAlert } from './alert-log';
-import { getLang, readStored, store } from './page';
+import { readStored, store } from './page';
 
 // Old ids are dropped so the list in storage does not grow all season.
 const SHOWN_LIMIT = 50;
@@ -134,7 +134,7 @@ function check(alerts: StartAlert[]): void {
 
 /** The bell in the top bar: a link whose icon and name tell the state. */
 function renderBell(state: StartAlertsState): void {
-  const label = t(getLang()).notificationsLabels[state];
+  const label = dict.notificationsLabels[state];
 
   for (const link of document.querySelectorAll<HTMLElement>(
     '.js-notifications-link',
@@ -147,7 +147,6 @@ function renderBell(state: StartAlertsState): void {
 
 /** The switch on the notifications page, when this is that page. */
 function renderSwitch(state: StartAlertsState): void {
-  const dict = t(getLang());
   const enabled = state === 'on';
 
   for (const button of document.querySelectorAll<HTMLButtonElement>(

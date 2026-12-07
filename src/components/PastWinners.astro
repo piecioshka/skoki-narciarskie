@@ -1,5 +1,5 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { getNationFlag, getNationName } from '../lib/links';
 import { eventPath } from '../lib/paths';
 import type { SeasonEvent } from '../lib/schema';
@@ -8,12 +8,10 @@ import { getSeasons } from '../lib/seasons';
 import Avatar from './Avatar.astro';
 
 interface Props {
-  lang: Lang;
   event: SeasonEvent;
 }
 
-const { lang, event } = Astro.props;
-const dict = t(lang);
+const { event } = Astro.props;
 const past = getPastWinners(getSeasons(), event);
 const groups = [
   { id: 'individual', title: dict.pastIndividual, winners: past.individual },
@@ -38,11 +36,7 @@ const groups = [
                     <td class="table__cell table__cell--date">
                       <a
                         class="table__link"
-                        href={eventPath(
-                          lang,
-                          winner.seasonId,
-                          winner.eventSlug,
-                        )}
+                        href={eventPath(winner.seasonId, winner.eventSlug)}
                       >
                         {winner.date}
                       </a>
@@ -50,7 +44,7 @@ const groups = [
                     <td class="table__cell">
                       <span class="person">
                         {winner.name && <Avatar name={winner.name} />}
-                        {`${getNationFlag(winner.nation)} ${winner.name ?? getNationName(lang, winner.nation)}`}
+                        {`${getNationFlag(winner.nation)} ${winner.name ?? getNationName(winner.nation)}`}
                       </span>
                     </td>
                   </tr>

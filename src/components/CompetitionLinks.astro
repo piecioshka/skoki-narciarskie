@@ -1,5 +1,5 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { results as resultsTexts } from '../i18n/results';
 import { getResultPages } from '../lib/event-results';
 import {
@@ -16,7 +16,6 @@ import Icon from './Icon.astro';
 import WatchPanel from './WatchPanel.astro';
 
 interface Props {
-  lang: Lang;
   season: Season;
   event: SeasonEvent;
   competition: Competition;
@@ -28,14 +27,12 @@ interface Props {
 }
 
 const {
-  lang,
   season,
   event,
   competition,
   broadcastsLast = false,
   sharedPanel = false,
 } = Astro.props;
-const dict = t(lang);
 const resultsUrl = getResultsUrl(competition);
 const resultPages = getResultPages(event).filter(
   (page) => page.competition === competition,
@@ -64,7 +61,7 @@ const panelId = sharedPanel
         </span>
         <Icon name="chevron-down" class="watch__chevron" />
       </summary>
-      {!sharedPanel && <WatchPanel lang={lang} channels={channels} />}
+      {!sharedPanel && <WatchPanel channels={channels} />}
     </details>
   )}
   <ul class="links__row">
@@ -78,10 +75,10 @@ const panelId = sharedPanel
       <li class="links__item links__item--results">
         <a
           class="button button--results"
-          href={eventResultsPath(lang, season.id, event.slug, page.slug)}
+          href={eventResultsPath(season.id, event.slug, page.slug)}
         >
           <Icon name="list" />
-          {resultsTexts[lang].label(page)}
+          {resultsTexts.label(page)}
         </a>
       </li>
     ))}

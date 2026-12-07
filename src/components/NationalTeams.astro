@@ -1,15 +1,13 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import type { NationTeams } from '../lib/schema';
 import PersonName from './PersonName.astro';
 
 interface Props {
-  lang: Lang;
   teams: NationTeams;
 }
 
-const { lang, teams } = Astro.props;
-const dict = t(lang);
+const { teams } = Astro.props;
 ---
 
 <div class="teams">

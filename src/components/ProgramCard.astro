@@ -1,16 +1,14 @@
 ---
 import { getImage, Image } from 'astro:assets';
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import type { ProgramSheet } from '../lib/programs';
 
 interface Props {
-  lang: Lang;
   program: ProgramSheet;
   title: string;
 }
 
-const { lang, program, title } = Astro.props;
-const dict = t(lang);
+const { program, title } = Astro.props;
 // The scans are several megabytes; the linked version is resized as well.
 const full = await getImage({
   src: program.image,

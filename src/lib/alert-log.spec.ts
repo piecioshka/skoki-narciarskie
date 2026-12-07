@@ -17,7 +17,7 @@ function entry(
     kind: 'start',
     title: 'Competition started: Lillehammer',
     body: 'Individual HS140.',
-    url: '/en/2026-2027/lillehammer/',
+    url: '/2026-2027/lillehammer/',
     outcome: 'shown',
     ...overrides,
   };
@@ -83,7 +83,7 @@ describe('addToAlertLog', () => {
 });
 
 describe('isSitePath', () => {
-  it.each(['/pl/2026-2027/ruka/', '/skoki-narciarskie/en/2026-2027/wisla/'])(
+  it.each(['/2026-2027/ruka/', '/skoki-narciarskie/2026-2027/wisla/'])(
     'accepts the page path %s',
     (path) => {
       expect(isSitePath(path)).toBe(true);
@@ -91,11 +91,11 @@ describe('isSitePath', () => {
   );
 
   it.each([
-    'https://example.com/pl/',
-    '//example.com/pl/',
+    'https://example.com/skocznie/',
+    '//example.com/skocznie/',
     'javascript:alert(1)',
-    '/pl/2026-2027/ruka',
-    '/pl/?next=/en/',
+    '/2026-2027/ruka',
+    '/skocznie/?next=/kraje/',
     '',
   ])('rejects %s', (path) => {
     expect(isSitePath(path)).toBe(false);

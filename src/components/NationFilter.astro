@@ -1,16 +1,14 @@
 ---
 // Nation tags that filter the table right after them, see nation-filter.ts.
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { getNationFlag, getNationName } from '../lib/links';
 
 interface Props {
-  lang: Lang;
   /** FIS nation code of every row of the table. */
   rowNations: string[];
 }
 
-const { lang, rowNations } = Astro.props;
-const dict = t(lang);
+const { rowNations } = Astro.props;
 const counts = new Map<string, number>();
 
 for (const nation of rowNations) {
@@ -39,7 +37,7 @@ const nations = [...counts]
       type="button"
       aria-pressed="false"
       data-nation={nation.code}
-      title={getNationName(lang, nation.code)}
+      title={getNationName(nation.code)}
     >
       {`${getNationFlag(nation.code)} ${nation.code}`.trim()}
       <span class="nation-filter__count">{nation.count}</span>

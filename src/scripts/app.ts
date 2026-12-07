@@ -1,5 +1,5 @@
 import { STORAGE_KEYS } from '../config';
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import {
   findFirstUnfinished,
   getPhase,
@@ -19,7 +19,7 @@ import { setupPosterExport } from './poster-export';
 import { setupAlertLog } from './alert-log';
 import { setupLiveFavicon } from './live-favicon';
 import { setupNationFilters } from './nation-filter';
-import { getLang, store } from './page';
+import { store } from './page';
 import { setupPersonCard } from './person-card';
 import { setupStartAlerts } from './start-alerts';
 import { setupTableSort } from './table-sort';
@@ -67,7 +67,6 @@ function updateSlotCountdown(
   element: HTMLElement,
   now: Date,
   slot: Slot,
-  lang: Lang,
 ): void {
   const visible =
     element.dataset['today'] === 'true' && getPhase(now, slot) === 'upcoming';
@@ -77,13 +76,13 @@ function updateSlotCountdown(
   }
   if (visible) {
     for (const value of all('.js-slot-countdown-value', element)) {
-      value.textContent = formatCountdown(now, slot.start, lang);
+      value.textContent = formatCountdown(now, slot.start);
     }
   }
 }
 
-function updatePhases(now: Date, lang: Lang): void {
-  const labels = t(lang).phases;
+function updatePhases(now: Date): void {
+  const labels = dict.phases;
 
   for (const element of all(TIMING_SELECTOR)) {
     const timing = readTiming(element.dataset);
@@ -94,7 +93,7 @@ function updatePhases(now: Date, lang: Lang): void {
 
       element.dataset['phase'] = phase;
       element.dataset['today'] = String(isSameLocalDay(now, slot.start));
-      updateSlotCountdown(element, now, slot, lang);
+      updateSlotCountdown(element, now, slot);
       for (const label of all('.js-phase', element)) {
         label.textContent = labels[phase];
       }
@@ -102,8 +101,8 @@ function updatePhases(now: Date, lang: Lang): void {
   }
 }
 
-function formatCountdown(now: Date, target: Date, lang: Lang): string {
-  const units = t(lang).countdownUnits;
+function formatCountdown(now: Date, target: Date): string {
+  const units = dict.countdownUnits;
   const left = countdown(now, target);
   const parts = [
     left.days > 0 ? `${left.days} ${units.days(left.days)}` : '',
@@ -134,7 +133,7 @@ function showCurrent(cards: HTMLElement[], now: Date): HTMLElement | undefined {
   return current;
 }
 
-function updateNext(now: Date, lang: Lang): void {
+function updateNext(now: Date): void {
   const current = showCurrent(all('.js-next'), now);
   const slot = current ? readSlot(current) : undefined;
 
@@ -145,7 +144,7 @@ function updateNext(now: Date, lang: Lang): void {
       element.hidden = !upcoming;
     }
     for (const element of all('.js-countdown-value', current)) {
-      element.textContent = formatCountdown(now, slot.start, lang);
+      element.textContent = formatCountdown(now, slot.start);
     }
   }
 }
@@ -187,7 +186,7 @@ function completePoster(poster: HTMLElement): void {
   }
 }
 
-function updatePoster(now: Date, lang: Lang): void {
+function updatePoster(now: Date): void {
   const current = showCurrent(all('.js-poster'), now);
   const slot = current ? readSlot(current) : undefined;
 
@@ -205,8 +204,7 @@ function updatePoster(now: Date, lang: Lang): void {
   }
   for (const element of all('.js-poster-live', current)) {
     element.hidden = phase === 'upcoming';
-    element.textContent =
-      phase === 'live' ? t(lang).posterLive : t(lang).posterToday;
+    element.textContent = phase === 'live' ? dict.posterLive : dict.posterToday;
   }
   for (const unit of ['days', 'hours', 'minutes', 'seconds'] as const) {
     for (const element of all(`.js-poster-${unit}`, current)) {
@@ -413,11 +411,10 @@ function showAges(): void {
 
 function refresh(): void {
   const now = new Date();
-  const lang = getLang();
 
-  updatePhases(now, lang);
-  updateNext(now, lang);
-  updatePoster(now, lang);
+  updatePhases(now);
+  updateNext(now);
+  updatePoster(now);
   updateUpcomingEvents();
 }
 
@@ -473,15 +470,6 @@ function setup(): void {
   document
     .getElementById('theme-toggle')
     ?.addEventListener('click', toggleTheme);
-  document
-    .getElementById('language-switch')
-    ?.addEventListener('click', (event) => {
-      const target = event.currentTarget;
-
-      if (target instanceof HTMLElement && target.dataset['lang']) {
-        store(STORAGE_KEYS.lang, target.dataset['lang']);
-      }
-    });
   setupShortcuts();
   setupSeasonSelects();
   openExternalLinksInNewTab();
@@ -499,8 +487,8 @@ function setup(): void {
     },
     liveLabel: (slot) =>
       getPhase(new Date(), slot) === 'live'
-        ? t(getLang()).posterLive
-        : t(getLang()).posterToday,
+        ? dict.posterLive
+        : dict.posterToday,
   });
   setupToc();
   showLocalTimes();

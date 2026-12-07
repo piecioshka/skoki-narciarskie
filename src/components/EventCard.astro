@@ -1,5 +1,5 @@
 ---
-import { getCountryName, t, type Lang } from '../i18n';
+import { getCountryName, dict } from '../i18n';
 import { describeEventHill } from '../lib/hills';
 import { getFlag } from '../lib/links';
 import { summary as summaryTexts } from '../i18n/summary';
@@ -13,14 +13,12 @@ import Badges from './Badges.astro';
 import Icon from './Icon.astro';
 
 interface Props {
-  lang: Lang;
   season: Season;
   event: SeasonEvent;
   class?: string;
 }
 
-const { lang, season, event, class: className } = Astro.props;
-const dict = t(lang);
+const { season, event, class: className } = Astro.props;
 const range = getEventRange(event);
 const dates =
   range.start === range.end ? range.start : `${range.start} - ${range.end}`;
@@ -32,14 +30,14 @@ const hasSummary = hasEventSummary(event, getResults);
   {...eventTimingAttributes(event)}
   data-event={event.slug}
 >
-  <a class="event-card__link" href={eventPath(lang, season.id, event.slug)}>
+  <a class="event-card__link" href={eventPath(season.id, event.slug)}>
     <span class="event-card__dates">{dates}</span>
     <span class="event-card__main">
       <span class="event-card__city">
         <span
           class="event-card__flag"
           role="img"
-          aria-label={getCountryName(lang, event.countryCode)}
+          aria-label={getCountryName(event.countryCode)}
         >
           {getFlag(event.countryCode)}
         </span>
@@ -50,7 +48,7 @@ const hasSummary = hasEventSummary(event, getResults);
       </span>
     </span>
     <span class="event-card__badges">
-      <Badges lang={lang} event={event} />
+      <Badges event={event} />
       <span class="phase js-phase">{dict.phases.upcoming}</span>
     </span>
     <Icon name="chevron-right" class="event-card__chevron" />
@@ -58,11 +56,11 @@ const hasSummary = hasEventSummary(event, getResults);
   {hasSummary && (
     <a
       class="button button--summary event-card__summary"
-      href={eventSummaryPath(lang, season.id, event.slug)}
-      aria-label={`${summaryTexts[lang].button}: ${event.city}`}
+      href={eventSummaryPath(season.id, event.slug)}
+      aria-label={`${summaryTexts.button}: ${event.city}`}
     >
       <Icon name="trophy" />
-      {summaryTexts[lang].shortButton}
+      {summaryTexts.shortButton}
     </a>
   )}
 </li>

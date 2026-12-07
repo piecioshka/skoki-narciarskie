@@ -1,0 +1,105 @@
+---
+import HillTile from '../../components/HillTile.astro';
+import PlacesMap from '../../components/PlacesMap.astro';
+import { getCountryName, dict } from '../../i18n';
+import Layout from '../../layouts/Layout.astro';
+import {
+  formatHillSize,
+  getAllHills,
+  getHillProfileSlug,
+  groupByLocation,
+} from '../../lib/hills';
+import { hillPath } from '../../lib/paths';
+import { getFlag } from '../../lib/links';
+
+const hills = getAllHills();
+const points = groupByLocation(hills).flatMap((point) => {
+  const [first] = point.hills;
+
+  return first
+    ? [
+        {
+          label: `${first.name} ${point.hills.map(formatHillSize).join(', ')}`,
+          note: `${first.city}, ${getCountryName(first.countryCode)}`,
+          lat: point.lat,
+          lon: point.lon,
+          href: hillPath(getHillProfileSlug(first)),
+        },
+      ]
+    : [];
+});
+const countries = [...new Set(hills.map((hill) => hill.countryCode))]
+  .map((code) => ({
+    code,
+    name: getCountryName(code),
+    hills: hills.filter((hill) => hill.countryCode === code),
+  }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+---
+
+<Layout
+  title={dict.hillsTitle}
+  description={dict.hillsLead}
+  route={{ name: 'hills' }}
+>
+  <section class="section" aria-labelledby="hills-title">
+    <div class="section__header">
+      <h2 class="section__title section__title--page" id="hills-title">
+        {dict.hillsTitle}
+      </h2>
+      <button
+        class="button js-view-toggle"
+        type="button"
+        aria-pressed="false"
+        data-storage="hills-grouped"
+        data-flat="#hills-flat"
+        data-grouped="#hills-grouped"
+      >
+        {dict.groupByCountry}
+      </button>
+    </div>
+    <p class="lead">{dict.hillsLead}</p>
+    <PlacesMap points={points} label={dict.hillsMap} />
+    <ul class="tournament-list" id="hills-flat">
+      {hills.map((hill) => (
+        <HillTile hill={hill} />
+      ))}
+    </ul>
+    <div class="with-toc" id="hills-grouped" hidden>
+      <div class="with-toc__content">
+        {countries.map((country) => (
+          <section
+            class="country-group js-toc-section"
+            id={`country-${country.code.toLowerCase()}`}
+            data-country={country.code}
+          >
+            <h3 class="country-group__title">
+              {`${getFlag(country.code)} ${country.name}`}
+            </h3>
+            <ul class="tournament-list">
+              {country.hills.map((hill) => (
+                <HillTile hill={hill} />
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+      <nav class="toc" aria-label={dict.tocTitle}>
+        <p class="toc__title">{dict.tocTitle}</p>
+        <ul class="toc__list">
+          {countries.map((country) => (
+            <li>
+              <a
+                class="toc__link js-toc-link"
+                href={`#country-${country.code.toLowerCase()}`}
+              >
+                {`${getFlag(country.code)} ${country.name}`}
+                <span class="toc__count">{country.hills.length}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+  </section>
+</Layout>

@@ -1,47 +1,115 @@
 ---
-import '../styles/global.css';
-import { STORAGE_KEYS } from '../config';
-import { homePath, url } from '../lib/paths';
+import CompetitionLinks from '../components/CompetitionLinks.astro';
+import Badges from '../components/Badges.astro';
+import EventCard from '../components/EventCard.astro';
+import Icon from '../components/Icon.astro';
+import SlotTime from '../components/SlotTime.astro';
+import WatchPanelTemplates from '../components/WatchPanelTemplates.astro';
+import { getCountryName, dict } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+import EventHillPhoto from '../components/EventHillPhoto.astro';
+import { describeEventHill } from '../lib/hills';
+import { getFlag } from '../lib/links';
+import { countdownPath, eventPath, seasonPath } from '../lib/paths';
+import { sortEvents } from '../lib/schedule';
+import {
+  dropFinished,
+  findNext,
+  getBuildNow,
+  listScheduled,
+  timingAttributes,
+} from '../lib/timing';
+import { formatSeasonLabel, getCurrentSeason } from '../lib/seasons';
 
-const targets = { pl: homePath('pl'), en: homePath('en') };
-const langKey = STORAGE_KEYS.lang;
+const season = getCurrentSeason();
+// Training is in the event program, but the countdown is for competitions.
+const buildNow = getBuildNow();
+const competitions = dropFinished(
+  listScheduled(season, { withTraining: false }),
+  buildNow,
+);
+// The build-time pick is only a no-JS fallback; the client script re-picks
+// the card on every tick, because a static page does not know "now".
+const buildTimeNext = findNext(competitions, buildNow);
+// Only the card shown without JS carries its where-to-watch panel; the others
+// share one panel per channel set.
+const sharedPanels = competitions.filter((item) => item !== buildTimeNext);
 ---
 
-<!doctype html>
-<html lang="pl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Terminarz Pucharu Świata w skokach narciarskich</title>
-    <meta name="robots" content="noindex" />
-    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
-    <script is:inline define:vars={{ targets, langKey }}>
-      // Polish is the default; English only when the visitor chose it before.
-      let lang = 'pl';
-      try {
-        if (localStorage.getItem(langKey) === 'en') {
-          lang = 'en';
-        }
-      } catch {
-        lang = 'pl';
-      }
-      location.replace(targets[lang]);
-    </script>
-  </head>
-  <body>
-    <main class="page">
-      <ul class="language-list">
-        <li>
-          <a class="link" href={targets.pl} hreflang="pl">
-            Polski
-          </a>
-        </li>
-        <li>
-          <a class="link" href={targets.en} hreflang="en">
-            English
-          </a>
-        </li>
-      </ul>
-    </main>
-  </body>
-</html>
+<Layout route={{ name: 'home' }}>
+  <section class="section" aria-labelledby="next-title">
+    <h2 class="section__title" id="next-title">
+      {dict.nextCompetition}
+    </h2>
+    {competitions.map((item) => (
+      <article
+        class="next js-next"
+        hidden={item !== buildTimeNext}
+        {...timingAttributes(item.competition, item.slot)}
+        data-race={item.competition.fisRaceId}
+      >
+        <div class="next__header">
+          <span class="badge badge--type">{dict.types[item.event.type]}</span>
+          <Badges event={item.event} />
+          <span class="phase js-phase">{dict.phases.upcoming}</span>
+        </div>
+        <h3 class="next__title">
+          <span role="img" aria-label={getCountryName(item.event.countryCode)}>
+            {getFlag(item.event.countryCode)}
+          </span>
+          {item.event.city}
+        </h3>
+        <p class="next__meta">
+          {dict.kinds[item.competition.kind]} ·{' '}
+          {describeEventHill(item.event, dict.hillTypes)}
+        </p>
+        <p class="next__time">
+          <SlotTime competition={item.competition} timeSlot={item.slot} />
+        </p>
+        <p class="next__countdown js-countdown" hidden>
+          <span class="next__countdown-label">{dict.startsIn}</span>
+          <span class="next__countdown-value js-countdown-value" />
+        </p>
+        <CompetitionLinks
+          season={season}
+          event={item.event}
+          competition={item.competition}
+          sharedPanel={item !== buildTimeNext}
+        />
+        <a class="link next__poster" href={countdownPath()}>
+          {dict.posterOpen}
+          <Icon name="chevron-right" />
+        </a>
+        <a class="link next__more" href={eventPath(season.id, item.event.slug)}>
+          {dict.eventPage}
+          <Icon name="chevron-right" />
+        </a>
+        <EventHillPhoto event={item.event} class="next__photo" />
+      </article>
+    ))}
+    <WatchPanelTemplates season={season} items={sharedPanels} />
+    <p class="notice js-season-over" hidden={buildTimeNext !== undefined}>
+      {dict.seasonOver}
+    </p>
+    <p class="note">
+      {dict.timeZoneNote} <span class="js-time-zone">Europe/Warsaw</span>
+    </p>
+  </section>
+
+  <section class="section" aria-labelledby="upcoming-title">
+    <div class="section__header">
+      <h2 class="section__title" id="upcoming-title">
+        {dict.upcomingEvents}
+      </h2>
+      <a class="link" href={seasonPath(season.id)}>
+        {dict.fullSchedule} {formatSeasonLabel(season.id)}
+        <Icon name="chevron-right" />
+      </a>
+    </div>
+    <ul class="event-list">
+      {sortEvents(season).map((event) => (
+        <EventCard season={season} event={event} class="js-upcoming-event" />
+      ))}
+    </ul>
+  </section>
+</Layout>

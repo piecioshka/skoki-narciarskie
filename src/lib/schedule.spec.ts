@@ -83,11 +83,7 @@ describe('buildCalendar', () => {
       competition({ fisRaceId: 8, time: null }),
     ]),
   ]);
-  const calendar = buildCalendar(
-    sample,
-    'en',
-    new Date('2026-11-01T00:00:00Z'),
-  );
+  const calendar = buildCalendar(sample, new Date('2026-11-01T00:00:00Z'));
 
   it('writes timed competitions in UTC', () => {
     expect(calendar).toContain('DTSTART:20261121T155000Z');
@@ -111,14 +107,13 @@ describe('buildCalendar', () => {
           competition({ fisRaceId: null, kind: 'training', time: '12:00' }),
         ]),
       ]),
-      'en',
       new Date('2026-11-01T00:00:00Z'),
     );
 
     expect(training).toContain(
       'UID:training-lillehammer-2026-11-21-12:00@skoki-narciarskie',
     );
-    expect(training).toContain('SUMMARY:Lillehammer: Official training');
+    expect(training).toContain('SUMMARY:Lillehammer: Oficjalny trening');
     expect(training).not.toContain('URL:');
   });
 });

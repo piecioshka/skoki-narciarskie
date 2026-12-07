@@ -42,7 +42,7 @@ test.describe('notifications page', () => {
     page,
   }) => {
     await mockNotifications(page, 'default');
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
 
     await expect(page).toHaveTitle('Powiadomienia | Skoki narciarskie');
     await expect(page.locator('h1')).toHaveCount(1);
@@ -50,14 +50,14 @@ test.describe('notifications page', () => {
     // The link to the log stands above the switches.
     await expect(
       page.locator('main .switches').locator('xpath=preceding::a[1]'),
-    ).toHaveAttribute('href', '/pl/alerts/');
+    ).toHaveAttribute('href', '/alerty/');
     await page.locator('#notifications-to-alerts').click();
-    await expect(page).toHaveURL(/\/pl\/alerts\/$/);
+    await expect(page).toHaveURL(/\/alerty\/$/);
   });
 
   test('holds the switch and no history', async ({ page }) => {
     await mockNotifications(page, 'default');
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
 
     await expect(page.locator('main button[aria-pressed]')).toHaveCount(1);
     await expect(page.locator('.js-alert-log')).toHaveCount(0);
@@ -69,7 +69,7 @@ test.describe('notifications page', () => {
 
   test('the switch asks for permission, turns on and off', async ({ page }) => {
     await mockNotifications(page, 'default');
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
 
     await expect(toggle(page)).toHaveAttribute('aria-pressed', 'false');
     await expect(toggle(page)).toHaveText('Wyłączone');
@@ -108,7 +108,7 @@ test.describe('notifications page', () => {
   test('the switch is remembered across page loads', async ({ page }) => {
     await mockNotifications(page, 'granted');
     await saveChoice(page, true);
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
 
     await expect(toggle(page)).toHaveAttribute('aria-pressed', 'true');
     await toggle(page).click();
@@ -118,7 +118,7 @@ test.describe('notifications page', () => {
 
   test('a refused permission disables the switch', async ({ page }) => {
     await mockNotifications(page, 'default', { answer: 'denied' });
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
     await toggle(page).click();
 
     await expect(toggle(page)).toBeDisabled();
@@ -136,7 +136,7 @@ test.describe('notifications page', () => {
   }) => {
     await mockNotifications(page, 'denied');
     await saveChoice(page, true);
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
 
     await expect(toggle(page)).toBeDisabled();
     await expect(toggle(page)).toHaveAttribute('aria-pressed', 'false');
@@ -147,7 +147,7 @@ test.describe('notifications page', () => {
     page,
   }) => {
     await removeNotifications(page);
-    await page.goto('/pl/notifications/');
+    await page.goto('/powiadomienia/');
 
     await expect(toggle(page)).toBeDisabled();
     await expect(page.locator('#start-alerts-hint')).toHaveText(
@@ -164,7 +164,7 @@ test.describe('notifications page', () => {
     page,
   }) => {
     await mockNotifications(page, 'default');
-    await openAt(page, '/pl/notifications/', JUST_AFTER_START);
+    await openAt(page, '/powiadomienia/', JUST_AFTER_START);
     await toggle(page).click();
     await expect
       .poll(() => createdNotifications(page))
@@ -177,13 +177,13 @@ test.describe('notifications page', () => {
         notification.dispatchEvent(new Event('click'));
       }
     });
-    await expect(page).toHaveURL(/\/pl\/2026-2027\/lillehammer\/$/);
+    await expect(page).toHaveURL(/\/2026-2027\/lillehammer\/$/);
   });
 
   test('announces each start once across page loads', async ({ page }) => {
     await mockNotifications(page, 'granted');
     await saveChoice(page, true);
-    await openAt(page, '/pl/', JUST_AFTER_START);
+    await openAt(page, '/', JUST_AFTER_START);
     await expect
       .poll(() => createdNotifications(page))
       .toEqual([START_NOTIFICATION]);
@@ -195,7 +195,7 @@ test.describe('notifications page', () => {
   test('gives the notification a 192 px PNG icon', async ({ page }) => {
     await mockNotifications(page, 'granted');
     await saveChoice(page, true);
-    await openAt(page, '/pl/', JUST_AFTER_START);
+    await openAt(page, '/', JUST_AFTER_START);
     await expect
       .poll(() => createdNotifications(page))
       .toEqual([START_NOTIFICATION]);
@@ -215,31 +215,14 @@ test.describe('notifications page', () => {
   test('stays silent while the switch is off', async ({ page }) => {
     await mockNotifications(page, 'granted');
     await saveChoice(page, false);
-    await openAt(page, '/pl/', JUST_AFTER_START);
+    await openAt(page, '/', JUST_AFTER_START);
     await page.waitForTimeout(1500);
     expect(await createdNotifications(page)).toEqual([]);
-  });
-
-  test('has English texts', async ({ page }) => {
-    await mockNotifications(page, 'granted');
-    await saveChoice(page, true);
-    await page.goto('/en/notifications/');
-
-    await expect(page).toHaveTitle('Notifications | Ski Jumping');
-    await expect(toggle(page)).toHaveText('On');
-    await expect(page.locator('.switches__row')).toContainText(
-      'Competition start',
-    );
-    await expectBell(page, 'on', 'Notifications (on)');
-    await expect(page.locator('#notifications-to-alerts')).toHaveAttribute(
-      'href',
-      '/en/alerts/',
-    );
   });
 });
 
 test.describe('top bar bell', () => {
-  for (const path of ['/pl/', '/pl/2026-2027/lillehammer/', '/pl/alerts/']) {
+  for (const path of ['/', '/2026-2027/lillehammer/', '/alerty/']) {
     test(`${path} has the bell as a link to the notifications page`, async ({
       page,
     }) => {
@@ -249,7 +232,7 @@ test.describe('top bar bell', () => {
 
       await expect(page.locator('a#notifications-link')).toHaveAttribute(
         'href',
-        '/pl/notifications/',
+        '/powiadomienia/',
       );
       await expect(bell(page)).toHaveText('');
       await expectBell(page, 'on', 'Powiadomienia (włączone)');
@@ -260,10 +243,8 @@ test.describe('top bar bell', () => {
     });
   }
 
-  test('stands before the language, theme and repository buttons', async ({
-    page,
-  }) => {
-    await page.goto('/pl/');
+  test('stands before the theme and repository buttons', async ({ page }) => {
+    await page.goto('/');
 
     const order = await page
       .locator('.topbar__actions > *')
@@ -273,7 +254,6 @@ test.describe('top bar bell', () => {
 
     expect(order).toEqual([
       'notifications-link',
-      'language-switch',
       'theme-toggle',
       'Repozytorium na GitHubie',
     ]);
@@ -283,10 +263,10 @@ test.describe('top bar bell', () => {
     page,
   }) => {
     await mockNotifications(page, 'default');
-    await page.goto('/pl/');
+    await page.goto('/');
     await expectBell(page, 'off', 'Powiadomienia (wyłączone)');
     await bell(page).click();
-    await expect(page).toHaveURL(/\/pl\/notifications\/$/);
+    await expect(page).toHaveURL(/\/powiadomienia\/$/);
     await expect(bell(page)).toHaveAttribute('aria-current', 'page');
   });
 
@@ -294,7 +274,7 @@ test.describe('top bar bell', () => {
     page,
   }) => {
     await mockNotifications(page, 'denied');
-    await page.goto('/pl/');
+    await page.goto('/');
     await expectBell(
       page,
       'blocked',
@@ -304,7 +284,7 @@ test.describe('top bar bell', () => {
 
   test('follows a choice made in another tab', async ({ page }) => {
     await mockNotifications(page, 'granted');
-    await page.goto('/pl/');
+    await page.goto('/');
     await expectBell(page, 'off', 'Powiadomienia (wyłączone)');
 
     // What the browser does in this tab when another one saves the choice.
@@ -321,7 +301,7 @@ test.describe('layout of the notifications page', () => {
     test(`fits ${width} px with a 56 px top bar`, async ({ page }) => {
       await mockNotifications(page, 'denied');
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('/pl/notifications/');
+      await page.goto('/powiadomienia/');
 
       const overflow = await page.evaluate(
         () =>

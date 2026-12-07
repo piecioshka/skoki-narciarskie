@@ -1,4 +1,4 @@
-import type { t } from '../i18n';
+import type { dict } from '../i18n';
 import type { rules } from '../i18n/rules';
 
 /** The identity of one page of the site, without language and base path. */
@@ -32,7 +32,7 @@ export type NavSection =
   | 'tournaments'
   | 'rules';
 
-/** Page path without the language prefix, e.g. `/2026-2027/wisla/`. */
+/** Page path without the base path, e.g. `/2026-2027/wisla/`. */
 export function routePath(route: Route): string {
   switch (route.name) {
     case 'home':
@@ -42,37 +42,37 @@ export function routePath(route: Route): string {
     case 'event':
       return `/${route.seasonId}/${route.slug}/`;
     case 'event-summary':
-      return `/${route.seasonId}/${route.slug}/summary/`;
+      return `/${route.seasonId}/${route.slug}/podsumowanie/`;
     case 'event-results':
-      return `/${route.seasonId}/${route.slug}/results/${route.page}/`;
+      return `/${route.seasonId}/${route.slug}/wyniki/${route.page}/`;
     case 'standings':
-      return `/${route.seasonId}/standings/`;
+      return `/${route.seasonId}/klasyfikacja/`;
     case 'gallery':
-      return `/${route.seasonId}/gallery/`;
+      return `/${route.seasonId}/galeria/`;
     case 'tournaments':
-      return '/tournaments/';
+      return '/turnieje/';
     case 'tournament':
-      return `/tournaments/${route.slug}/`;
+      return `/turnieje/${route.slug}/`;
     case 'hills':
-      return '/hills/';
+      return '/skocznie/';
     case 'hill':
-      return `/hills/${route.slug}/`;
+      return `/skocznie/${route.slug}/`;
     case 'nations':
-      return '/nations/';
+      return '/kraje/';
     case 'nation':
-      return `/nations/${route.nation.toLowerCase()}/`;
+      return `/kraje/${route.nation.toLowerCase()}/`;
     case 'nations-cup':
-      return `/${route.seasonId}/nations-cup/`;
+      return `/${route.seasonId}/puchar-narodow/`;
     case 'rules':
-      return '/rules/';
+      return '/zasady/';
     case 'credits':
-      return '/credits/';
+      return '/zrodla/';
     case 'countdown':
-      return '/countdown/';
+      return '/odliczanie/';
     case 'notifications':
-      return '/notifications/';
+      return '/powiadomienia/';
     case 'alerts':
-      return '/alerts/';
+      return '/alerty/';
   }
 }
 
@@ -116,8 +116,8 @@ export function withBase(baseUrl: string, path: string): string {
 }
 
 interface NavTexts {
-  dict: ReturnType<typeof t>;
-  rules: (typeof rules)[keyof typeof rules];
+  dict: typeof dict;
+  rules: typeof rules;
 }
 
 interface NavEntry {

@@ -1,5 +1,5 @@
 import { competitionHillLabel } from './hills';
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { getResultsUrl } from './links';
 import type { Season } from './schema';
 import { listCompetitions, type ScheduledCompetition } from './timing';
@@ -18,13 +18,8 @@ function formatDay(date: string): string {
   return date.replaceAll('-', '');
 }
 
-function buildEvent(
-  item: ScheduledCompetition,
-  lang: Lang,
-  stamp: string,
-): string[] {
+function buildEvent(item: ScheduledCompetition, stamp: string): string[] {
   const { event, competition, slot } = item;
-  const dict = t(lang);
   const hill = competitionHillLabel(event, competition, dict.hillTypes);
   const size = hill ? ` · ${hill}` : '';
   const summary = `${event.city}: ${dict.kinds[competition.kind]}${size}`;
@@ -62,9 +57,9 @@ function buildEvent(
 }
 
 /** Builds an iCalendar feed with every competition of the season. */
-export function buildCalendar(season: Season, lang: Lang, now: Date): string {
+export function buildCalendar(season: Season, now: Date): string {
   const stamp = formatInstant(now);
-  const name = `${t(lang).siteName} ${formatSeasonLabel(season.id)}`;
+  const name = `${dict.siteName} ${formatSeasonLabel(season.id)}`;
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
@@ -72,9 +67,7 @@ export function buildCalendar(season: Season, lang: Lang, now: Date): string {
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${escapeText(name)}`,
-    ...listCompetitions(season).flatMap((item) =>
-      buildEvent(item, lang, stamp),
-    ),
+    ...listCompetitions(season).flatMap((item) => buildEvent(item, stamp)),
     'END:VCALENDAR',
   ];
 

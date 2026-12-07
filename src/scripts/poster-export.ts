@@ -135,7 +135,6 @@ function readContent(
   format: PosterFormat,
   live: string,
 ): PosterContent {
-  const lang = document.documentElement.lang;
   const fontOf = (selector: string): string => {
     const target = element.querySelector(selector);
 
@@ -150,15 +149,15 @@ function readContent(
     logo: element.querySelector<HTMLImageElement>('.poster__logo'),
     sans: fontOf('.poster__city'),
     mono: fontOf('.poster__digits'),
-    kicker: text(element, '.poster__kicker').toLocaleUpperCase(lang),
+    kicker: text(element, '.poster__kicker').toLocaleUpperCase('pl'),
     flag: text(element, '.poster__flag'),
-    city: text(element, '.poster__city-name').toLocaleUpperCase(lang),
+    city: text(element, '.poster__city-name').toLocaleUpperCase('pl'),
     kind: text(element, '.poster__kind-name'),
     hill: text(element, '.poster__hill'),
     units: [...element.querySelectorAll('.poster__unit-label')].map(
-      (label) => label.textContent?.trim().toLocaleUpperCase(lang) ?? '',
+      (label) => label.textContent?.trim().toLocaleUpperCase('pl') ?? '',
     ),
-    live: live.toLocaleUpperCase(lang),
+    live: live.toLocaleUpperCase('pl'),
     startLabel: text(element, '.poster__start-label'),
     start: text(element, '.poster__start .slot-time'),
     record: readRecord(element),

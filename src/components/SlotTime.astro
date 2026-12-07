@@ -1,16 +1,15 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import type { Competition } from '../lib/schema';
 import type { Slot } from '../lib/timing';
 import { formatInZone } from '../lib/time';
 
 interface Props {
-  lang: Lang;
   competition: Competition;
   timeSlot: Slot;
 }
 
-const { lang, competition, timeSlot: slot } = Astro.props;
+const { competition, timeSlot: slot } = Astro.props;
 // Rendered in Polish time; the client script rewrites it to the viewer zone.
 const [fallbackDate, fallbackTime] = formatInZone(
   slot.start,
@@ -26,6 +25,6 @@ const [fallbackDate, fallbackTime] = formatInZone(
 ) : (
   <span class="slot-time">
     {competition.date}
-    <span class="slot-time__unknown">({t(lang).timeUnknown})</span>
+    <span class="slot-time__unknown">({dict.timeUnknown})</span>
   </span>
 )}

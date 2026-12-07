@@ -1,15 +1,13 @@
 ---
 import { Image } from 'astro:assets';
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { getEventPhoto } from '../lib/event-photos';
 
 interface Props {
-  lang: Lang;
   slug: string;
 }
 
-const { lang, slug } = Astro.props;
-const dict = t(lang);
+const { slug } = Astro.props;
 const photo = getEventPhoto(slug);
 ---
 
@@ -19,10 +17,10 @@ const photo = getEventPhoto(slug);
       class="photo__image"
       src={photo.image}
       width={Math.min(1200, photo.image.width)}
-      alt={photo.caption[lang]}
+      alt={photo.caption}
     />
     <figcaption class="photo__credit">
-      {photo.caption[lang]} · {dict.photoBy}:{' '}
+      {photo.caption} · {dict.photoBy}:{' '}
       <a class="link" href={photo.sourceUrl}>
         {`${photo.author}, ${photo.license}`}
       </a>

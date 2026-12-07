@@ -1,11 +1,4 @@
 // Small helpers shared by the browser scripts.
-import { isLang, type Lang } from '../i18n';
-
-export function getLang(): Lang {
-  const { lang } = document.documentElement;
-
-  return isLang(lang) ? lang : 'pl';
-}
 
 export function readStored(key: string): string | null {
   try {

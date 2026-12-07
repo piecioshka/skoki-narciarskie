@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildPersonCards } from './person-cards';
 
-const cards = buildPersonCards('pl');
+const cards = buildPersonCards();
 
 function factOf(key: string, label: string): string | undefined {
   return cards.get(key)?.facts.find((fact) => fact.label === label)?.value;
@@ -49,13 +49,5 @@ describe('buildPersonCards', () => {
       factOf('andreas widhoelzl', 'Punkty PŚ'),
     );
     expect(factOf('andreas widholzl', 'Punkty PŚ')).toBeDefined();
-  });
-
-  it('uses the language of the page', () => {
-    const english = buildPersonCards('en').get('kamil stoch');
-
-    expect(english?.facts.map((fact) => fact.label)).toContain(
-      'Crystal Globes',
-    );
   });
 });

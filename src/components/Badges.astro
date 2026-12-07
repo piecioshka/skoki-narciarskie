@@ -1,14 +1,12 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import type { SeasonEvent } from '../lib/schema';
 
 interface Props {
-  lang: Lang;
   event: SeasonEvent;
 }
 
-const { lang, event } = Astro.props;
-const dict = t(lang);
+const { event } = Astro.props;
 ---
 
 {event.type === 'world-championships' && (

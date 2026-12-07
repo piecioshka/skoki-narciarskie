@@ -1,17 +1,15 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import type { Channel } from '../lib/schema';
 import Icon from './Icon.astro';
 
 interface Props {
-  lang: Lang;
   channels: Channel[];
   // Set when the panel is the content of a <template>.
   standalone?: boolean;
 }
 
-const { lang, channels, standalone = false } = Astro.props;
-const dict = t(lang);
+const { channels, standalone = false } = Astro.props;
 ---
 
 <div class="watch__panel">

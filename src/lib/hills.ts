@@ -17,11 +17,9 @@ export function getHills(eventSlug: string): Hill[] {
     .sort((a, b) => a.hillSize - b.hillSize);
 }
 
-/** Formats a number with a decimal comma for Polish and a point for English. */
-export function formatNumber(value: number, lang: 'pl' | 'en'): string {
-  const text = String(value);
-
-  return lang === 'pl' ? text.replace('.', ',') : text;
+/** Formats a number with a decimal comma. */
+export function formatNumber(value: number): string {
+  return String(value).replace('.', ',');
 }
 
 /** Groups thousands with a non-breaking space, e.g. 26 000. */

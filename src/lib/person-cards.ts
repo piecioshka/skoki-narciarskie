@@ -1,7 +1,7 @@
 // Data of the card shown when the pointer rests on a person: country, birth
 // date, club and achievements, gathered from every data file that names
 // people. Built once per language at build time; the browser only renders it.
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { getCareer } from './careers';
 import { formatThousands } from './hills';
 import { getNationFlag, getNationName } from './links';
@@ -61,8 +61,8 @@ function draftOf(drafts: Drafts, name: string): Draft {
   return draft;
 }
 
-function nationLabel(lang: Lang, nation: string): string {
-  return `${getNationFlag(nation)} ${getNationName(lang, nation)}`.trim();
+function nationLabel(nation: string): string {
+  return `${getNationFlag(nation)} ${getNationName(nation)}`.trim();
 }
 
 /** "2015-2016" as "2015/16": the card is narrow. */
@@ -140,21 +140,20 @@ function addTournamentPeople(drafts: Drafts): void {
   }
 }
 
-function addCoaches(drafts: Drafts, lang: Lang): void {
-  const label = t(lang).staffRoles['head-coach'];
+function addCoaches(drafts: Drafts): void {
+  const label = dict.staffRoles['head-coach'];
 
   for (const [nation, tenures] of Object.entries(getCoachTenures())) {
     for (const tenure of tenures) {
       draftOf(drafts, tenure.name).facts.push({
         label,
-        value: `${nationLabel(lang, nation)} (${seasonRange(tenure.from, tenure.to)})`,
+        value: `${nationLabel(nation)} (${seasonRange(tenure.from, tenure.to)})`,
       });
     }
   }
 }
 
-function addTeams(drafts: Drafts, lang: Lang): void {
-  const dict = t(lang);
+function addTeams(drafts: Drafts): void {
   const headCoach = dict.staffRoles['head-coach'];
 
   for (const { nation, squads } of getAllTeams()) {
@@ -165,7 +164,7 @@ function addTeams(drafts: Drafts, lang: Lang): void {
       for (const member of team.staff) {
         const draft = draftOf(drafts, member.name);
         const label = dict.staffRoles[member.role];
-        const country = nationLabel(lang, nation);
+        const country = nationLabel(nation);
         // A head coach already has the tenure from the coaches data.
         const known = draft.facts.some(
           (fact) =>
@@ -181,9 +180,7 @@ function addTeams(drafts: Drafts, lang: Lang): void {
   }
 }
 
-function careerFacts(summary: AthleteSummary, lang: Lang): PersonFact[] {
-  const dict = t(lang);
-
+function careerFacts(summary: AthleteSummary): PersonFact[] {
   return [
     ...(summary.titles > 0
       ? [{ label: dict.crystalGlobes, value: String(summary.titles) }]
@@ -201,7 +198,7 @@ function careerFacts(summary: AthleteSummary, lang: Lang): PersonFact[] {
   ];
 }
 
-function toCard(draft: Draft, name: string, lang: Lang): PersonCard {
+function toCard(draft: Draft, name: string): PersonCard {
   const career =
     draft.fisCompetitorId === undefined
       ? undefined
@@ -217,9 +214,9 @@ function toCard(draft: Draft, name: string, lang: Lang): PersonCard {
     ...(birthDate ? { birthDate } : {}),
     ...(career?.club ? { club: career.club } : {}),
     facts: [
-      ...(draft.summary ? careerFacts(draft.summary, lang) : []),
+      ...(draft.summary ? careerFacts(draft.summary) : []),
       ...(trophies.length > 0
-        ? [{ label: `🏆 ${t(lang).trophies}`, value: trophies.join(', ') }]
+        ? [{ label: `🏆 ${dict.trophies}`, value: trophies.join(', ') }]
         : []),
       ...draft.facts,
     ],
@@ -227,19 +224,19 @@ function toCard(draft: Draft, name: string, lang: Lang): PersonCard {
 }
 
 /** A card for every person named anywhere in the data, by person key. */
-export function buildPersonCards(lang: Lang): Map<string, PersonCard> {
+export function buildPersonCards(): Map<string, PersonCard> {
   const drafts: Drafts = new Map();
 
   addStandingsAthletes(drafts);
   addCompetitionAthletes(drafts);
   addTournamentPeople(drafts);
-  addCoaches(drafts, lang);
-  addTeams(drafts, lang);
+  addCoaches(drafts);
+  addTeams(drafts);
   return new Map(
     [...drafts.values()].flatMap((draft) =>
       [...draft.names].map(([key, name]): [string, PersonCard] => [
         key,
-        toCard(draft, name, lang),
+        toCard(draft, name),
       ]),
     ),
   );

@@ -1,6 +1,5 @@
 import { competitionHillLabel } from './hills';
-import type { Lang } from '../i18n';
-import { t } from '../i18n';
+import { dict } from '../i18n';
 import { eventPath } from './paths';
 import { isLive, listScheduled, timedSlot } from './timing';
 import type { Season } from './schema';
@@ -40,9 +39,7 @@ export interface StartAlert {
 }
 
 /** Timed, not cancelled competitions of the season (trainings skipped). */
-export function buildStartAlerts(season: Season, lang: Lang): StartAlert[] {
-  const dict = t(lang);
-
+export function buildStartAlerts(season: Season): StartAlert[] {
   return listScheduled(season, { withTraining: false })
     .filter(({ slot }) => slot.timed)
     .map(({ event, competition, slot }) => {
@@ -53,7 +50,7 @@ export function buildStartAlerts(season: Season, lang: Lang): StartAlert[] {
         start: slot.start.toISOString(),
         title: `${dict.startAlertTitle}: ${event.city}`,
         body: `${dict.kinds[competition.kind]}${hill ? ` ${hill}` : ''}. ${dict.startAlertBody}`,
-        url: eventPath(lang, season.id, event.slug),
+        url: eventPath(season.id, event.slug),
       };
     });
 }

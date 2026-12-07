@@ -50,14 +50,14 @@ function alert(id: string, start: string): StartAlert {
 
 describe('buildStartAlerts', () => {
   it('describes a timed competition and links to its event page', () => {
-    const [first] = buildStartAlerts(season([competition({})]), 'pl');
+    const [first] = buildStartAlerts(season([competition({})]));
 
     expect(first).toEqual({
       id: '2026-2027/lillehammer/2026-11-21/individual/16:50',
       start: '2026-11-21T15:50:00.000Z',
       title: 'Zawody wystartowały: Lillehammer',
       body: 'Konkurs indywidualny HS140 (K123). Kliknij, aby otworzyć stronę zawodów.',
-      url: '/pl/2026-2027/lillehammer/',
+      url: '/2026-2027/lillehammer/',
     });
   });
 
@@ -69,7 +69,6 @@ describe('buildStartAlerts', () => {
         competition({ time: null, date: '2026-11-23' }),
         competition({ kind: 'qualification', date: '2026-11-24' }),
       ]),
-      'en',
     );
 
     expect(alerts.map((item) => item.id)).toEqual([

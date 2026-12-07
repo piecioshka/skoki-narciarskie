@@ -1,4 +1,4 @@
-// Shape of one entry of `/[lang]/people.json`, shared by the endpoint that
+// Shape of one entry of `/osoby.json`, shared by the endpoint that
 // writes it and the page script that reads it. Every text is already in the
 // language of the page.
 

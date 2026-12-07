@@ -1,6 +1,6 @@
 [
   {
-    "slug": "four-hills",
+    "slug": "turniej-czterech-skoczni",
     "name": "Turniej Czterech Skoczni",
     "firstEdition": 1953,
     "status": "active",
@@ -18,22 +18,10 @@
         "bischofshofen"
       ]
     },
-    "description": {
-      "pl": "Najstarszy turniej w skokach narciarskich, rozgrywany od 1953 roku na przełomie grudnia i stycznia na dwóch skoczniach w Niemczech i dwóch w Austrii. Od sezonu 1979/1980 jest częścią Pucharu Świata.",
-      "en": "The oldest ski jumping tournament, held since 1953 at the turn of December and January on two hills in Germany and two in Austria. It has been part of the World Cup since the 1979/1980 season."
-    },
-    "format": {
-      "pl": "Wygrywa zawodnik z najwyższą sumą not z czterech konkursów, a nie z punktów Pucharu Świata. Od edycji 1996/1997 pierwsza seria każdego konkursu jest rozgrywana systemem KO: 50 skoczków rywalizuje w parach, do drugiej serii awansuje 25 zwycięzców par i 5 najlepszych przegranych.",
-      "en": "The winner is the athlete with the highest total score from the four competitions, not World Cup points. Since the 1996/1997 edition the first round of every competition is a knockout: 50 jumpers compete in pairs, and the 25 pair winners plus the 5 best losers advance to the second round."
-    },
-    "prize": {
-      "pl": "Od edycji 2012/2013 zwycięzca otrzymuje statuetkę złotego orła; wcześniej nagrodą był samochód.",
-      "en": "Since the 2012/2013 edition the winner receives a golden eagle trophy; before that the prize was a car."
-    },
-    "statusNote": {
-      "pl": "W sezonie 2026/2027 odbędzie się 75. edycja, od 29 grudnia do 6 stycznia. Wszystkie cztery konkursy w jednej edycji wygrali dotąd tylko Sven Hannawald (2001/02), Kamil Stoch (2017/18) i Ryōyū Kobayashi (2018/19).",
-      "en": "The 2026/2027 season brings the 75th edition, from 29 December to 6 January. Only Sven Hannawald (2001/02), Kamil Stoch (2017/18) and Ryōyū Kobayashi (2018/19) have won all four competitions of one edition."
-    },
+    "description": "Najstarszy turniej w skokach narciarskich, rozgrywany od 1953 roku na przełomie grudnia i stycznia na dwóch skoczniach w Niemczech i dwóch w Austrii. Od sezonu 1979/1980 jest częścią Pucharu Świata.",
+    "format": "Wygrywa zawodnik z najwyższą sumą not z czterech konkursów, a nie z punktów Pucharu Świata. Od edycji 1996/1997 pierwsza seria każdego konkursu jest rozgrywana systemem KO: 50 skoczków rywalizuje w parach, do drugiej serii awansuje 25 zwycięzców par i 5 najlepszych przegranych.",
+    "prize": "Od edycji 2012/2013 zwycięzca otrzymuje statuetkę złotego orła; wcześniej nagrodą był samochód.",
+    "statusNote": "W sezonie 2026/2027 odbędzie się 75. edycja, od 29 grudnia do 6 stycznia. Wszystkie cztery konkursy w jednej edycji wygrali dotąd tylko Sven Hannawald (2001/02), Kamil Stoch (2017/18) i Ryōyū Kobayashi (2018/19).",
     "winners": [
       {
         "edition": "2025/26",
@@ -714,7 +702,7 @@
       "marks": 4
     },
     "photo": {
-      "file": "four-hills.jpg",
+      "file": "turniej-czterech-skoczni.jpg",
       "author": "Pekka Tamminen",
       "license": "CC BY 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bischofshofen_20170106_182720.jpg"
@@ -727,22 +715,10 @@
     "status": "paused",
     "hosts": ["Oslo", "Lillehammer", "Trondheim", "Vikersund"],
     "events": {},
-    "description": {
-      "pl": "Norweski cykl skoków i lotów rozgrywany w marcu w ramach Pucharu Świata od sezonu 2016/2017. Zawody odbywają się dzień po dniu, bez przerwy, na skoczniach w Oslo, Lillehammer, Trondheim i Vikersund.",
-      "en": "A Norwegian series of ski jumping and ski flying held in March within the World Cup since the 2016/2017 season. The competitions run day after day, without a break, on the hills in Oslo, Lillehammer, Trondheim and Vikersund."
-    },
-    "format": {
-      "pl": "Do klasyfikacji liczy się każdy oceniany skok: konkursy indywidualne, kwalifikacje do nich (prologi) i konkursy drużynowe. W pełnym formacie daje to 16 serii w 10 dni.",
-      "en": "Every scored jump counts towards the standings: individual competitions, their qualifications (prologues) and team competitions. The full format means 16 rounds in 10 days."
-    },
-    "prize": {
-      "pl": "Za podium całego cyklu przewidziano 60 tys. euro dla zwycięzcy, 30 tys. za drugie i 10 tys. za trzecie miejsce.",
-      "en": "The overall podium is worth 60,000 euros for the winner, 30,000 for second place and 10,000 for third."
-    },
-    "statusNote": {
-      "pl": "W 2021 roku cykl odwołano z powodu pandemii. W lipcu 2025 dyrektor Pucharu Świata Sandro Pertile poinformował, że w 2026 roku Raw Air nie zostanie rozegrany; w kalendarzu 2026/2027 też go nie ma.",
-      "en": "In 2021 the series was cancelled because of the pandemic. In July 2025 World Cup director Sandro Pertile announced that Raw Air would not be held in 2026; it is not in the 2026/2027 calendar either."
-    },
+    "description": "Norweski cykl skoków i lotów rozgrywany w marcu w ramach Pucharu Świata od sezonu 2016/2017. Zawody odbywają się dzień po dniu, bez przerwy, na skoczniach w Oslo, Lillehammer, Trondheim i Vikersund.",
+    "format": "Do klasyfikacji liczy się każdy oceniany skok: konkursy indywidualne, kwalifikacje do nich (prologi) i konkursy drużynowe. W pełnym formacie daje to 16 serii w 10 dni.",
+    "prize": "Za podium całego cyklu przewidziano 60 tys. euro dla zwycięzcy, 30 tys. za drugie i 10 tys. za trzecie miejsce.",
+    "statusNote": "W 2021 roku cykl odwołano z powodu pandemii. W lipcu 2025 dyrektor Pucharu Świata Sandro Pertile poinformował, że w 2026 roku Raw Air nie zostanie rozegrany; w kalendarzu 2026/2027 też go nie ma.",
     "winners": [
       {
         "edition": "2025",
@@ -904,22 +880,10 @@
     "events": {
       "2026-2027": ["planica"]
     },
-    "description": {
-      "pl": "Czterodniowy turniej lotów narciarskich na Letalnicy w Planicy, rozgrywany na zakończenie sezonu Pucharu Świata od sezonu 2017/2018.",
-      "en": "A four-day ski flying tournament at Letalnica in Planica, held at the end of the World Cup season since 2017/2018."
-    },
-    "format": {
-      "pl": "Liczy się suma not z siedmiu serii: jednej serii kwalifikacyjnej oraz po dwóch seriach w dwóch konkursach indywidualnych i w konkursie drużynowym. Nagroda jest przyznawana, gdy odbędą się co najmniej cztery z siedmiu serii.",
-      "en": "The total score from seven rounds counts: one qualification round and two rounds each in two individual competitions and in the team competition. The prize is awarded when at least four of the seven rounds take place."
-    },
-    "prize": {
-      "pl": "W pierwszej edycji zwycięzca otrzymał 20 tys. franków szwajcarskich, w sezonie 2025/2026 było to 20 tys. euro.",
-      "en": "In the first edition the winner received 20,000 Swiss francs; in the 2025/2026 season it was 20,000 euros."
-    },
-    "statusNote": {
-      "pl": "W sezonie 2026/2027 turniej zaplanowano na 18-21 marca.",
-      "en": "In the 2026/2027 season the tournament is scheduled for 18-21 March."
-    },
+    "description": "Czterodniowy turniej lotów narciarskich na Letalnicy w Planicy, rozgrywany na zakończenie sezonu Pucharu Świata od sezonu 2017/2018.",
+    "format": "Liczy się suma not z siedmiu serii: jednej serii kwalifikacyjnej oraz po dwóch seriach w dwóch konkursach indywidualnych i w konkursie drużynowym. Nagroda jest przyznawana, gdy odbędą się co najmniej cztery z siedmiu serii.",
+    "prize": "W pierwszej edycji zwycięzca otrzymał 20 tys. franków szwajcarskich, w sezonie 2025/2026 było to 20 tys. euro.",
+    "statusNote": "W sezonie 2026/2027 turniej zaplanowano na 18-21 marca.",
     "winners": [
       {
         "edition": "2026",
@@ -1079,22 +1043,10 @@
     "status": "ended",
     "hosts": ["Willingen"],
     "events": {},
-    "description": {
-      "pl": "Turniej na skoczni Mühlenkopfschanze w Willingen, rozgrywany w ramach Pucharu Świata w latach 2018-2021. Do 2020 roku nosił nazwę Willingen Five.",
-      "en": "A tournament on the Mühlenkopfschanze in Willingen, held within the World Cup in 2018-2021. Until 2020 it was called Willingen Five."
-    },
-    "format": {
-      "pl": "Liczyła się suma punktów ze wszystkich ocenianych serii weekendu: kwalifikacji i dwóch konkursów indywidualnych. Początkowo było to pięć serii, od 2021 roku sześć.",
-      "en": "The total from every scored round of the weekend counted: qualification and two individual competitions. At first that meant five rounds, from 2021 six."
-    },
-    "prize": {
-      "pl": "W latach 2018-2020 zwycięzca otrzymywał 25 tys. euro. W 2021 roku pula wyniosła 30 tys. euro: 15 tys. za pierwsze, 10 tys. za drugie i 5 tys. za trzecie miejsce.",
-      "en": "In 2018-2020 the winner received 25,000 euros. In 2021 the pool was 30,000 euros: 15,000 for first, 10,000 for second and 5,000 for third place."
-    },
-    "statusNote": {
-      "pl": "Wszystkie zaplanowane serie udało się rozegrać tylko w 2018 i 2019 roku.",
-      "en": "All planned rounds were completed only in 2018 and 2019."
-    },
+    "description": "Turniej na skoczni Mühlenkopfschanze w Willingen, rozgrywany w ramach Pucharu Świata w latach 2018-2021. Do 2020 roku nosił nazwę Willingen Five.",
+    "format": "Liczyła się suma punktów ze wszystkich ocenianych serii weekendu: kwalifikacji i dwóch konkursów indywidualnych. Początkowo było to pięć serii, od 2021 roku sześć.",
+    "prize": "W latach 2018-2020 zwycięzca otrzymywał 25 tys. euro. W 2021 roku pula wyniosła 30 tys. euro: 15 tys. za pierwsze, 10 tys. za drugie i 5 tys. za trzecie miejsce.",
+    "statusNote": "Wszystkie zaplanowane serie udało się rozegrać tylko w 2018 i 2019 roku.",
     "winners": [
       {
         "edition": "2021",
@@ -1186,22 +1138,10 @@
     "status": "ended",
     "hosts": ["Titisee-Neustadt"],
     "events": {},
-    "description": {
-      "pl": "Turniej na skoczni Hochfirstschanze, rozegrany 17-19 stycznia 2020 w ramach Pucharu Świata na wzór turnieju w Willingen.",
-      "en": "A tournament on the Hochfirstschanze, held on 17-19 January 2020 within the World Cup and modeled on the one in Willingen."
-    },
-    "format": {
-      "pl": "Do klasyfikacji zaliczano wyniki wszystkich ocenianych serii weekendu: kwalifikacji i dwóch konkursów indywidualnych.",
-      "en": "Results of every scored round of the weekend counted: qualification and two individual competitions."
-    },
-    "prize": {
-      "pl": "Zwycięzca otrzymał 25 tys. euro.",
-      "en": "The winner received 25,000 euros."
-    },
-    "statusNote": {
-      "pl": "Dawid Kubacki wygrał oba konkursy indywidualne, ale w turnieju był drugi, 5,4 punktu za Ryōyū Kobayashim.",
-      "en": "Dawid Kubacki won both individual competitions but finished second in the tournament, 5.4 points behind Ryōyū Kobayashi."
-    },
+    "description": "Turniej na skoczni Hochfirstschanze, rozegrany 17-19 stycznia 2020 w ramach Pucharu Świata na wzór turnieju w Willingen.",
+    "format": "Do klasyfikacji zaliczano wyniki wszystkich ocenianych serii weekendu: kwalifikacji i dwóch konkursów indywidualnych.",
+    "prize": "Zwycięzca otrzymał 25 tys. euro.",
+    "statusNote": "Dawid Kubacki wygrał oba konkursy indywidualne, ale w turnieju był drugi, 5,4 punktu za Ryōyū Kobayashim.",
     "winners": [
       {
         "edition": "2020",
@@ -1242,22 +1182,10 @@
     "status": "ended",
     "hosts": ["Wisła", "Szczyrk", "Zakopane"],
     "events": {},
-    "description": {
-      "pl": "Turniej rozegrany w styczniu 2024 w ramach Pucharu Świata 2023/2024 na polskich skoczniach w Wiśle, Szczyrku i Zakopanem.",
-      "en": "A tournament held in January 2024 within the 2023/2024 World Cup on the Polish hills in Wisła, Szczyrk and Zakopane."
-    },
-    "format": {
-      "pl": "Prowadzono klasyfikację drużynową: liczyły się wyniki dwóch najlepszych reprezentantów kraju z kwalifikacji i konkursów indywidualnych oraz konkurs duetów i konkurs drużynowy, razem siedem zawodów.",
-      "en": "The standings were for teams: results of a country's two best athletes in qualifications and individual competitions counted, plus the super team and team competitions, seven events in total."
-    },
-    "prize": {
-      "pl": "Zwycięska reprezentacja otrzymała 50 tys. euro.",
-      "en": "The winning national team received 50,000 euros."
-    },
-    "statusNote": {
-      "pl": "Polska zajęła w turnieju szóste miejsce.",
-      "en": "Poland finished sixth in the tournament."
-    },
+    "description": "Turniej rozegrany w styczniu 2024 w ramach Pucharu Świata 2023/2024 na polskich skoczniach w Wiśle, Szczyrku i Zakopanem.",
+    "format": "Prowadzono klasyfikację drużynową: liczyły się wyniki dwóch najlepszych reprezentantów kraju z kwalifikacji i konkursów indywidualnych oraz konkurs duetów i konkurs drużynowy, razem siedem zawodów.",
+    "prize": "Zwycięska reprezentacja otrzymała 50 tys. euro.",
+    "statusNote": "Polska zajęła w turnieju szóste miejsce.",
     "winners": [
       {
         "edition": "2024",
@@ -1289,7 +1217,7 @@
     }
   },
   {
-    "slug": "nordic-tournament",
+    "slug": "turniej-nordycki",
     "name": "Turniej Nordycki",
     "firstEdition": 1997,
     "status": "ended",
@@ -1300,26 +1228,17 @@
       "marks": 4
     },
     "photo": {
-      "file": "nordic-tournament.jpg",
+      "file": "turniej-nordycki.jpg",
       "author": "sdbj",
       "license": "CC BY 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lahti_skijumps.jpg"
     },
     "hosts": ["Lahti", "Kuopio", "Lillehammer", "Oslo"],
     "events": {},
-    "description": {
-      "pl": "Turniej rozgrywany w latach 1997-2010 w pierwszej połowie marca na skoczniach w Norwegii, Finlandii i Szwecji, na wzór Turnieju Czterech Skoczni.",
-      "en": "A tournament held in 1997-2010 in the first half of March on hills in Norway, Finland and Sweden, modeled on the Four Hills Tournament."
-    },
-    "format": {
-      "pl": "Wygrywał zawodnik z największą sumą punktów za skoki we wszystkich konkursach turnieju, tak jak w Turnieju Czterech Skoczni.",
-      "en": "The winner was the athlete with the highest total of points for jumps in all competitions of the tournament, as in the Four Hills Tournament."
-    },
+    "description": "Turniej rozgrywany w latach 1997-2010 w pierwszej połowie marca na skoczniach w Norwegii, Finlandii i Szwecji, na wzór Turnieju Czterech Skoczni.",
+    "format": "Wygrywał zawodnik z największą sumą punktów za skoki we wszystkich konkursach turnieju, tak jak w Turnieju Czterech Skoczni.",
     "prize": null,
-    "statusNote": {
-      "pl": "Najwięcej edycji, trzy, wygrał Adam Małysz, który ma też najwięcej wygranych konkursów turnieju (10). Ostatnia edycja odbyła się w 2010 roku.",
-      "en": "Adam Małysz won the most editions, three, and also the most competitions of the tournament (10). The last edition took place in 2010."
-    },
+    "statusNote": "Najwięcej edycji, trzy, wygrał Adam Małysz, który ma też najwięcej wygranych konkursów turnieju (10). Ostatnia edycja odbyła się w 2010 roku.",
     "winners": [
       {
         "edition": "2010",
@@ -1581,19 +1500,10 @@
     },
     "hosts": ["Willingen", "Klingenthal", "Oberstdorf"],
     "events": {},
-    "description": {
-      "pl": "Zawody rozgrywane w latach 2009-2013 w lutym na trzech niemieckich skoczniach: w Willingen, Klingenthal i na skoczni mamuciej w Oberstdorfie. Składały się z konkursów indywidualnych i drużynowych Pucharu Świata.",
-      "en": "An event held in 2009-2013 in February on three German hills: in Willingen, Klingenthal and on the flying hill in Oberstdorf. It consisted of individual and team World Cup competitions."
-    },
-    "format": {
-      "pl": "Prowadzono wyłącznie klasyfikację drużynową. Liczyły się punkty za odległość i styl zdobyte w zawodach, a nie punkty Pucharu Świata.",
-      "en": "Only team standings were kept. Points for distance and style scored in the competitions counted, not World Cup points."
-    },
+    "description": "Zawody rozgrywane w latach 2009-2013 w lutym na trzech niemieckich skoczniach: w Willingen, Klingenthal i na skoczni mamuciej w Oberstdorfie. Składały się z konkursów indywidualnych i drużynowych Pucharu Świata.",
+    "format": "Prowadzono wyłącznie klasyfikację drużynową. Liczyły się punkty za odległość i styl zdobyte w zawodach, a nie punkty Pucharu Świata.",
     "prize": null,
-    "statusNote": {
-      "pl": "Trzy z pięciu edycji wygrała Austria.",
-      "en": "Austria won three of the five editions."
-    },
+    "statusNote": "Trzy z pięciu edycji wygrała Austria.",
     "winners": [
       {
         "edition": "2013",

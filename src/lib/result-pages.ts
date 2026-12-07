@@ -29,7 +29,7 @@ export interface ResultRow {
 }
 
 export interface ResultPage {
-  /** Last part of the address, e.g. `individual-2026-12-05-round-1`. */
+  /** Last part of the address, e.g. `indywidualny-2026-12-05-seria-1`. */
   slug: string;
   competition: Competition;
   /** Number of the training jump or the round; absent for full results. */
@@ -218,7 +218,7 @@ function pagesOf(
 
   return [
     ...rounds.map((round) => ({
-      slug: `${base}-round-${round}`,
+      slug: `${base}-seria-${round}`,
       competition,
       round,
       sourceUrl,
@@ -233,6 +233,16 @@ function pagesOf(
   ];
 }
 
+/** Polish words for the kinds of competition, used in page addresses. */
+const KIND_SLUGS: Record<Competition['kind'], string> = {
+  training: 'trening',
+  qualification: 'kwalifikacje',
+  individual: 'indywidualny',
+  team: 'druzynowy',
+  'super-team': 'duety',
+  'mixed-team': 'mieszany',
+};
+
 /** Every result page of an event, in the order of the program. */
 export function buildResultPages(
   event: SeasonEvent,
@@ -241,14 +251,14 @@ export function buildResultPages(
   const used = new Map<string, number>();
 
   return event.competitions.flatMap((competition) => {
-    const name = `${competition.kind}-${competition.date}`;
+    const name = `${KIND_SLUGS[competition.kind]}-${competition.date}`;
     const count = (used.get(name) ?? 0) + 1;
 
     used.set(name, count);
     // A postponed competition may share its day with another of its kind.
     return pagesOf(
       competition,
-      count === 1 ? name : `${name}-no-${count}`,
+      count === 1 ? name : `${name}-nr-${count}`,
       lookups,
     );
   });

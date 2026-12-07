@@ -4,7 +4,7 @@ test.describe('person card', () => {
   test('hovering an athlete in the standings shows the card', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     // The hover handler exists only once the page script has run.
     await page.waitForLoadState('load');
 
@@ -32,7 +32,7 @@ test.describe('person card', () => {
     page,
   }) => {
     await page.setViewportSize({ width: 400, height: 700 });
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     await page.waitForLoadState('load');
 
     const person = page.locator('.table__row .person').last();
@@ -63,7 +63,7 @@ test.describe('person card', () => {
   test('keyboard focus shows the card and Escape hides it', async ({
     page,
   }) => {
-    await page.goto('/en/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     await page.waitForLoadState('load');
 
     const card = page.locator('#person-card');
@@ -74,14 +74,14 @@ test.describe('person card', () => {
       .focus();
     await expect(card).toBeVisible();
     await expect(
-      card.locator('.person-card__fact', { hasText: 'Born' }),
+      card.locator('.person-card__fact', { hasText: 'Data urodzenia' }),
     ).toContainText('1987-05-25');
     await page.keyboard.press('Escape');
     await expect(card).toBeHidden();
   });
 
   test('a coach gets a card with the teams led', async ({ page }) => {
-    await page.goto('/pl/nations/pol/');
+    await page.goto('/kraje/pol/');
     await page.waitForLoadState('load');
     await page.locator('.js-season-select').selectOption('2010-2011');
 
@@ -93,7 +93,7 @@ test.describe('person card', () => {
   });
 
   test('a finished season shows the age at its end', async ({ page }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
 
     const row = page.locator('.table__row', { hasText: 'Kamil Stoch' });
     const header = page.getByRole('columnheader', { name: 'Wiek' });
@@ -112,7 +112,7 @@ test.describe('person card', () => {
   test('the running season shows the age of today', async ({ page }) => {
     // Stephan Embacher was born on 2006-01-12.
     await page.clock.setFixedTime(new Date('2027-01-11T12:00:00'));
-    await page.goto('/pl/2026-2027/standings/');
+    await page.goto('/2026-2027/klasyfikacja/');
 
     const age = page
       .locator('.table__row', { hasText: 'Stephan Embacher' })
@@ -128,7 +128,7 @@ test.describe('person card', () => {
   });
 
   test('the standings sort by age and back by rank', async ({ page }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     await page.waitForLoadState('load');
 
     const rank = page.getByRole('columnheader', { name: 'Miejsce' });

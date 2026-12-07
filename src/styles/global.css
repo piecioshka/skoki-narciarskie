@@ -189,11 +189,6 @@ body {
   background: var(--pal-button-bg);
 }
 
-.icon-button--flag {
-  font-size: 1.25rem;
-  line-height: 1;
-}
-
 .icon--bell,
 .icon-button--alerts[data-state='on'] .icon--bell-off {
   display: none;

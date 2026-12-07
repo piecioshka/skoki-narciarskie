@@ -29,7 +29,7 @@ function entry(id: string, overrides: Partial<Entry> = {}): Entry {
     kind: 'start',
     title: `Zawody wystartowały: ${id}`,
     body: 'Konkurs indywidualny HS140 (K123). Kliknij, aby otworzyć stronę zawodów.',
-    url: '/pl/2026-2027/lillehammer/',
+    url: '/2026-2027/lillehammer/',
     outcome: 'shown',
     ...overrides,
   };
@@ -56,7 +56,7 @@ test.describe('alerts page', () => {
   test('names the page before the site and links to the switches first', async ({
     page,
   }) => {
-    await page.goto('/pl/alerts/');
+    await page.goto('/alerty/');
 
     await expect(page).toHaveTitle('Alerty | Skoki narciarskie');
     await expect(page.locator('h1')).toHaveCount(1);
@@ -64,13 +64,13 @@ test.describe('alerts page', () => {
     // The link to the switches stands above the log.
     await expect(
       page.locator('main .alert-log').locator('xpath=preceding::a[1]'),
-    ).toHaveAttribute('href', '/pl/notifications/');
+    ).toHaveAttribute('href', '/powiadomienia/');
     await page.locator('#alerts-to-notifications').click();
-    await expect(page).toHaveURL(/\/pl\/notifications\/$/);
+    await expect(page).toHaveURL(/\/powiadomienia\/$/);
   });
 
   test('is an empty log without switches at first', async ({ page }) => {
-    await page.goto('/pl/alerts/');
+    await page.goto('/alerty/');
 
     await expect(page.locator('#alert-log-empty')).toHaveText(
       'Dziennik jest pusty: żadne powiadomienie się jeszcze nie pokazało.',
@@ -84,13 +84,13 @@ test.describe('alerts page', () => {
   test('shows a notification that fired on another page', async ({ page }) => {
     await mockNotifications(page, 'granted');
     await saveChoice(page, true);
-    await openAt(page, '/pl/', JUST_AFTER_START);
+    await openAt(page, '/', JUST_AFTER_START);
     await expect
       .poll(() => createdNotifications(page))
       .toEqual([START_NOTIFICATION]);
 
     await page.locator('#alerts-link').click();
-    await expect(page).toHaveURL(/\/pl\/alerts\/$/);
+    await expect(page).toHaveURL(/\/alerty\/$/);
     await expect(rows(page)).toHaveCount(1);
 
     const row = rows(page).first();
@@ -107,13 +107,13 @@ test.describe('alerts page', () => {
     );
     await expect(page.locator('#alert-log-empty')).toBeHidden();
     await row.getByRole('link', { name: START_NOTIFICATION.title }).click();
-    await expect(page).toHaveURL(/\/pl\/2026-2027\/lillehammer\/$/);
+    await expect(page).toHaveURL(/\/2026-2027\/lillehammer\/$/);
   });
 
   test('logs a notification the browser refused to show', async ({ page }) => {
     await mockNotifications(page, 'granted', { failing: true });
     await saveChoice(page, true);
-    await openAt(page, '/pl/alerts/', JUST_AFTER_START);
+    await openAt(page, '/alerty/', JUST_AFTER_START);
 
     await expect(rows(page)).toHaveCount(1);
     await expect(rows(page).first().locator('.badge').nth(1)).toHaveText(
@@ -128,7 +128,7 @@ test.describe('alerts page', () => {
       entry('Ruka', { at: '2026-11-20T17:00:00.000Z' }),
       entry('Wisła', { at: '2026-11-19T15:00:00.000Z', outcome: 'error' }),
     ]);
-    await openAt(page, '/pl/alerts/', JUST_AFTER_START);
+    await openAt(page, '/alerty/', JUST_AFTER_START);
 
     await expect(rows(page).locator('.alert-log__title')).toHaveText([
       START_NOTIFICATION.title,
@@ -149,7 +149,7 @@ test.describe('alerts page', () => {
       page,
       Array.from({ length: 200 }, (_, index) => entry(`old-${index}`)),
     );
-    await openAt(page, '/pl/alerts/', JUST_AFTER_START);
+    await openAt(page, '/alerty/', JUST_AFTER_START);
 
     await expect(rows(page).first().locator('.alert-log__title')).toHaveText(
       START_NOTIFICATION.title,
@@ -162,7 +162,7 @@ test.describe('alerts page', () => {
 
   test('clears the log', async ({ page }) => {
     await saveLog(page, [entry('Ruka'), entry('Wisła')]);
-    await page.goto('/pl/alerts/');
+    await page.goto('/alerty/');
     await expect(rows(page)).toHaveCount(2);
 
     await page.getByRole('button', { name: 'Wyczyść dziennik' }).click();
@@ -181,7 +181,7 @@ test.describe('alerts page', () => {
       entry('Ruka', { url: 'https://example.com/' }),
       entry('Wisła', { kind: 'weather' }),
     ]);
-    await page.goto('/pl/alerts/');
+    await page.goto('/alerty/');
 
     await expect(rows(page)).toHaveCount(1);
     await expect(rows(page).first()).toContainText('Zawody wystartowały: Ruka');
@@ -189,7 +189,7 @@ test.describe('alerts page', () => {
   });
 
   test('follows a notification shown in another tab', async ({ page }) => {
-    await page.goto('/pl/alerts/');
+    await page.goto('/alerty/');
     await expect(rows(page)).toHaveCount(0);
 
     // What the browser does in this tab when another one writes the log.
@@ -205,35 +205,17 @@ test.describe('alerts page', () => {
     await expect(rows(page)).toHaveCount(1);
   });
 
-  test('has English texts', async ({ page }) => {
-    await saveLog(page, [entry('Ruka')]);
-    await page.goto('/en/alerts/');
-
-    await expect(page).toHaveTitle('Alerts | Ski Jumping');
-    await expect(rows(page).first().locator('.badge')).toHaveText([
-      'Competition start',
-      'Shown',
-    ]);
-    await expect(
-      page.getByRole('button', { name: 'Clear the log' }),
-    ).toBeVisible();
-    await expect(page.locator('#alerts-to-notifications')).toHaveAttribute(
-      'href',
-      '/en/notifications/',
-    );
-  });
-
   test('is reached by a text link in the footer of every page', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/');
+    await page.goto('/2026-2027/');
 
     const link = page.locator('.footer a#alerts-link');
 
     await expect(link).toHaveText('Alerty');
     await expect(link.locator('svg')).toHaveCount(0);
     await link.click();
-    await expect(page).toHaveURL(/\/pl\/alerts\/$/);
+    await expect(page).toHaveURL(/\/alerty\/$/);
   });
 });
 
@@ -241,7 +223,7 @@ test.describe('layout of the alerts page', () => {
   const longEntries = [
     entry('Garmisch-Partenkirchen', {
       body: 'Kwalifikacje do konkursu indywidualnego na skoczni HS142 (K125) Große Olympiaschanze. Kliknij, aby otworzyć stronę zawodów.',
-      url: '/pl/2026-2027/garmisch-partenkirchen/',
+      url: '/2026-2027/garmisch-partenkirchen/',
     }),
     entry('Titisee-Neustadt-Hochfirstschanze-Schwarzwald', {
       outcome: 'error',
@@ -255,7 +237,7 @@ test.describe('layout of the alerts page', () => {
       }) => {
         await saveLog(page, entries);
         await page.setViewportSize({ width, height: 900 });
-        await page.goto('/pl/alerts/');
+        await page.goto('/alerty/');
         await expect(rows(page)).toHaveCount(entries.length);
 
         const overflow = await page.evaluate(

@@ -1,16 +1,14 @@
 ---
-import type { Lang } from '../i18n';
 import { getChannelIds, getChannels, watchPanelId } from '../lib/links';
 import type { Competition, Season, SeasonEvent } from '../lib/schema';
 import WatchPanel from './WatchPanel.astro';
 
 interface Props {
-  lang: Lang;
   season: Season;
   items: { event: SeasonEvent; competition: Competition }[];
 }
 
-const { lang, season, items } = Astro.props;
+const { season, items } = Astro.props;
 // One panel per distinct channel set; cards clone it when first opened.
 const panels = new Map(
   items
@@ -25,6 +23,6 @@ const panels = new Map(
 
 {[...panels].map(([id, channels]) => (
   <template id={id}>
-    <WatchPanel lang={lang} channels={channels} standalone />
+    <WatchPanel channels={channels} standalone />
   </template>
 ))}

@@ -40,11 +40,11 @@ Strona jest w pełni statyczna (Astro, `output: 'static'`). Build nie zna bież�
 - `src/lib/schedule.ts` - lista konkursów, najbliższy konkurs, fazy (`upcoming`, `today`, `live`, `finished`)
 - `src/lib/ics.ts` - kalendarz ICS
 - `src/lib/links.ts` - adresy FIS i nadawców
-- `src/i18n/` - słowniki `pl` i `en`
+- `src/i18n/` - teksty interfejsu (tylko polskie)
 - `src/scripts/app.ts` - skrypt przeglądarkowy: godziny w strefie widza, fazy, odliczanie, motyw, skróty
 - `src/scripts/start-alerts.ts` i `src/lib/start-alerts.ts` - powiadomienia przeglądarki o starcie zawodów, dzwonek i przełącznik
 - `src/scripts/alert-log.ts` i `src/lib/alert-log.ts` - dziennik pokazanych powiadomień
-- `src/pages/[lang]/` - widoki: strona główna, terminarz sezonu, strona zawodów, endpoint `calendar.ics`
+- `src/pages/` - widoki: strona główna, terminarz sezonu, strona zawodów, endpoint `kalendarz.ics`
 - `e2e/specs/` - testy Playwright z podmienionym zegarem
 - `src/data/standings/` - klasyfikacja generalna, jeden plik na sezon
 - `src/data/nations-cup/` - Puchar Narodów, jeden plik na sezon
@@ -56,35 +56,35 @@ Strona jest w pełni statyczna (Astro, `output: 'static'`). Build nie zna bież�
 
 Trasy:
 
-- `/` - przekierowanie na `/pl/` albo `/en/`
-- `/[lang]/` - najbliższy konkurs i trzy kolejne zawody
-- `/[lang]/[season]/` - terminarz sezonu
-- `/[lang]/[season]/[event]/` - program zawodów
-- `/[lang]/[season]/[event]/results/[page]/` - wyniki treningu, kwalifikacji, serii i konkursu
-- `/[lang]/[season]/[event]/summary/` - podsumowanie zakończonych zawodów
-- `/[lang]/[season]/calendar.ics` - kalendarz
-- `/[lang]/[season]/standings/` - klasyfikacja generalna
-- `/[lang]/[season]/nations-cup/` - Puchar Narodów
-- `/[lang]/[season]/polish-team/` - kadry A i B ze sztabem
-- `/[lang]/[season]/gallery/` - galeria odręcznych programów
-- `/[lang]/tournaments/` i `/[lang]/tournaments/[slug]/` - lista i profile turniejów
-- `/[lang]/hills/` i `/[lang]/hills/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
-- `/[lang]/nations/` i `/[lang]/nations/[kod]/` - reprezentacje
-- `/[lang]/countdown/` - odliczanie do najbliższego konkursu na cały ekran
-- `/[lang]/people.json` - dane dymków osób
-- `/[lang]/credits/` - autorzy zdjęć
-- `/[lang]/rules/` - zasady skoków ze schematami
-- `/[lang]/notifications/` - przełączniki powiadomień
-- `/[lang]/alerts/` - dziennik pokazanych powiadomień
+- `/` - najbliższy konkurs i trzy kolejne zawody
+- `/[sezon]/` - terminarz sezonu
+- `/[sezon]/[zawody]/` - program zawodów
+- `/[sezon]/[zawody]/wyniki/[strona]/` - wyniki treningu, kwalifikacji, serii i konkursu (np. `indywidualny-2026-11-28-seria-1`)
+- `/[sezon]/[zawody]/podsumowanie/` - podsumowanie zakończonych zawodów
+- `/[sezon]/kalendarz.ics` - kalendarz
+- `/[sezon]/klasyfikacja/` - klasyfikacja generalna
+- `/[sezon]/puchar-narodow/` - Puchar Narodów
+- `/[sezon]/galeria/` - galeria odręcznych programów
+- `/turnieje/` i `/turnieje/[slug]/` - lista i profile turniejów
+- `/skocznie/` i `/skocznie/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
+- `/kraje/` i `/kraje/[kod]/` - reprezentacje, kadry A i B Polski ze sztabem na `/kraje/pol/`
+- `/odliczanie/` - odliczanie do najbliższego konkursu na cały ekran
+- `/osoby.json` - dane dymków osób
+- `/zrodla/` - autorzy zdjęć
+- `/zasady/` - zasady skoków ze schematami
+- `/powiadomienia/` - przełączniki powiadomień
+- `/alerty/` - dziennik pokazanych powiadomień
+
+Strona jest tylko po polsku. Dawne adresy z prefiksem `/pl/` albo `/en/` i angielskimi członami (np. `/pl/2026-2027/standings/`) trafiają na stronę 404, której skrypt (`src/scripts/legacy-redirect.ts`, mapa w `src/lib/legacy-paths.ts`) przenosi je pod nowy adres. Kalendarza ICS to nie dotyczy: subskrypcja starego adresu `calendar.ics` przestaje działać.
 
 ## Powiadomienia i alerty
 
 Strona jest statyczna, więc powiadomienie o starcie zawodów pokazuje przeglądarka i tylko wtedy, gdy strona jest otwarta w którejś karcie. Dwie strony mają rozdzielone role:
 
-- `/[lang]/notifications/` to wyłącznie ustawienia: każdy rodzaj powiadomienia ma wiersz z nazwą, podpowiedzią i przełącznikiem `<button aria-pressed>`. Włączenie prosi o zgodę przeglądarki (`Notification.requestPermission()`); gdy przeglądarka blokuje powiadomienia albo ich nie obsługuje, przełącznik jest wyłączony, a podpowiedź mówi dlaczego. Strona nie pokazuje historii.
-- `/[lang]/alerts/` to wyłącznie dziennik: pokazane powiadomienia od najnowszych, z czasem, rodzajem, treścią i wynikiem (`shown` albo `error`), plus przycisk czyszczenia. Strona nie ma przełączników.
+- `/powiadomienia/` to wyłącznie ustawienia: każdy rodzaj powiadomienia ma wiersz z nazwą, podpowiedzią i przełącznikiem `<button aria-pressed>`. Włączenie prosi o zgodę przeglądarki (`Notification.requestPermission()`); gdy przeglądarka blokuje powiadomienia albo ich nie obsługuje, przełącznik jest wyłączony, a podpowiedź mówi dlaczego. Strona nie pokazuje historii.
+- `/alerty/` to wyłącznie dziennik: pokazane powiadomienia od najnowszych, z czasem, rodzajem, treścią i wynikiem (`shown` albo `error`), plus przycisk czyszczenia. Strona nie ma przełączników.
 - Obie strony linkują do siebie w pierwszych liniach.
-- Dzwonek w górnym pasku jest linkiem do `/[lang]/notifications/` (dzwonek, gdy powiadomienia są włączone, przekreślony, gdy są wyłączone albo zablokowane; stan także w `aria-label` i `title`). Do dziennika prowadzi zwykły link tekstowy w stopce.
+- Dzwonek w górnym pasku jest linkiem do `/powiadomienia/` (dzwonek, gdy powiadomienia są włączone, przekreślony, gdy są wyłączone albo zablokowane; stan także w `aria-label` i `title`). Do dziennika prowadzi zwykły link tekstowy w stopce.
 
 Wybór przełącznika i dziennik trzyma `localStorage` (klucze w `STORAGE_KEYS` w `src/config.ts`); dziennik ma wersjonowany klucz i mieści 200 ostatnich wpisów. Zmiana z innej karty dochodzi przez zdarzenie `storage`.
 
@@ -157,7 +157,7 @@ Pole `officials` wydarzenia w pliku sezonu: `role` (`technical-delegate`, `techn
 
 ## Skocznie
 
-`src/data/hills.json` zawiera parametry, oficjalny rekord mężczyzn i ciekawostki (po polsku i angielsku) każdej skoczni. Skocznia jest przypisana do zawodów polem `eventSlug`, więc te same dane obsługują kolejne sezony. Wartości niepotwierdzone w źródle mają `null` i nie są pokazywane.
+`src/data/hills.json` zawiera parametry, oficjalny rekord mężczyzn i ciekawostki każdej skoczni. Skocznia jest przypisana do zawodów polem `eventSlug`, więc te same dane obsługują kolejne sezony. Wartości niepotwierdzone w źródle mają `null` i nie są pokazywane.
 
 ## Turnieje
 
@@ -165,11 +165,11 @@ Pole `officials` wydarzenia w pliku sezonu: `role` (`technical-delegate`, `techn
 
 ## Zdjęcia i portrety
 
-Zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach; wyjątkiem są portrety zawodników z FIS (opis niżej). Autor, licencja i adres źródła są zapisane przy każdym pliku, a strona `/[lang]/credits/` wypisuje je wszystkie.
+Zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach; wyjątkiem są portrety zawodników z FIS (opis niżej). Autor, licencja i adres źródła są zapisane przy każdym pliku, a strona `/zrodla/` wypisuje je wszystkie.
 
 - skocznie: `src/assets/hills/`, opis w polu `photo` w `src/data/hills.json`
 - turnieje: `src/assets/tournaments/`, pole `photo` w `src/data/tournaments.json`; bez zdjęcia pokazywany jest rysowany baner
-- zawody: `src/assets/events/`, opis w `src/data/event-photos.json` pod slugiem zawodów (`file`, podpis `caption` po polsku i angielsku, autor, licencja, adres źródła). To zdjęcie z konkursu rozegranego w tym miejscu, zwykle z wcześniejszej edycji, dlatego podpis mówi, z którego roku; pokazuje je strona zawodów każdego sezonu i podsumowanie. Zawody bez wpisu nie mają zdjęcia
+- zawody: `src/assets/events/`, opis w `src/data/event-photos.json` pod slugiem zawodów (`file`, podpis `caption`, autor, licencja, adres źródła). To zdjęcie z konkursu rozegranego w tym miejscu, zwykle z wcześniejszej edycji, dlatego podpis mówi, z którego roku; pokazuje je strona zawodów każdego sezonu i podsumowanie. Zawody bez wpisu nie mają zdjęcia
 - osoby: `src/assets/people/`, indeks w `src/data/avatars.json` pod kluczem z nazwiska bez znaków diakrytycznych (`piotr zyla`); osoba bez zdjęcia dostaje kółko z inicjałami
 
 Portret z Commons trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika.
@@ -183,13 +183,13 @@ Klucz osoby nie rozróżnia transliteracji: `Hoerl` i `Hörl` albo `Haare` i `H�
 Najechanie kursorem na osobę z portretem (albo fokus klawiaturą na jej linku) pokazuje dymek: większe zdjęcie, kraj, datę urodzenia, klub i osiągnięcia. `Esc` go chowa.
 
 - dane składa `src/lib/person-cards.ts` z klasyfikacji, `careers.json`, turniejów, kadr i trenerów, raz na język
-- trafiają do jednego pliku na język, `/[lang]/people.json` (`src/pages/[lang]/people.json.ts`), który skrypt strony pobiera dopiero przy pierwszym najechaniu
+- trafiają do jednego pliku, `/osoby.json` (`src/pages/osoby.json.ts`), który skrypt strony pobiera dopiero przy pierwszym najechaniu
 - `src/scripts/person-card.ts` wiąże dymek z każdym elementem `data-person` (dodaje go komponent `Avatar`); nowe miejsce z portretem dostaje dymek bez dodatkowej pracy
 - dymek to popover pozycjonowany przez CSS anchor positioning (`.person-card` w `global.css`), bez liczenia pozycji w JS; przeglądarka bez tej funkcji po prostu go nie pokazuje
 
 ## Reprezentacje
 
-Strony `/[lang]/nations/` i `/[lang]/nations/[kod]/` nie mają własnych danych: `src/lib/nations.ts` sumuje punkty z plików klasyfikacji (od 2000/2001), liczy Kryształowe Kule, zwycięstwa w turniejach oraz zwycięstwa, podia i wyniki drużynowe z zaimportowanych sezonów. Lista krajów jest ponumerowana według punktów i sortuje się po miejscu, Kryształowych Kulach i punktach (pierwsze kliknięcie w kule albo punkty daje największe wartości na górze).
+Strony `/kraje/` i `/kraje/[kod]/` nie mają własnych danych: `src/lib/nations.ts` sumuje punkty z plików klasyfikacji (od 2000/2001), liczy Kryształowe Kule, zwycięstwa w turniejach oraz zwycięstwa, podia i wyniki drużynowe z zaimportowanych sezonów. Lista krajów jest ponumerowana według punktów i sortuje się po miejscu, Kryształowych Kulach i punktach (pierwsze kliknięcie w kule albo punkty daje największe wartości na górze).
 
 ## Mapy
 
@@ -201,8 +201,8 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 
 - parsery są w `src/lib/fis-results.ts`; `pdftotext` przesuwa miejsce, nazwisko i skoki zawodnika między liniami, dlatego parser szuka tokenów w bloku zawodnika, a nie stałych kolumn. Testy czytają wycinki prawdziwych PDF-ów z `src/lib/fixtures/`
 - wyniki oficjalnego treningu (PDF "Results Training") ten sam skrypt zapisuje do `src/data/trainings/<sezon>/<zawody>-<data>.json`. Parser `src/lib/fis-training.ts` czyta `pdftotext -tsv`, czyli słowa z położeniem na stronie. W części PDF-ów FIS podaje tylko pierwszą serię
-- strony `/[lang]/[sezon]/[zawody]/results/[strona]/` mają wyniki każdego treningu, kwalifikacji, każdej serii i całego konkursu; powstają z tych plików (`src/lib/result-pages.ts`), a program zawodów do nich linkuje
-- strona `/[lang]/[sezon]/[zawody]/summary/` powstaje dla zawodów, których każdy rozegrany konkurs ma plik wyników (`hasEventSummary`), i wtedy strona zawodów dostaje przycisk "Podsumowanie zawodów"
+- strony `/[sezon]/[zawody]/wyniki/[strona]/` mają wyniki każdego treningu, kwalifikacji, każdej serii i całego konkursu; powstają z tych plików (`src/lib/result-pages.ts`), a program zawodów do nich linkuje
+- strona `/[sezon]/[zawody]/podsumowanie/` powstaje dla zawodów, których każdy rozegrany konkurs ma plik wyników (`hasEventSummary`), i wtedy strona zawodów dostaje przycisk "Podsumowanie zawodów"
 - treść liczy `src/lib/event-summary.ts`: podia, miejsca Polaków (także w kwalifikacjach), zmiany w klasyfikacji generalnej i Pucharze Narodów względem stanu sprzed zawodów, wpadki, najwyższe noty sędziów, najdłuższe skoki, największe awanse i spadki w serii finałowej, najmłodszy i najstarszy zawodnik z punktami
 - wpadka to zawodnik z czołowej dziesiątki klasyfikacji generalnej sprzed zawodów (przed pierwszymi zawodami sezonu: z końcowej tabeli poprzedniego), który odpadł w kwalifikacjach albo nie wszedł do serii finałowej, oraz każdy, kto po pierwszej serii był w czołowej szóstce i spadł o co najmniej 8 miejsc
 - teksty strony są w `src/i18n/summary.ts`; powody dyskwalifikacji FIS podaje po angielsku, tłumaczenia dopisuje się w `reasons`
@@ -218,7 +218,7 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 
 ## Zasady
 
-Treść strony z zasadami jest w `src/i18n/rules.ts`, a schematy (przekrój skoczni, wzór noty, noty sędziów, wiatr) są rysowane w `src/pages/[lang]/rules/index.astro` jako SVG i HTML stylowane klasami.
+Treść strony z zasadami jest w `src/i18n/rules.ts`, a schematy (przekrój skoczni, wzór noty, noty sędziów, wiatr) są rysowane w `src/pages/zasady/index.astro` jako SVG i HTML stylowane klasami.
 
 ## Galeria odręcznych programów
 

@@ -1,5 +1,5 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import { formatThousands } from '../lib/hills';
 import { getNationFlag, getNationName } from '../lib/links';
 import { getNations, type NationSummary } from '../lib/nations';
@@ -7,12 +7,10 @@ import { nationPath } from '../lib/paths';
 import SortButton from './SortButton.astro';
 
 interface Props {
-  lang: Lang;
   nations: NationSummary[];
 }
 
-const { lang, nations } = Astro.props;
-const dict = t(lang);
+const { nations } = Astro.props;
 // The place among all countries by World Cup points, also in a table that
 // shows only one continent.
 const ranks = new Map(
@@ -71,8 +69,8 @@ const ranks = new Map(
             {ranks.get(nation.nation)}
           </td>
           <td class="table__cell">
-            <a class="table__link" href={nationPath(lang, nation.nation)}>
-              {`${getNationFlag(nation.nation)} ${getNationName(lang, nation.nation)}`}
+            <a class="table__link" href={nationPath(nation.nation)}>
+              {`${getNationFlag(nation.nation)} ${getNationName(nation.nation)}`}
             </a>
           </td>
           <td class="table__cell table__cell--number">

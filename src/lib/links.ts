@@ -149,12 +149,12 @@ export function getNationCountryCode(nation: string): string | undefined {
   return FIS_NATIONS[nation];
 }
 
-/** Country name for a FIS nation code in the given language. */
-export function getNationName(lang: string, nation: string): string {
+/** Polish name of the country of a FIS nation code. */
+export function getNationName(nation: string): string {
   const countryCode = FIS_NATIONS[nation];
 
   return countryCode
-    ? (new Intl.DisplayNames([lang], { type: 'region' }).of(countryCode) ??
+    ? (new Intl.DisplayNames(['pl'], { type: 'region' }).of(countryCode) ??
         nation)
     : nation;
 }

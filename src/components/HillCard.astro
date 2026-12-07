@@ -1,5 +1,5 @@
 ---
-import { t, type Lang } from '../i18n';
+import { dict } from '../i18n';
 import {
   formatNumber,
   formatThousands,
@@ -10,13 +10,11 @@ import { getNationFlag } from '../lib/links';
 import type { Hill } from '../lib/schema';
 
 interface Props {
-  lang: Lang;
   hill: Hill;
 }
 
-const { lang, hill } = Astro.props;
-const dict = t(lang);
-const num = (value: number): string => formatNumber(value, lang);
+const { hill } = Astro.props;
+const num = (value: number): string => formatNumber(value);
 const rows = [
   [dict.hillKPoint, `${num(hill.kPoint)} m`],
   [dict.hillHs, `${num(hill.hillSize)} m`],
@@ -48,7 +46,7 @@ const rows = [
 
 <article class="hill" data-hill={hill.slug}>
   <h4 class="hill__title">
-    <a class="link" href={hillPath(lang, getHillProfileSlug(hill))}>
+    <a class="link" href={hillPath(getHillProfileSlug(hill))}>
       {hill.name} HS{hill.hillSize}
     </a>
   </h4>
@@ -80,7 +78,7 @@ const rows = [
   </div>
   <ul class="hill__facts">
     {hill.facts.map((fact) => (
-      <li class="hill__fact">{fact[lang]}</li>
+      <li class="hill__fact">{fact}</li>
     ))}
   </ul>
   <p class="note">

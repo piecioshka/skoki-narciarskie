@@ -7,7 +7,7 @@ import rawPhotos from '../data/event-photos.json';
 // photo usually comes from an earlier edition; the caption says which.
 const photoSchema = z.object({
   file: z.string().min(1),
-  caption: z.object({ pl: z.string().min(1), en: z.string().min(1) }),
+  caption: z.string().min(1),
   author: z.string().min(1),
   license: z.string().min(1),
   sourceUrl: z.url(),
@@ -35,7 +35,7 @@ export function getEventPhoto(
 
 export function getEventPhotoCredits() {
   return Object.values(photos).map((photo) => ({
-    subject: photo.caption.en,
+    subject: photo.caption,
     file: photo.file,
     author: photo.author,
     license: photo.license,

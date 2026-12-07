@@ -1,6 +1,6 @@
 # Skoki narciarskie ⛷️
 
-Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy konkurs, gdzie go obejrzeć, kto prowadzi w klasyfikacji i na jakiej skoczni skaczą. Po polsku i po angielsku.
+Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy konkurs, gdzie go obejrzeć, kto prowadzi w klasyfikacji i na jakiej skoczni skaczą.
 
 **[piecioshka.github.io/skoki-narciarskie](https://piecioshka.github.io/skoki-narciarskie/)**
 

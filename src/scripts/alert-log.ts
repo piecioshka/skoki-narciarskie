@@ -1,7 +1,7 @@
 // The alert log in localStorage: written by the one path that shows a
 // notification, drawn on the alerts page.
 import { STORAGE_KEYS } from '../config';
-import { t } from '../i18n';
+import { dict } from '../i18n';
 import {
   addToAlertLog,
   isSitePath,
@@ -9,9 +9,9 @@ import {
   type AlertLogEntry,
 } from '../lib/alert-log';
 import { formatLocal } from '../lib/time';
-import { getLang, readStored, store } from './page';
+import { readStored, store } from './page';
 
-type Dictionary = ReturnType<typeof t>;
+type Dictionary = typeof dict;
 
 export function readAlertLog(): AlertLogEntry[] {
   return parseAlertLog(readStored(STORAGE_KEYS.alertLog));
@@ -83,7 +83,6 @@ function entryNode(entry: AlertLogEntry, dict: Dictionary): HTMLElement {
 
 function render(root: HTMLElement): void {
   const entries = readAlertLog();
-  const dict = t(getLang());
   const empty = entries.length === 0;
 
   for (const node of root.querySelectorAll<HTMLElement>(

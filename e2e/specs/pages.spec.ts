@@ -1,19 +1,19 @@
 import { expect, test } from '@playwright/test';
 
 const PAGES = [
-  '/pl/2026-2027/standings/',
-  '/pl/nations/pol/',
-  '/pl/2025-2026/nations-cup/',
-  '/pl/2026-2027/gallery/',
-  '/pl/2026-2027/wisla/',
-  '/pl/2026-2027/ruka/results/individual-2026-11-28/',
-  '/pl/2026-2027/lillehammer/results/mixed-team-2026-11-20/',
-  '/pl/countdown/',
+  '/2026-2027/klasyfikacja/',
+  '/kraje/pol/',
+  '/2025-2026/puchar-narodow/',
+  '/2026-2027/galeria/',
+  '/2026-2027/wisla/',
+  '/2026-2027/ruka/wyniki/indywidualny-2026-11-28/',
+  '/2026-2027/lillehammer/wyniki/mieszany-2026-11-20/',
+  '/odliczanie/',
 ];
 
 test.describe('navigation', () => {
   test('top bar links to every section', async ({ page }) => {
-    await page.goto('/pl/');
+    await page.goto('/');
 
     const nav = page.locator('.topbar__nav');
 
@@ -27,33 +27,33 @@ test.describe('navigation', () => {
       'Zasady',
     ]);
     await nav.getByRole('link', { name: 'Reprezentacje' }).click();
-    await expect(page).toHaveURL(/\/pl\/nations\/$/);
+    await expect(page).toHaveURL(/\/kraje\/$/);
   });
 
   test('"r", "n" and "g" open standings, nations and gallery', async ({
     page,
   }) => {
-    await page.goto('/pl/');
+    await page.goto('/');
     await page.keyboard.press('r');
-    await expect(page).toHaveURL(/\/standings\/$/);
+    await expect(page).toHaveURL(/\/klasyfikacja\/$/);
     await page.waitForLoadState('load');
     await page.keyboard.press('n');
-    await expect(page).toHaveURL(/\/nations\/$/);
+    await expect(page).toHaveURL(/\/kraje\/$/);
     // The shortcut handler exists only once the page script has run.
     await page.waitForLoadState('load');
     await page.keyboard.press('g');
-    await expect(page).toHaveURL(/\/gallery\/$/);
+    await expect(page).toHaveURL(/\/galeria\/$/);
   });
 });
 
 test.describe('active navigation link', () => {
   const cases = [
-    ['/pl/2026-2027/', 'Terminarz'],
-    ['/pl/2026-2027/wisla/', 'Terminarz'],
-    ['/pl/2026-2027/standings/', 'Klasyfikacja'],
-    ['/pl/nations/pol/', 'Reprezentacje'],
-    ['/pl/2025-2026/nations-cup/', 'Reprezentacje'],
-    ['/pl/2026-2027/gallery/', 'Galeria'],
+    ['/2026-2027/', 'Terminarz'],
+    ['/2026-2027/wisla/', 'Terminarz'],
+    ['/2026-2027/klasyfikacja/', 'Klasyfikacja'],
+    ['/kraje/pol/', 'Reprezentacje'],
+    ['/2025-2026/puchar-narodow/', 'Reprezentacje'],
+    ['/2026-2027/galeria/', 'Galeria'],
   ] as const;
 
   for (const [path, label] of cases) {
@@ -68,7 +68,7 @@ test.describe('active navigation link', () => {
   }
 
   test('home page marks nothing', async ({ page }) => {
-    await page.goto('/pl/');
+    await page.goto('/');
     await expect(
       page.locator('.topbar__nav [aria-current="page"]'),
     ).toHaveCount(0);
@@ -77,7 +77,7 @@ test.describe('active navigation link', () => {
 
 test.describe('standings', () => {
   test('a season in progress shows its current table', async ({ page }) => {
-    await page.goto('/pl/2026-2027/standings/');
+    await page.goto('/2026-2027/klasyfikacja/');
 
     await expect(page.locator('.table__row').first()).toContainText(
       'Stephan Embacher',
@@ -88,7 +88,7 @@ test.describe('standings', () => {
   });
 
   test('a finished season shows its final table', async ({ page }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
 
     const rows = page.locator('.table__row');
 
@@ -102,7 +102,7 @@ test.describe('standings', () => {
   test('nation tags leave only the athletes of the pressed countries', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
 
     const tags = page.getByRole('group', { name: 'Filtruj według kraju' });
     const poland = tags.getByRole('button', { name: /POL/ });
@@ -130,13 +130,13 @@ test.describe('standings', () => {
   test('pressed nation tags are remembered when switching seasons', async ({
     page,
   }) => {
-    await page.goto('/pl/2022-2023/standings/');
+    await page.goto('/2022-2023/klasyfikacja/');
     await page.getByRole('button', { name: /POL/ }).click();
     await page
       .locator('.season-switch')
       .getByRole('link', { name: '2021/2022' })
       .click();
-    await expect(page).toHaveURL(/\/2021-2022\/standings\/$/);
+    await expect(page).toHaveURL(/\/2021-2022\/klasyfikacja\/$/);
     await expect(page.getByRole('button', { name: /POL/ })).toHaveAttribute(
       'aria-pressed',
       'true',
@@ -147,7 +147,7 @@ test.describe('standings', () => {
   });
 
   test('column headers are written in sentence case', async ({ page }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
 
     const transform = await page
       .locator('th')
@@ -167,7 +167,7 @@ test.describe('standings', () => {
 
 test.describe('polish team', () => {
   test('shows both teams with their head coaches', async ({ page }) => {
-    await page.goto('/pl/nations/pol/');
+    await page.goto('/kraje/pol/');
 
     const teamA = page.locator('.team[data-team="a"]');
     const teamB = page.locator('.team[data-team="b"]');
@@ -191,7 +191,7 @@ test.describe('gallery', () => {
     page,
     request,
   }) => {
-    await page.goto('/pl/2026-2027/gallery/');
+    await page.goto('/2026-2027/galeria/');
 
     const item = page
       .locator('.gallery__item')
@@ -222,14 +222,16 @@ test.describe('gallery', () => {
 
 test.describe('tournaments', () => {
   test('index lists every tournament with its status', async ({ page }) => {
-    await page.goto('/pl/tournaments/');
+    await page.goto('/turnieje/');
 
     await expect(page.locator('.tournament-card')).toHaveCount(8);
     await expect(page.locator('.tournament-card .banner--photo')).toHaveCount(
       8,
     );
     await expect(
-      page.locator('.tournament-card[data-tournament="four-hills"]'),
+      page.locator(
+        '.tournament-card[data-tournament="turniej-czterech-skoczni"]',
+      ),
     ).toContainText('Rozgrywany');
     await expect(
       page.locator('.tournament-card[data-tournament="raw-air"]'),
@@ -242,7 +244,7 @@ test.describe('tournaments', () => {
   test('profile shows rules, events of the season and recent winners', async ({
     page,
   }) => {
-    await page.goto('/pl/tournaments/four-hills/');
+    await page.goto('/turnieje/turniej-czterech-skoczni/');
 
     await expect(
       page.getByRole('heading', { name: 'Turniej Czterech Skoczni' }),
@@ -270,34 +272,28 @@ test.describe('tournaments', () => {
   });
 
   test('lists the tournaments of the 2000s as well', async ({ page }) => {
-    await page.goto('/pl/tournaments/nordic-tournament/');
+    await page.goto('/turnieje/turniej-nordycki/');
     await expect(page.locator('.table__row')).toHaveCount(14);
     await expect(
       page.locator('.table__row').filter({ hasText: '2007' }),
     ).toContainText('Adam Małysz');
 
-    await page.goto('/pl/tournaments/fis-team-tour/');
+    await page.goto('/turnieje/fis-team-tour/');
     await expect(page.locator('.table__row').first()).toContainText('Norwegia');
   });
 
-  test('team podium is printed in the page language', async ({ page }) => {
-    await page.goto('/en/tournaments/polski-turniej/');
-    await expect(page.locator('.table__row').first()).toContainText('Austria');
-    await expect(page.locator('.table__row').first()).toContainText('Germany');
-  });
-
   test('event page links to its tournament', async ({ page }) => {
-    await page.goto('/pl/2026-2027/innsbruck/');
+    await page.goto('/2026-2027/innsbruck/');
     await page
       .locator('.event-header')
       .getByRole('link', { name: 'Turniej Czterech Skoczni' })
       .click();
-    await expect(page).toHaveURL(/\/pl\/tournaments\/four-hills\/$/);
+    await expect(page).toHaveURL(/\/turnieje\/turniej-czterech-skoczni\/$/);
   });
 
   test('navigation links stay inside a 320 px screen', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 800 });
-    await page.goto('/pl/tournaments/raw-air/');
+    await page.goto('/turnieje/raw-air/');
 
     const links = page.locator('.topbar__nav a');
     const count = await links.count();
@@ -319,7 +315,7 @@ test.describe('tournaments', () => {
 
 test.describe('season archive', () => {
   test('schedule switches between seasons', async ({ page }) => {
-    await page.goto('/pl/2026-2027/');
+    await page.goto('/2026-2027/');
 
     const switcher = page.locator('.season-switch');
 
@@ -328,7 +324,7 @@ test.describe('season archive', () => {
     await expect(switcher.getByRole('link').nth(1)).toHaveText('2025/2026');
     expect(await switcher.getByRole('link').count()).toBeGreaterThanOrEqual(4);
     await switcher.getByRole('link', { name: '2025/2026' }).click();
-    await expect(page).toHaveURL(/\/pl\/2025-2026\/$/);
+    await expect(page).toHaveURL(/\/2025-2026\/$/);
     await expect(page.locator('.event-card')).toHaveCount(19);
     await expect(
       page.locator('.event-card[data-event="klingenthal"]'),
@@ -338,7 +334,7 @@ test.describe('season archive', () => {
   test('finished competition shows its podium and a link to results', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/wisla/');
+    await page.goto('/2025-2026/wisla/');
 
     const row = page.locator('.competition').first();
 
@@ -359,13 +355,13 @@ test.describe('season archive', () => {
   test('team podium names countries and cancelled events are marked', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/zakopane/');
+    await page.goto('/2025-2026/zakopane/');
     await expect(page.locator('.podium').first()).toContainText('Austria');
     await expect(page.locator('.competition').first()).toContainText(
       'Konkurs duetów',
     );
 
-    await page.goto('/pl/2025-2026/lake-placid/');
+    await page.goto('/2025-2026/lake-placid/');
     await expect(page.locator('.competition').first()).toContainText(
       'Odwołany',
     );
@@ -373,7 +369,7 @@ test.describe('season archive', () => {
 
   test('home page still shows the newest season', async ({ page }) => {
     await page.clock.setFixedTime(new Date('2026-11-16T12:00:00Z'));
-    await page.goto('/pl/');
+    await page.goto('/');
     await expect(page.locator('.js-next:visible')).toContainText('Lillehammer');
     await expect(page.locator('.js-next:visible')).toContainText('2026-11-20');
   });
@@ -387,7 +383,7 @@ test.describe('external links', () => {
   };
 
   test('links leaving the site end with a pictogram', async ({ page }) => {
-    await page.goto('/pl/2026-2027/wisla/');
+    await page.goto('/2026-2027/wisla/');
 
     const external = page.locator('main a[href^="http"]');
     const count = await external.count();
@@ -399,7 +395,7 @@ test.describe('external links', () => {
   });
 
   test('links leaving the site open in a new tab', async ({ page }) => {
-    await page.goto('/pl/2026-2027/wisla/');
+    await page.goto('/2026-2027/wisla/');
 
     const external = page.locator('main a[href^="http"]').first();
 
@@ -414,7 +410,7 @@ test.describe('external links', () => {
   test('internal links and the icon-only GitHub button have none', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/wisla/');
+    await page.goto('/2026-2027/wisla/');
 
     const internal = page.locator('.back-link');
     const github = page.locator('.topbar__actions a[href^="https://github"]');
@@ -426,7 +422,7 @@ test.describe('external links', () => {
 
 test.describe('hill profiles', () => {
   test('index lists every hill with a photo', async ({ page }) => {
-    await page.goto('/pl/hills/');
+    await page.goto('/skocznie/');
     await expect(page.locator('.tournament-card:visible')).toHaveCount(43);
     expect(await page.locator('.hill-card__image:visible').count()).toBe(43);
     await expect(page.locator('.topbar__nav [aria-current="page"]')).toHaveText(
@@ -437,7 +433,7 @@ test.describe('hill profiles', () => {
   test('button groups hills by country and remembers the choice', async ({
     page,
   }) => {
-    await page.goto('/pl/hills/');
+    await page.goto('/skocznie/');
 
     const button = page.getByRole('button', { name: 'Grupuj według kraju' });
     const germany = page.locator('.country-group[data-country="DE"]');
@@ -459,7 +455,7 @@ test.describe('hill profiles', () => {
     page,
   }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.goto('/pl/hills/');
+    await page.goto('/skocznie/');
 
     const toc = page.locator('.toc');
 
@@ -484,7 +480,7 @@ test.describe('hill profiles', () => {
   test('profile shows the photo with credit, data and past winners', async ({
     page,
   }) => {
-    await page.goto('/pl/hills/schattenbergschanze/');
+    await page.goto('/skocznie/schattenbergschanze/');
 
     await expect(
       page.getByRole('heading', {
@@ -515,11 +511,11 @@ test.describe('hill profiles', () => {
   test('event page links to the hill profile and credits list the photos', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/zakopane/');
+    await page.goto('/2026-2027/zakopane/');
     await page.locator('.hill__title a').click();
-    await expect(page).toHaveURL(/\/pl\/hills\/wielka-krokiew\/$/);
+    await expect(page).toHaveURL(/\/skocznie\/wielka-krokiew\/$/);
 
-    await page.goto('/pl/credits/');
+    await page.goto('/zrodla/');
     await expect(page.locator('.table__row').first()).toBeVisible();
     expect(await page.locator('.table__row').count()).toBeGreaterThanOrEqual(
       18,
@@ -529,7 +525,7 @@ test.describe('hill profiles', () => {
 
 test.describe('rules', () => {
   test('explains scoring with diagrams', async ({ page }) => {
-    await page.goto('/pl/rules/');
+    await page.goto('/zasady/');
 
     await expect(
       page.getByRole('heading', { name: 'Zasady skoków narciarskich' }),
@@ -552,19 +548,13 @@ test.describe('rules', () => {
       'Zasady',
     );
   });
-
-  test('is available in English', async ({ page }) => {
-    await page.goto('/en/rules/');
-    await expect(page.locator('.marks__item--total')).toHaveText('56.5');
-    await expect(page.locator('main')).toContainText('telemark');
-  });
 });
 
 test.describe('event tags', () => {
   test('championships, Four Hills and ski flying use different colors', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/');
+    await page.goto('/2026-2027/');
 
     const colorOf = (selector: string) =>
       page
@@ -583,7 +573,7 @@ test.describe('event tags', () => {
 
 test.describe('maps', () => {
   test('hills page shows every venue on a map', async ({ page }) => {
-    await page.goto('/pl/hills/');
+    await page.goto('/skocznie/');
 
     const map = page.locator('.js-map');
 
@@ -596,7 +586,7 @@ test.describe('maps', () => {
   });
 
   test('schedule shows the venues of the season on a map', async ({ page }) => {
-    await page.goto('/pl/2026-2027/');
+    await page.goto('/2026-2027/');
 
     const map = page.locator('.js-map');
 
@@ -605,7 +595,7 @@ test.describe('maps', () => {
   });
 
   test('hill profile ends with a map of its location', async ({ page }) => {
-    await page.goto('/pl/hills/mackenzie-intervale/');
+    await page.goto('/skocznie/mackenzie-intervale/');
 
     const map = page.locator('.js-map');
 
@@ -617,7 +607,7 @@ test.describe('maps', () => {
   });
 
   test('map stays under the sticky top bar', async ({ page }) => {
-    await page.goto('/pl/hills/');
+    await page.goto('/skocznie/');
     await page.locator('.js-map').scrollIntoViewIfNeeded();
     await page.mouse.wheel(0, 300);
 
@@ -634,19 +624,19 @@ test.describe('maps', () => {
 
 test.describe('nations', () => {
   test('index ranks countries by World Cup points', async ({ page }) => {
-    await page.goto('/pl/nations/');
+    await page.goto('/kraje/');
 
     const rows = page.locator('.table__row');
 
     expect(await rows.count()).toBeGreaterThan(15);
     await rows.filter({ hasText: 'Polska' }).getByRole('link').click();
-    await expect(page).toHaveURL(/\/pl\/nations\/pol\/$/);
+    await expect(page).toHaveURL(/\/kraje\/pol\/$/);
   });
 
   test('index highlights Poland like the Poles in the standings', async ({
     page,
   }) => {
-    await page.goto('/pl/nations/');
+    await page.goto('/kraje/');
 
     const home = page.locator('#nations-flat .table__row--home');
 
@@ -657,20 +647,20 @@ test.describe('nations', () => {
       (node) => getComputedStyle(node).backgroundColor,
     );
 
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     await expect(page.locator('.table__row--home').first()).toHaveCSS(
       'background-color',
       color,
     );
     // The view grouped by continent marks it as well.
-    await page.goto('/pl/nations/');
+    await page.goto('/kraje/');
     await expect(
       page.locator('#nations-grouped .table__row--home'),
     ).toHaveCount(1);
   });
 
   test('index numbers the countries by their place', async ({ page }) => {
-    await page.goto('/pl/nations/');
+    await page.goto('/kraje/');
 
     const flat = page.locator('#nations-flat');
     const places = await flat
@@ -700,7 +690,7 @@ test.describe('nations', () => {
   test('index sorts by Crystal Globes, points and back by place', async ({
     page,
   }) => {
-    await page.goto('/pl/nations/');
+    await page.goto('/kraje/');
     await page.waitForLoadState('load');
 
     const flat = page.locator('#nations-flat');
@@ -750,7 +740,7 @@ test.describe('nations', () => {
   }) => {
     for (const width of [1150, 1440]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('/pl/nations/');
+      await page.goto('/kraje/');
 
       const links = page.locator('.topbar__nav a');
       const first = await links.first().boundingBox();
@@ -768,7 +758,7 @@ test.describe('nations', () => {
   });
 
   test('button groups nations by continent', async ({ page }) => {
-    await page.goto('/pl/nations/');
+    await page.goto('/kraje/');
 
     const button = page.getByRole('button', {
       name: 'Grupuj według kontynentu',
@@ -788,7 +778,7 @@ test.describe('nations', () => {
   });
 
   test('wins and podiums cover the whole career', async ({ page }) => {
-    await page.goto('/pl/nations/pol/');
+    await page.goto('/kraje/pol/');
     await expect(
       page
         .locator('section[aria-labelledby="athletes-title"] .table__row')
@@ -803,14 +793,14 @@ test.describe('nations', () => {
 
   test('old team address leads to the Polish nation page', async ({ page }) => {
     await page.goto('/pl/2026-2027/polish-team/');
-    await expect(page).toHaveURL(/\/pl\/nations\/pol\/$/);
+    await expect(page).toHaveURL(/\/kraje\/pol\/$/);
     await expect(page.locator('.team')).toHaveCount(2);
   });
 
   test('other nations show their squads and head coaches too', async ({
     page,
   }) => {
-    await page.goto('/pl/nations/ger/');
+    await page.goto('/kraje/ger/');
 
     const teams = page.locator('.team');
 
@@ -819,17 +809,17 @@ test.describe('nations', () => {
     await expect(teams.first().locator('.people__item--lead')).toContainText(
       'Andreas Mitter',
     );
-    await page.goto('/pl/nations/jpn/');
+    await page.goto('/kraje/jpn/');
     await expect(page.locator('.team__title')).toHaveText('Kadra narodowa');
     // Nations without a confirmed squad for this season show none.
-    await page.goto('/pl/nations/kaz/');
+    await page.goto('/kraje/kaz/');
     await expect(page.locator('.team')).toHaveCount(0);
   });
 
   test('season dropdown shows the squad of an earlier season', async ({
     page,
   }) => {
-    await page.goto('/pl/nations/pol/');
+    await page.goto('/kraje/pol/');
 
     const select = page.locator('.js-season-select');
     const visible = page.locator('.js-season-panel:visible');
@@ -859,7 +849,7 @@ test.describe('nations', () => {
   test('nation page sums points, lists trophies and team results', async ({
     page,
   }) => {
-    await page.goto('/pl/nations/pol/');
+    await page.goto('/kraje/pol/');
 
     const stoch = page
       .locator('section[aria-labelledby="athletes-title"] .table__row')
@@ -898,13 +888,13 @@ test.describe('nations', () => {
   });
 
   test('standings link every athlete nation to its page', async ({ page }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     await page
       .locator('.table__row')
       .first()
       .getByRole('link', { name: /SLO/ })
       .click();
-    await expect(page).toHaveURL(/\/pl\/nations\/slo\/$/);
+    await expect(page).toHaveURL(/\/kraje\/slo\/$/);
   });
 });
 
@@ -912,7 +902,7 @@ test.describe('past winners', () => {
   test('event page lists recent individual and team winners at the venue', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/zakopane/');
+    await page.goto('/2026-2027/zakopane/');
 
     const individual = page.locator('.past[data-past="individual"]');
     const team = page.locator('.past[data-past="team"]');
@@ -933,7 +923,7 @@ test.describe('past winners', () => {
   test('ski flying events do not mix in winners from the large hill', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/planica/');
+    await page.goto('/2026-2027/planica/');
     await expect(
       page.locator('.past[data-past="individual"] .table__row').first(),
     ).toContainText('Marius Lindvik');
@@ -944,7 +934,7 @@ test.describe('hill', () => {
   test('event page shows technical data, the record and facts', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/zakopane/');
+    await page.goto('/2026-2027/zakopane/');
 
     const hill = page.locator('.hill[data-hill="zakopane"]');
 
@@ -959,7 +949,7 @@ test.describe('hill', () => {
   test('Falun shows both hills of the World Championships', async ({
     page,
   }) => {
-    await page.goto('/en/2026-2027/falun/');
+    await page.goto('/2026-2027/falun/');
     await expect(page.locator('.hill')).toHaveCount(2);
     await expect(page.locator('.hill').first()).toContainText('Lugnet HS95');
   });
@@ -969,11 +959,11 @@ test.describe('nations cup', () => {
   test('standings link to the Nations Cup of the same season', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/standings/');
+    await page.goto('/2025-2026/klasyfikacja/');
     await page.getByRole('link', { name: 'Puchar Narodów 2025/2026' }).click();
-    await expect(page).toHaveURL(/\/pl\/2025-2026\/nations-cup\/$/);
+    await expect(page).toHaveURL(/\/2025-2026\/puchar-narodow\/$/);
 
-    await page.goto('/pl/2005-2006/standings/');
+    await page.goto('/2005-2006/klasyfikacja/');
     await expect(
       page.getByRole('link', { name: /Puchar Narodów/ }),
     ).toHaveCount(0);
@@ -982,7 +972,7 @@ test.describe('nations cup', () => {
   test('a season shows countries ranked by FIS team points', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/nations-cup/');
+    await page.goto('/2025-2026/puchar-narodow/');
     await expect(page.locator('#nations-cup-title')).toHaveText(
       'Puchar Narodów 2025/2026',
     );
@@ -993,13 +983,13 @@ test.describe('nations cup', () => {
     await expect(first).toContainText('Austria');
     await expect(page.locator('.table__row--home')).toContainText('Polska');
     await first.getByRole('link', { name: /Austria/ }).click();
-    await expect(page).toHaveURL(/\/pl\/nations\/aut\/$/);
+    await expect(page).toHaveURL(/\/kraje\/aut\/$/);
   });
 
   test('season switcher lists Nations Cup seasons and opens them', async ({
     page,
   }) => {
-    await page.goto('/pl/2025-2026/nations-cup/');
+    await page.goto('/2025-2026/puchar-narodow/');
 
     const switcher = page.locator('.season-switch');
 
@@ -1009,19 +999,19 @@ test.describe('nations cup', () => {
       '2025/2026',
     );
     await switcher.getByRole('link', { name: '2020/2021' }).click();
-    await expect(page).toHaveURL(/\/pl\/2020-2021\/nations-cup\/$/);
+    await expect(page).toHaveURL(/\/2020-2021\/puchar-narodow\/$/);
     await expect(page.locator('.table__row').first()).toBeVisible();
   });
 
   test('nations page links to the newest Nations Cup', async ({ page }) => {
-    await page.goto('/en/nations/');
+    await page.goto('/kraje/');
     await page
-      .getByRole('link', { name: /^Nations Cup \d{4}\/\d{4}$/ })
+      .getByRole('link', { name: /^Puchar Narodów \d{4}\/\d{4}$/ })
       .click();
-    await expect(page).toHaveURL(/\/en\/\d{4}-\d{4}\/nations-cup\/$/);
+    await expect(page).toHaveURL(/\/\d{4}-\d{4}\/puchar-narodow\/$/);
     await expect(page.locator('.table__row').first()).toBeVisible();
     await expect(page.locator('.topbar__nav [aria-current="page"]')).toHaveText(
-      'Nations',
+      'Reprezentacje',
     );
   });
 });
@@ -1030,13 +1020,13 @@ test.describe('standings archive', () => {
   test('season switcher opens final standings of earlier seasons', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/standings/');
+    await page.goto('/2026-2027/klasyfikacja/');
 
     const switcher = page.locator('.season-switch');
 
     await expect(switcher.getByRole('link')).toHaveCount(27);
     await switcher.getByRole('link', { name: '2020/2021' }).click();
-    await expect(page).toHaveURL(/\/pl\/2020-2021\/standings\/$/);
+    await expect(page).toHaveURL(/\/2020-2021\/klasyfikacja\/$/);
     await expect(page.locator('.table__row').first()).toContainText(
       'Halvor Egner Granerud',
     );
@@ -1048,7 +1038,7 @@ test.describe('officials', () => {
   test('event page lists judges when FIS has published them', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/wisla/');
+    await page.goto('/2026-2027/wisla/');
 
     const officials = page.locator('section', {
       has: page.getByRole('heading', { name: 'Sędziowie i delegaci' }),
@@ -1062,7 +1052,7 @@ test.describe('officials', () => {
   test('event page skips the section when nothing is known', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/lahti/');
+    await page.goto('/2026-2027/lahti/');
     await expect(
       page.getByRole('heading', { name: 'Sędziowie i delegaci' }),
     ).toHaveCount(0);
@@ -1096,7 +1086,7 @@ test.describe('layout of section pages', () => {
 test.describe('polish athletes', () => {
   test('each competition lists its Poles on the right', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto('/pl/2026-2027/lillehammer/');
+    await page.goto('/2026-2027/lillehammer/');
 
     await expect(page.locator('.competition .athletes')).toHaveCount(5);
 
@@ -1116,7 +1106,7 @@ test.describe('polish athletes', () => {
   });
 
   test('Poles out of a qualification are greyed out', async ({ page }) => {
-    await page.goto('/pl/2026-2027/wisla/');
+    await page.goto('/2026-2027/wisla/');
 
     const lists = page.locator('.competition .athletes');
     const out = lists.first().locator('.people__item--out .people__name');
@@ -1130,7 +1120,7 @@ test.describe('polish athletes', () => {
   });
 
   test('a competition before its start list has no list', async ({ page }) => {
-    await page.goto('/pl/2026-2027/lahti/');
+    await page.goto('/2026-2027/lahti/');
     await expect(page.locator('.athletes')).toHaveCount(0);
   });
 });
@@ -1139,7 +1129,7 @@ test.describe('fis documents', () => {
   test('event page links the FIS PDFs of the event and its competitions', async ({
     page,
   }) => {
-    await page.goto('/pl/2026-2027/lillehammer/');
+    await page.goto('/2026-2027/lillehammer/');
     await expect(
       page.locator('.event-header').getByRole('link', {
         name: 'Program zawodów (PDF)',

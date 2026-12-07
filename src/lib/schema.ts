@@ -247,7 +247,7 @@ export const hillSchema = z.object({
   inrunLength: z.number().positive().nullable(),
   takeoffAngle: z.number().positive().nullable(),
   landingAngle: z.number().positive().nullable(),
-  facts: z.array(z.object({ pl: z.string().min(1), en: z.string().min(1) })),
+  facts: z.array(z.string().min(1)),
   sourceUrl: z.url(),
   // Freely licensed photo from Wikimedia Commons, stored in src/assets/hills.
   photo: z
@@ -262,7 +262,7 @@ export const hillSchema = z.object({
 
 export type Hill = z.infer<typeof hillSchema>;
 
-const localized = z.object({ pl: z.string().min(1), en: z.string().min(1) });
+const localized = z.string().min(1);
 const podiumPlace = z.object({
   // Athlete name; omitted when a national team takes the place.
   name: z.string().min(1).optional(),

@@ -6,7 +6,6 @@ export const SOURCE_AUTHOR_URL =
 
 export const STORAGE_KEYS = {
   theme: 'ski-jumping:theme',
-  lang: 'ski-jumping:lang',
   nationFilter: 'ski-jumping:nation-filter',
   posterFormat: 'ski-jumping:poster-format',
   startAlerts: 'ski-jumping:start-alerts',
