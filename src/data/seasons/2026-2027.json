@@ -1102,6 +1102,15 @@
       "channels": ["eurosport", "tvn"],
       "competitions": [
         {
+          "fisRaceId": null,
+          "kind": "training",
+          "hillSize": 142,
+          "date": "2026-12-11",
+          "time": "13:30",
+          "status": "scheduled",
+          "channels": []
+        },
+        {
           "fisRaceId": 7808,
           "kind": "team",
           "hillSize": 142,
@@ -1123,6 +1132,7 @@
           "date": "2026-12-12",
           "time": "10:00",
           "status": "scheduled",
+          "channels": ["eurosport"],
           "fisCodex": "0009",
           "documents": [
             {
