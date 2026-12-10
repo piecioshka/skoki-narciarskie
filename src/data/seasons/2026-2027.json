@@ -1136,8 +1136,38 @@
           "fisCodex": "0009",
           "documents": [
             {
+              "label": "Start List Training",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/21e1f459-9f8f-4ec3-842b-d7c3f9ebbbde.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/e2421bfd-73f3-43af-b53d-febdf8628128.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },
