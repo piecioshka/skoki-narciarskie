@@ -1111,6 +1111,10 @@
           "channels": [],
           "documents": [
             {
+              "label": "Results Training",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/20483bc0-0a76-47c6-a1c3-07943a7c9e47.pdf"
+            },
+            {
               "label": "Start List Training",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/21e1f459-9f8f-4ec3-842b-d7c3f9ebbbde.pdf"
             }
@@ -1126,8 +1130,30 @@
           "fisCodex": "0321",
           "documents": [
             {
+              "label": "Start List 1st Round",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/922568f0-4c75-4407-9abc-0c43ed1330ad.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/5dba0ee0-548b-41bc-8682-0831b6b3635b.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },
