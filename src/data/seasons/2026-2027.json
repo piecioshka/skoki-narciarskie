@@ -1130,6 +1130,10 @@
           "fisCodex": "0321",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/10c64a64-fb6b-4e87-adb2-a0ee30283050.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/0c217256-9269-47ec-84b4-86704cafb447.pdf"
             },
@@ -1144,6 +1148,22 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/5dba0ee0-548b-41bc-8682-0831b6b3635b.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c6535187-f395-41b6-9762-e2817c51b300.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/8cb086ed-d3ee-49ac-8cb6-c755b22b9d8a.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/cb9f9682-6785-4299-a8fe-c14be5134628.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/04afca4a-958a-4840-8ea8-aa77215ccbfb.pdf"
             }
           ],
           "polishAthletes": [
@@ -1176,8 +1196,38 @@
           "fisCodex": "0009",
           "documents": [
             {
+              "label": "Start List Qualification",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/13805122-48dc-46bb-8064-6ab64a37ae33.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/e2421bfd-73f3-43af-b53d-febdf8628128.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },
