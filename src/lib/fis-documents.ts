@@ -2,6 +2,7 @@
 // media stats, event program). It has no runtime imports on purpose: the
 // update script runs it directly under Node, outside of the Astro build.
 import type { Competition, SeasonEvent } from './schema';
+import { findTrainingRace } from './training-race.ts';
 
 export interface FisDocument {
   label: string;
@@ -16,7 +17,8 @@ export interface ParsedDocument extends FisDocument {
 
 // The event program is attached to every race, always with the same file.
 const EVENT_LEVEL = ['Event Program'];
-const TRAINING = /^Results Training/;
+// "Start List Training", "Results Training".
+const TRAINING = /\bTraining\b/;
 // Only men's and mixed competitions are on the site.
 const GENDERS = ['M', 'A'];
 
@@ -49,7 +51,7 @@ function addUnique(list: FisDocument[], document: FisDocument): void {
 
 /**
  * Puts each document on its competition (matched by codex), the event program
- * on the event, and training results on the training of the same day.
+ * on the event, and training files on the training FIS runs under that codex.
  */
 export function assignDocuments(
   event: SeasonEvent,
@@ -72,11 +74,14 @@ export function assignDocuments(
           item.fisCodex !== undefined &&
           Number(item.fisCodex) === document.codex,
       );
-      const training = TRAINING.test(document.label)
-        ? competitions.find(
-            (item) => item.kind === 'training' && item.date === race?.date,
-          )
-        : undefined;
+      const training =
+        race && TRAINING.test(document.label)
+          ? competitions.find(
+              (item) =>
+                item.kind === 'training' &&
+                findTrainingRace(item, competitions) === race,
+            )
+          : undefined;
       const target = training ?? race;
 
       if (target) {

@@ -175,6 +175,29 @@ describe('getLiveUrl', () => {
     );
   });
 
+  it('links training to the next qualification when its day has none', () => {
+    const training = competitionSchema.parse({
+      ...base(),
+      kind: 'training',
+      fisRaceId: null,
+    });
+    const event = {
+      competitions: [
+        training,
+        competitionSchema.parse({ ...base(), kind: 'team', fisCodex: '0321' }),
+        competitionSchema.parse({
+          ...base(),
+          date: '2099-12-31',
+          fisCodex: '0009',
+        }),
+      ],
+    };
+
+    expect(getLiveUrl(training, event)).toBe(
+      'https://live.fis-ski.com/jp-0009/results-pda.htm',
+    );
+  });
+
   it('falls back to the FIS live list without a codex', () => {
     expect(getLiveUrl(competitionSchema.parse(base()))).toBe(FIS_LIVE_URL);
   });

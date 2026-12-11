@@ -1,4 +1,5 @@
 import type { Channel, Competition, Season, SeasonEvent } from './schema';
+import { findTrainingRace } from './training-race';
 
 const FIS = 'https://www.fis-ski.com/DB';
 
@@ -6,7 +7,7 @@ export const FIS_LIVE_URL = `${FIS}/ski-jumping/live.html`;
 
 /**
  * Codex of a competition on FIS live scoring. Training has none of its own:
- * FIS runs it under the codex of the qualification held the same day.
+ * FIS runs it under the codex of its qualification.
  */
 function getLiveCodex(
   competition: Competition,
@@ -15,12 +16,7 @@ function getLiveCodex(
   if (competition.fisCodex !== undefined || competition.kind !== 'training') {
     return competition.fisCodex;
   }
-  return event?.competitions.find(
-    (item) =>
-      item.kind === 'qualification' &&
-      item.date === competition.date &&
-      item.fisCodex !== undefined,
-  )?.fisCodex;
+  return findTrainingRace(competition, event?.competitions ?? [])?.fisCodex;
 }
 
 /**

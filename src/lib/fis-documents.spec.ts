@@ -85,6 +85,39 @@ describe('assignDocuments', () => {
     expect(individual?.documents).toBeUndefined();
   });
 
+  it('moves training files to a training held a day before its race', () => {
+    const dayBefore = {
+      ...event,
+      competitions: [
+        competition({ kind: 'training', fisRaceId: null, date: '2026-11-19' }),
+        competition({ kind: 'team', fisCodex: '0321', date: '2026-11-19' }),
+        competition({ fisCodex: '0002' }),
+      ],
+    };
+    const documents = [
+      {
+        url: `${PDF}/list.pdf`,
+        codex: 2,
+        gender: 'M',
+        label: 'Start List Training',
+      },
+      {
+        url: `${PDF}/quali.pdf`,
+        codex: 2,
+        gender: 'M',
+        label: 'Start List Qualification',
+      },
+    ];
+    const [early, , race] = assignDocuments(dayBefore, documents).competitions;
+
+    expect(early?.documents).toEqual([
+      { label: 'Start List Training', url: `${PDF}/list.pdf` },
+    ]);
+    expect(race?.documents).toEqual([
+      { label: 'Start List Qualification', url: `${PDF}/quali.pdf` },
+    ]);
+  });
+
   it('moves training results to the training of the same day', () => {
     expect(training?.documents).toEqual([
       { label: 'Results Training', url: `${PDF}/men-training.pdf` },
