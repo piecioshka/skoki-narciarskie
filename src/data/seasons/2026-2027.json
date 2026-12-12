@@ -1249,6 +1249,14 @@
           "fisCodex": "0010",
           "documents": [
             {
+              "label": "Start List Final Round",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/5d9588c0-c3c0-40c0-8834-840c7e77b9ef.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/424b2208-bdcb-4d93-ab77-c134ef9b1f6e.pdf"
+            },
+            {
               "label": "Start List 1st Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/e3c5f8fc-d70a-497c-90be-0064bce2c7a8.pdf"
             },
