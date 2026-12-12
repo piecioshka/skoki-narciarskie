@@ -1249,6 +1249,10 @@
           "fisCodex": "0010",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/bcde4ebd-1a50-490b-9a70-4c76ede66e46.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/5d9588c0-c3c0-40c0-8834-840c7e77b9ef.pdf"
             },
@@ -1263,9 +1267,37 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c52758ae-42c9-4d83-9217-d7d78184cf2e.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/167fe276-d37c-47bc-8216-e68d5ff3c020.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/cd0fdb1f-bc4c-4294-ab76-b6f936a17fcf.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/1d760bea-121c-4cad-af29-281b17d8f714.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/83dbfa7c-2de0-445c-94f4-58d7f522ebf2.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/02e1a179-ac52-4baa-a47e-ad304d33b0d7.pdf"
             }
           ],
           "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
             {
               "name": "Klemens Joniak",
               "fisCompetitorId": 229687
@@ -1277,14 +1309,6 @@
             {
               "name": "Szymon Sarniak",
               "fisCompetitorId": 279099
-            },
-            {
-              "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
-            },
-            {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
             }
           ]
         },
