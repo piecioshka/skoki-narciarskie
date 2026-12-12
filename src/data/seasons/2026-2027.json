@@ -1287,6 +1287,10 @@
             {
               "label": "Equipment Control Report",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/02e1a179-ac52-4baa-a47e-ad304d33b0d7.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/cb014e74-9c61-40cd-824b-1c4a1425e8ec.pdf"
             }
           ],
           "polishAthletes": [
@@ -1322,8 +1326,34 @@
           "fisCodex": "0011",
           "documents": [
             {
+              "label": "Start List 1st Round",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/7fa06891-80f9-4cba-adb3-d7e7159c370d.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/2c25b882-a7a6-45b0-8479-529cccd2f0f7.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         }
