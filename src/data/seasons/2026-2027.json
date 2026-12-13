@@ -1326,6 +1326,10 @@
           "fisCodex": "0011",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/81df0046-d90b-4208-a63c-f9ca651ec70c.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/018fad1a-c539-46ca-8bda-48e2587465e4.pdf"
             },
@@ -1340,12 +1344,40 @@
             {
               "label": "Media Stats",
               "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/2c25b882-a7a6-45b0-8479-529cccd2f0f7.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/3301b684-b8de-4b93-9341-8c346664f7e3.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/cd17b416-55f8-4821-b4cc-6e2aa441a469.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/0e7da90b-9372-4417-a389-0e207a73a0e0.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/a8bc2cdc-8c19-40a7-a3c0-574e6cb5db62.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/94a743bc-0384-453d-a68d-036515776283.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/4425e6f5-4ac7-4c5f-91bd-fe1dd1d67d72.pdf"
             }
           ],
           "polishAthletes": [
             {
               "name": "Szymon Sarniak",
               "fisCompetitorId": 279099
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             },
             {
               "name": "Aleksander Zniszczoł",
@@ -1358,10 +1390,6 @@
             {
               "name": "Paweł Wąsek",
               "fisCompetitorId": 182407
-            },
-            {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
             }
           ]
         }
