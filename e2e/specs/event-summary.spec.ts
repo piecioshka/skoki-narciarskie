@@ -1,4 +1,23 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+import { seasonSchema } from '../../src/lib/schema';
+
+// The hourly workflow adds results during the season, so the event without
+// results comes from the data instead of being named here.
+const withResults = new Set(
+  readdirSync('src/data/results/2026-2027').map((file) =>
+    Number.parseInt(file, 10),
+  ),
+);
+const pendingSlug = seasonSchema
+  .parse(JSON.parse(readFileSync('src/data/seasons/2026-2027.json', 'utf8')))
+  .events.find((event) =>
+    event.competitions.every(
+      (competition) =>
+        competition.fisRaceId === null ||
+        !withResults.has(competition.fisRaceId),
+    ),
+  )?.slug;
 
 test.describe('event summary', () => {
   test('a finished event links to its summary', async ({ page }) => {
@@ -19,11 +38,12 @@ test.describe('event summary', () => {
 
     const ruka = page.locator('.event-card[data-event="ruka"]');
 
-    await expect(
-      page.locator(
-        '.event-card[data-event="titisee-neustadt"] .event-card__summary',
-      ),
-    ).toHaveCount(0);
+    if (pendingSlug) {
+      const pending = page.locator(`.event-card[data-event="${pendingSlug}"]`);
+
+      await expect(pending).toHaveCount(1);
+      await expect(pending.locator('.event-card__summary')).toHaveCount(0);
+    }
     await expect(ruka.locator('.event-card__summary')).toHaveText(
       'Podsumowanie',
     );
@@ -54,14 +74,13 @@ test.describe('event summary', () => {
   }
 
   test('an event without results has no summary', async ({ page }) => {
-    await page.goto('/2026-2027/titisee-neustadt/');
+    test.skip(!pendingSlug, 'every event of the season has results');
+    await page.goto(`/2026-2027/${pendingSlug}/`);
     await expect(
       page.getByRole('link', { name: 'Podsumowanie zawodów' }),
     ).toHaveCount(0);
 
-    const response = await page.goto(
-      '/2026-2027/titisee-neustadt/podsumowanie/',
-    );
+    const response = await page.goto(`/2026-2027/${pendingSlug}/podsumowanie/`);
 
     expect(response?.status()).toBe(404);
   });
