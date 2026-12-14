@@ -163,6 +163,33 @@ describe('buildEventSummary', () => {
     );
   });
 
+  it('lists the teams of the final round of a team competition', () => {
+    const titisee = buildEventSummary(
+      season,
+      eventOf('titisee-neustadt'),
+      getResults,
+      { homeNation: 'POL' },
+    );
+    const team = titisee.home.find((item) => item.kind === 'team');
+
+    expect(team?.finalists?.map((item) => item.nation)).toEqual([
+      'AUT',
+      'JPN',
+      'NOR',
+      'SUI',
+      'USA',
+      'GER',
+      'SLO',
+      'POL',
+    ]);
+    expect(team?.finalists?.at(-1)).toEqual({
+      rank: 8,
+      nation: 'POL',
+      total: 867.9,
+    });
+    expect(ruka.home[1]?.finalists).toBeUndefined();
+  });
+
   it('uses last season to name the favourites of the first event', () => {
     const first = buildEventSummary(
       season,

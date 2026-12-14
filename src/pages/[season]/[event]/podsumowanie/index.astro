@@ -231,6 +231,48 @@ const flops = [...data.flops, ...data.disqualified];
                 </span>
               </p>
             )}
+            {competition.finalists && competition.finalists.length > 0 && (
+              <div class="table-wrap">
+                <table class="table">
+                  <caption class="table__caption">{text.finalists}</caption>
+                  <thead>
+                    <tr>
+                      <th class="table__cell table__cell--number" scope="col">
+                        {text.place}
+                      </th>
+                      <th class="table__cell" scope="col">
+                        {text.team}
+                      </th>
+                      <th class="table__cell table__cell--number" scope="col">
+                        {text.total}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {competition.finalists.map((team) => (
+                      <tr
+                        class:list={[
+                          'table__row',
+                          team.nation === HOME_NATION && 'table__row--home',
+                        ]}
+                      >
+                        <td class="table__cell table__cell--number">
+                          {team.rank}
+                        </td>
+                        <td class="table__cell">
+                          <a class="table__link" href={nationPath(team.nation)}>
+                            {`${flag(team.nation)} ${getNationName(team.nation)}`.trim()}
+                          </a>
+                        </td>
+                        <td class="table__cell table__cell--number table__cell--strong">
+                          {points(team.total)}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
             {competition.athletes.length > 0 && (
               <div class="table-wrap">
                 <table class="table">

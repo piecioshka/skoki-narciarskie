@@ -18,6 +18,8 @@ interface SummaryText {
   disqualifiedShort: string;
   notStartedShort: string;
   teamPlace: (rank: number) => string;
+  finalists: string;
+  team: string;
   cup: string;
   cupNote: string;
   nationsCup: string;
@@ -82,6 +84,8 @@ export const summary: SummaryText = {
   disqualifiedShort: 'DSQ',
   notStartedShort: 'DNS',
   teamPlace: (rank) => `Polska: ${rank}. miejsce`,
+  finalists: 'Drużyny w II serii',
+  team: 'Drużyna',
   cup: 'Klasyfikacja generalna',
   cupNote:
     'Czołowa dziesiątka po zawodach i zmiana względem stanu sprzed nich.',

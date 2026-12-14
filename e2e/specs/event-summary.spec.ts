@@ -213,6 +213,22 @@ test.describe('event summary', () => {
     await expect(rows.nth(1)).not.toHaveClass(/table__row--out/);
   });
 
+  test('lists the teams that reached the final round', async ({ page }) => {
+    await page.goto('/2026-2027/titisee-neustadt/podsumowanie/');
+
+    const teams = page.getByRole('table', {
+      name: 'Drużyny w II serii',
+    });
+    const rows = teams.locator('tbody .table__row');
+
+    await expect(rows).toHaveCount(8);
+    await expect(rows.first()).toContainText('Austria');
+    await expect(rows.first()).toContainText('1086,9');
+    await expect(teams.locator('.table__row--home')).toContainText('Polska');
+    // Ninth after the first round.
+    await expect(teams).not.toContainText('Finlandia');
+  });
+
   test('marks a new row in yellow', async ({ page }) => {
     await page.goto('/2026-2027/wisla/podsumowanie/');
 

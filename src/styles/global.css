@@ -1134,6 +1134,13 @@ body {
   text-align: left;
 }
 
+.table__caption {
+  padding: 0.5rem 0.75rem 0;
+  color: var(--pal-text-muted);
+  font-size: var(--pal-font-size-sm);
+  text-align: left;
+}
+
 th.table__cell {
   border-bottom: 1px solid var(--pal-border);
   background: var(--pal-bg-panel);

@@ -68,6 +68,8 @@ export interface HomeCompetition extends CompetitionRef {
   athletes: HomeResult[];
   /** Place of the national team in a team competition. */
   team?: { rank: number; total: number; members: string[] };
+  /** Teams that jumped in the final round of a team competition, best first. */
+  finalists?: { rank: number; nation: string; total: number }[];
 }
 
 export interface StandingChange {
@@ -241,9 +243,8 @@ function homeOf(entry: Entry, nation: string): HomeCompetition | undefined {
       status: athlete.status,
       advanced: athlete.advanced,
     }));
-  const team = (entry.results.teams ?? []).find(
-    (item) => item.nation === nation,
-  );
+  const teams = entry.results.teams ?? [];
+  const team = teams.find((item) => item.nation === nation);
 
   return athletes.length > 0 || team
     ? {
@@ -256,6 +257,13 @@ function homeOf(entry: Entry, nation: string): HomeCompetition | undefined {
                 total: team.total,
                 members: team.members.map(fullName),
               },
+              finalists: teams
+                .filter((item) => item.advanced)
+                .map(({ rank, nation: code, total }) => ({
+                  rank,
+                  nation: code,
+                  total,
+                })),
             }
           : {}),
       }
