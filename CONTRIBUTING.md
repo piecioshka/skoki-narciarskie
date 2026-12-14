@@ -194,7 +194,7 @@ Strony `/kraje/` i `/kraje/[kod]/` nie mają własnych danych: `src/lib/nations.
 
 ## Mapy
 
-Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrzędne skoczni są w `src/data/hills.json` (`lat`, `lon`); zawody bez danych skoczni nie trafiają na mapę terminarza.
+Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrzędne skoczni są w `src/data/hills.json` (`lat`, `lon`); zawody bez danych skoczni nie trafiają na mapę terminarza, a ich strona nie ma mapy. Strona zawodów pokazuje jeden punkt: główną skocznię zawodów (`hillOfEvent`).
 
 ## Wyniki i podsumowanie zawodów
 

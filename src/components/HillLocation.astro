@@ -1,0 +1,33 @@
+---
+import { dict, getCountryName } from '../i18n';
+import type { Hill } from '../lib/schema';
+import PlacesMap from './PlacesMap.astro';
+
+interface Props {
+  hill: Hill;
+  /** Where the popup of the marker leads. */
+  href: string;
+}
+
+const { hill, href } = Astro.props;
+---
+
+{hill.lat !== null && hill.lon !== null && (
+  <section class="section" aria-labelledby="location-title">
+    <h3 class="section__title" id="location-title">
+      {dict.hillLocation}
+    </h3>
+    <PlacesMap
+      label={dict.hillLocation}
+      points={[
+        {
+          label: `${hill.name} HS${hill.hillSize}`,
+          note: `${hill.city}, ${getCountryName(hill.countryCode)}`,
+          lat: hill.lat,
+          lon: hill.lon,
+          href,
+        },
+      ]}
+    />
+  </section>
+)}

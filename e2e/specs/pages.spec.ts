@@ -606,6 +606,19 @@ test.describe('maps', () => {
     );
   });
 
+  test('event page shows its hill on a map', async ({ page }) => {
+    await page.goto('/2026-2027/titisee-neustadt/');
+
+    const map = page.locator('.js-map');
+    const marker = map.locator('path.leaflet-interactive');
+
+    await expect(map).toHaveAttribute('data-ready', 'true');
+    await expect(marker).toHaveCount(1);
+    await marker.click();
+    await map.locator('.map__link').click();
+    await expect(page).toHaveURL(/\/skocznie\/hochfirstschanze\/$/);
+  });
+
   test('map stays under the sticky top bar', async ({ page }) => {
     await page.goto('/skocznie/');
     await page.locator('.js-map').scrollIntoViewIfNeeded();
