@@ -372,7 +372,7 @@ test.describe('schedule', () => {
     const body = await response.text();
 
     expect(response.headers()['content-type']).toContain('text/calendar');
-    expect(body.match(/BEGIN:VEVENT/g)).toHaveLength(66);
+    expect(body.match(/BEGIN:VEVENT/g)).toHaveLength(67);
   });
 });
 
