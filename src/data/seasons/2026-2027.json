@@ -1464,8 +1464,38 @@
           "fisCodex": "0323",
           "documents": [
             {
+              "label": "Start List Qualification",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/57155500-717c-4d21-bd4d-e8760594b7ce.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f624771d-7e37-461e-b992-5ede5205c761.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },
