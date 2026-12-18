@@ -1451,7 +1451,13 @@
           "date": "2026-12-18",
           "time": "15:00",
           "status": "scheduled",
-          "channels": []
+          "channels": [],
+          "documents": [
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/87e53ef8-efe7-4567-a120-a437418690d3.pdf"
+            }
+          ]
         },
         {
           "fisRaceId": 7813,
