@@ -1470,6 +1470,10 @@
           "fisCodex": "0323",
           "documents": [
             {
+              "label": "Qualification Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0770adf3-7ae7-473c-b839-ed09736ca90f.pdf"
+            },
+            {
               "label": "Start List Qualification",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/57155500-717c-4d21-bd4d-e8760594b7ce.pdf"
             },
@@ -1480,12 +1484,12 @@
           ],
           "polishAthletes": [
             {
-              "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             },
             {
-              "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
             },
             {
               "name": "Piotr Żyła",
@@ -1496,12 +1500,12 @@
               "fisCompetitorId": 128281
             },
             {
-              "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294
             },
             {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099
             }
           ]
         },
@@ -1515,8 +1519,30 @@
           "fisCodex": "0012",
           "documents": [
             {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/14ba9065-7e31-4a58-8400-ee82ad89feda.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1e8f6d65-7caf-4ea3-8620-2119eaf37067.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },
