@@ -1523,6 +1523,10 @@
           "fisCodex": "0012",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/19d3fd5c-4ebd-457d-8ec4-a72302ba6275.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c523b06d-51bf-4087-a295-4b6111cff220.pdf"
             },
@@ -1537,6 +1541,67 @@
             {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1e8f6d65-7caf-4ea3-8620-2119eaf37067.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/611e93d5-6d03-4751-88a0-f41455fc2d5e.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/93418108-152f-4e0f-8733-fd068720482a.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/214e371d-d50b-42e0-a214-221a8fee9a88.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/2f059c5e-ad94-4827-b6e9-c7ce8560fe49.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a7901bdc-3232-44c2-9d7b-34fee1e6fc0c.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/23cd5f65-b4ed-428a-b5a3-46c1af40900f.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7816,
+          "kind": "individual",
+          "hillSize": 140,
+          "date": "2026-12-20",
+          "time": "16:00",
+          "status": "scheduled",
+          "fisCodex": "0013",
+          "documents": [
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/040d4712-9236-4156-baae-587016d49c77.pdf"
+            },
+            {
+              "label": "Media Stats",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/460dee81-8b85-4890-a22f-2f5f35fb6f02.pdf"
             }
           ],
           "polishAthletes": [
@@ -1555,21 +1620,6 @@
             {
               "name": "Kacper Tomasiak",
               "fisCompetitorId": 239625
-            }
-          ]
-        },
-        {
-          "fisRaceId": 7816,
-          "kind": "individual",
-          "hillSize": 140,
-          "date": "2026-12-20",
-          "time": "16:00",
-          "status": "scheduled",
-          "fisCodex": "0013",
-          "documents": [
-            {
-              "label": "Media Stats",
-              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/460dee81-8b85-4890-a22f-2f5f35fb6f02.pdf"
             }
           ]
         }
