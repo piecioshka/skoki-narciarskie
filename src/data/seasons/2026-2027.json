@@ -1596,6 +1596,10 @@
           "fisCodex": "0013",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/161db1b7-b21e-4f2d-a405-7f559969eebf.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/53a0a714-dbae-495e-925d-79ac80cd039d.pdf"
             },
@@ -1610,12 +1614,56 @@
             {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/460dee81-8b85-4890-a22f-2f5f35fb6f02.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5bebec75-3e91-4bee-9ee8-d1a10c915a97.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/7d0c0a0f-3b7e-492c-a126-7ba725d8fce2.pdf"
+            },
+            {
+              "label": "World Cup Allocation List",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f6ccb1cf-9251-4056-9755-952894b00142.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a8b60230-1e03-465c-bafd-d14496ab1be0.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/7e1174d5-afdd-4485-94c0-2758ce5e6279.pdf"
+            },
+            {
+              "label": "World Ranking List",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6188c1bd-c40a-41ee-9196-a3cf95fe988a.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e2d22559-0364-4ca4-af02-f0685f652979.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/918590ad-fcab-4031-8f83-e0c2f6232790.pdf"
             }
           ],
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
               "fisCompetitorId": 239625
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281
             }
           ]
         }
