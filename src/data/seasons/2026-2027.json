@@ -1596,6 +1596,14 @@
           "fisCodex": "0013",
           "documents": [
             {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/53a0a714-dbae-495e-925d-79ac80cd039d.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5617ef56-560b-410c-ae33-58b4e4b20886.pdf"
+            },
+            {
               "label": "Start List 1st Round",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/040d4712-9236-4156-baae-587016d49c77.pdf"
             },
@@ -1605,18 +1613,6 @@
             }
           ],
           "polishAthletes": [
-            {
-              "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
-            },
-            {
-              "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
-            },
-            {
-              "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
-            },
             {
               "name": "Kacper Tomasiak",
               "fisCompetitorId": 239625
