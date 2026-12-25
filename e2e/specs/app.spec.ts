@@ -609,12 +609,12 @@ test.describe('keyboard shortcuts', () => {
     await expect(opener).toBeFocused();
   });
 
-  test('"s" opens the schedule and "t" toggles the theme', async ({ page }) => {
+  test('"s" opens the schedule and "d" toggles the theme', async ({ page }) => {
     await page.goto('/');
 
     const before = await page.locator('html').getAttribute('data-theme');
 
-    await page.keyboard.press('t');
+    await page.keyboard.press('d');
     await expect(page.locator('html')).not.toHaveAttribute(
       'data-theme',
       before ?? '',

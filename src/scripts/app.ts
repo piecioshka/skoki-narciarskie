@@ -436,7 +436,7 @@ function setupShortcuts(): void {
   };
   const actions: Record<string, () => void> = {
     '?': open,
-    t: toggleTheme,
+    d: toggleTheme,
   };
 
   // Links in the layout carry their own key, so the layout is the one list.
@@ -457,7 +457,13 @@ function setupShortcuts(): void {
       return;
     }
 
-    const action = actions[event.key];
+    const isThemeKey = event.key.toLowerCase() === 'd';
+
+    if (isThemeKey && event.repeat) {
+      return;
+    }
+
+    const action = actions[isThemeKey ? 'd' : event.key];
 
     if (action) {
       event.preventDefault();

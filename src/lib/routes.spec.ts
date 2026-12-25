@@ -93,7 +93,7 @@ describe('NAV', () => {
     const keys = NAV.map((entry) => entry.shortcut);
 
     expect(new Set(keys).size).toBe(keys.length);
-    for (const reserved of ['?', 'h', 't', 'l']) {
+    for (const reserved of ['?', 'h', 'd', 'l']) {
       expect(keys).not.toContain(reserved);
     }
   });
