@@ -1708,8 +1708,34 @@
           "fisCodex": "0328",
           "documents": [
             {
+              "label": "Start List Qualification",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/3af893c8-75b2-44d9-9d39-4055499f6d75.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d7f90482-6bc2-406c-990d-7df95437af2a.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         },
