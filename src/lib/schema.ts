@@ -53,6 +53,11 @@ export const competitionSchema = z
         z.object({
           name: z.string().min(1),
           fisCompetitorId: z.number().int().positive(),
+          // Start number; team and jumper in team competitions, e.g. "7-4".
+          bib: z
+            .string()
+            .regex(/^\d+(-\d+)?$/)
+            .optional(),
         }),
       )
       .default([]),

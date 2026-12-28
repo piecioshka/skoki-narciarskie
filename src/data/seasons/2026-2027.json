@@ -141,27 +141,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "20"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "57"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "33"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "38"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "37"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "52"
             }
           ]
         },
@@ -207,19 +213,23 @@
           "polishAthletes": [
             {
               "name": "Anna Twardosz",
-              "fisCompetitorId": 190207
+              "fisCompetitorId": 190207,
+              "bib": "6-1"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "6-2"
             },
             {
               "name": "Kamila Karpiel",
-              "fisCompetitorId": 190131
+              "fisCompetitorId": 190131,
+              "bib": "6-3"
             },
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "6-4"
             }
           ]
         },
@@ -280,19 +290,23 @@
           "polishAthletes": [
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "39"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "43"
             },
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "4"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "38"
             }
           ]
         },
@@ -330,27 +344,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "45"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "55"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "31"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "54"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "32"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "46"
             }
           ]
         },
@@ -407,15 +427,18 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "45"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "55"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "31"
             }
           ]
         }
@@ -494,27 +517,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "32"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "60"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "56"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "36"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "44"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "58"
             }
           ]
         },
@@ -579,15 +608,18 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "10"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "20"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "41"
             }
           ]
         },
@@ -616,27 +648,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "15"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "25"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "53"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "55"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "45"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "50"
             }
           ]
         },
@@ -697,23 +735,28 @@
           "polishAthletes": [
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "25"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "45"
             },
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "15"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "53"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "55"
             }
           ]
         }
@@ -789,43 +832,53 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "28"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "29"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "45"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "41"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "63"
             },
             {
               "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "fisCompetitorId": 271294,
+              "bib": "65"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "50"
             },
             {
               "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "fisCompetitorId": 279099,
+              "bib": "64"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "48"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "62"
             }
           ]
         },
@@ -886,27 +939,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "6"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "49"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "45"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "29"
             },
             {
               "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "fisCompetitorId": 271294,
+              "bib": "50"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "44"
             }
           ]
         },
@@ -932,43 +991,53 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "10"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "46"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "30"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "64"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "38"
             },
             {
               "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "fisCompetitorId": 279099,
+              "bib": "63"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "50"
             },
             {
               "name": "Jakub Wolny",
-              "fisCompetitorId": 149455
+              "fisCompetitorId": 149455,
+              "bib": "47"
             },
             {
               "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "fisCompetitorId": 271294,
+              "bib": "62"
             },
             {
               "name": "Dawid Kubacki",
-              "fisCompetitorId": 111251
+              "fisCompetitorId": 111251,
+              "bib": "56"
             }
           ]
         },
@@ -1025,23 +1094,28 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "10"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "46"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "30"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "38"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "64"
             }
           ]
         }
@@ -1169,19 +1243,23 @@
           "polishAthletes": [
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "7-1"
             },
             {
               "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "fisCompetitorId": 271294,
+              "bib": "7-2"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "7-3"
             },
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "7-4"
             }
           ]
         },
@@ -1215,27 +1293,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "16"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "30"
             },
             {
               "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "fisCompetitorId": 279099,
+              "bib": "60"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "41"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "54"
             },
             {
               "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "fisCompetitorId": 271294,
+              "bib": "51"
             }
           ]
         },
@@ -1296,23 +1380,28 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "10"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "35"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "47"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "45"
             },
             {
               "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "fisCompetitorId": 279099,
+              "bib": "36"
             }
           ]
         },
@@ -1373,23 +1462,28 @@
           "polishAthletes": [
             {
               "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "fisCompetitorId": 279099,
+              "bib": "36"
             },
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "9"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "29"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "27"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "21"
             }
           ]
         }
@@ -1489,27 +1583,33 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "17"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "34"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "51"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "45"
             },
             {
               "name": "Kamil Waszek",
-              "fisCompetitorId": 271294
+              "fisCompetitorId": 271294,
+              "bib": "56"
             },
             {
               "name": "Szymon Sarniak",
-              "fisCompetitorId": 279099
+              "fisCompetitorId": 279099,
+              "bib": "62"
             }
           ]
         },
@@ -1570,19 +1670,23 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "3"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "17"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "37"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "47"
             }
           ]
         },
@@ -1651,19 +1755,23 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "3"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "19"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "38"
             },
             {
               "name": "Aleksander Zniszczoł",
-              "fisCompetitorId": 128281
+              "fisCompetitorId": 128281,
+              "bib": "50"
             }
           ]
         }
@@ -1727,23 +1835,28 @@
           "polishAthletes": [
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "14"
             },
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "31"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "46"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "48"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "56"
             }
           ]
         },
@@ -1768,23 +1881,28 @@
           "polishAthletes": [
             {
               "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407
+              "fisCompetitorId": 182407,
+              "bib": "35"
             },
             {
               "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "fisCompetitorId": 229687,
+              "bib": "37"
             },
             {
               "name": "Maciej Kot",
-              "fisCompetitorId": 118113
+              "fisCompetitorId": 118113,
+              "bib": "45"
             },
             {
               "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
+              "fisCompetitorId": 73232,
+              "bib": "49"
             },
             {
               "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "fisCompetitorId": 239625,
+              "bib": "2"
             }
           ]
         }

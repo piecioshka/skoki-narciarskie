@@ -1561,7 +1561,18 @@ th.table__cell--label {
 }
 
 .athletes__list .people__item {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
   padding: 0.25rem 0;
+}
+
+.athletes__bib {
+  flex: none;
+  font-family: var(--pal-font-mono);
+  font-size: var(--pal-font-size-md);
+  font-variant-numeric: tabular-nums;
+  color: var(--pal-text-muted);
 }
 
 /* Did not get through the qualification. */
@@ -1577,7 +1588,7 @@ th.table__cell--label {
 @media (min-width: 721px) {
   .competition--athletes {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 15rem;
+    grid-template-columns: minmax(0, 1fr) 18rem;
     align-items: start;
   }
 

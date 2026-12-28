@@ -260,6 +260,14 @@ const jsonLd = {
                               name={athlete.name}
                               url={athleteUrl(athlete)}
                             />
+                            {athlete.bib && (
+                              <span
+                                class="athletes__bib"
+                                title={dict.startNumber}
+                              >
+                                {`${dict.startNumberShort} ${athlete.bib}`}
+                              </span>
+                            )}
                           </li>
                         );
                       })}

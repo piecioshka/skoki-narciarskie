@@ -34,6 +34,23 @@ describe('parseAthletes', () => {
     ]);
   });
 
+  it('reads the start number, not the start order', () => {
+    const html = row(1, 'WASEK Pawel', 'POL').replace(
+      '<div class="g-lg justify-left bold">',
+      `<div class="g-lg-1 justify-right pr-1 bold">19</div>
+      <div class="g-lg-1 justify-right hidden-xs pr-1 gray">35</div>
+      <div class="g-lg-2 justify-right gray pr-1">6987</div>
+      <div class="g-lg justify-left bold">`,
+    );
+
+    expect(parseAthletes(html)).toEqual([
+      { name: 'Pawel Wasek', nation: 'POL', fisCompetitorId: 1, bib: '35' },
+    ]);
+    expect(parseAthletes(html.replace('>35<', '>7-4<'))).toEqual([
+      { name: 'Pawel Wasek', nation: 'POL', fisCompetitorId: 1, bib: '7-4' },
+    ]);
+  });
+
   it('finds nobody on a page without a start list', () => {
     expect(parseAthletes('<div>No results</div>')).toEqual([]);
   });

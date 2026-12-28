@@ -11,6 +11,8 @@ export interface StartListAthlete {
   name: string;
   nation: string;
   fisCompetitorId: number;
+  /** Start number; team and jumper in team competitions, e.g. `7-4`. */
+  bib?: string;
 }
 
 /** Whether FIS has published the start list of the competition. */
@@ -29,6 +31,12 @@ export function parseAthletes(html: string): StartListAthlete[] {
     const clean = stripComments(row, '');
     const id = /competitorid=(\d+)/.exec(clean)?.[1];
     const rawName = /justify-left bold">\s*([^<]+?)\s*</.exec(clean)?.[1];
+    // The first number of a row is the start order or the rank, in bold; the
+    // start number is the gray one next to it.
+    const bib =
+      /<div class="g-lg-1 [^"]*\bgray\b[^"]*">\s*(\d+(?:-\d+)?)\s*</.exec(
+        clean,
+      )?.[1];
 
     nation = /country__name-short">([A-Z]{3})</.exec(clean)?.[1] ?? nation;
     if (!id || !rawName) {
@@ -38,7 +46,14 @@ export function parseAthletes(html: string): StartListAthlete[] {
     const { givenName, familyName } = splitName(decodeEntities(rawName));
 
     return givenName
-      ? [{ name: `${givenName} ${familyName}`, nation, fisCompetitorId: +id }]
+      ? [
+          {
+            name: `${givenName} ${familyName}`,
+            nation,
+            fisCompetitorId: +id,
+            ...(bib ? { bib } : {}),
+          },
+        ]
       : [];
   });
 }

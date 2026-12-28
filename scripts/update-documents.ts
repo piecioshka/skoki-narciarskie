@@ -87,9 +87,10 @@ async function fetchPolishAthletes(raceId: number) {
 
   return athletes
     .filter((athlete) => athlete.nation === 'POL')
-    .map(({ name, fisCompetitorId }) => ({
+    .map(({ name, fisCompetitorId, bib }) => ({
       name: withKnownSpelling(name, spellings),
       fisCompetitorId,
+      bib,
     }));
 }
 

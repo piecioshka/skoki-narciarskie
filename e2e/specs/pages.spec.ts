@@ -1118,6 +1118,24 @@ test.describe('polish athletes', () => {
     expect(list!.y).toBeCloseTo(info!.y, -1);
   });
 
+  test('the lists show start numbers', async ({ page }) => {
+    await page.goto('/2026-2027/oberstdorf/');
+
+    await expect(
+      page
+        .locator('.competition[data-race="7828"] .people__item', {
+          hasText: 'Kacper Tomasiak',
+        })
+        .locator('.athletes__bib'),
+    ).toHaveText('nr 14');
+
+    // In team competitions: the number of the team and of the jumper.
+    await page.goto('/2026-2027/titisee-neustadt/');
+    await expect(
+      page.locator('.competition[data-race="7808"] .athletes__bib'),
+    ).toHaveText(['nr 7-1', 'nr 7-2', 'nr 7-3', 'nr 7-4']);
+  });
+
   test('Poles out of a qualification are greyed out', async ({ page }) => {
     await page.goto('/2026-2027/wisla/');
 

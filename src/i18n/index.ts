@@ -153,6 +153,8 @@ interface Dictionary {
   pastTeam: string;
   officials: string;
   polishAthletes: string;
+  startNumber: string;
+  startNumberShort: string;
   officialRoles: Record<OfficialRole, string>;
   switchTheme: string;
   repository: string;
@@ -437,6 +439,8 @@ export const dict: Dictionary = {
   pastTeam: 'Konkursy drużynowe',
   officials: 'Sędziowie i delegaci',
   polishAthletes: 'Polacy na liście startowej',
+  startNumber: 'Numer startowy',
+  startNumberShort: 'nr',
   officialRoles: {
     'technical-delegate': 'Delegat techniczny FIS',
     'technical-delegate-assistant': 'Asystent delegata technicznego',
