@@ -57,7 +57,12 @@ const sharedPanels = competitions.filter((item) => item !== buildTimeNext);
           <span role="img" aria-label={getCountryName(item.event.countryCode)}>
             {getFlag(item.event.countryCode)}
           </span>
-          {item.event.city}
+          <a
+            class="next__title-link"
+            href={eventPath(season.id, item.event.slug)}
+          >
+            {item.event.city}
+          </a>
         </h3>
         <p class="next__meta">
           {dict.kinds[item.competition.kind]} ·{' '}

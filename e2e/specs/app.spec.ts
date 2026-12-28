@@ -89,6 +89,12 @@ test.describe('home page', () => {
     ).toBeVisible();
   });
 
+  test('links the city to the event page', async ({ page }) => {
+    await openAt(page, '/', BEFORE_SEASON);
+    await page.locator('.js-next:visible .next__title-link').click();
+    await expect(page).toHaveURL(/\/2026-2027\/lillehammer\/$/);
+  });
+
   test('shows a photo of the hill next to the details', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await openAt(page, '/', BEFORE_SEASON);
