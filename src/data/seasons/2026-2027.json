@@ -1708,6 +1708,10 @@
           "fisCodex": "0328",
           "documents": [
             {
+              "label": "Qualification Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6f9760c6-8257-4bc0-88b7-a86fa78e95d2.pdf"
+            },
+            {
               "label": "Start List Qualification",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/3af893c8-75b2-44d9-9d39-4055499f6d75.pdf"
             },
@@ -1722,24 +1726,24 @@
           ],
           "polishAthletes": [
             {
-              "name": "Piotr Żyła",
-              "fisCompetitorId": 73232
-            },
-            {
-              "name": "Maciej Kot",
-              "fisCompetitorId": 118113
-            },
-            {
-              "name": "Klemens Joniak",
-              "fisCompetitorId": 229687
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             },
             {
               "name": "Paweł Wąsek",
               "fisCompetitorId": 182407
             },
             {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
             }
           ]
         },
@@ -1753,8 +1757,34 @@
           "fisCodex": "0022",
           "documents": [
             {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d585432f-2e60-46ef-8a2f-b066d30ca050.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/aa55aaaa-d354-4579-abff-cc738f0a534d.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625
             }
           ]
         }
