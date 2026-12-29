@@ -8,11 +8,15 @@ export interface CareerPodiums {
   third: number;
 }
 
-/** Sums the "World Cup Podiums Individual" table: one row per season. */
+/**
+ * Sums the "World Cup Podiums Individual" table: one row per season. An athlete
+ * without a World Cup podium gets the table of a lower category in its place
+ * ("FIS Cup Podiums Individual"), which does not count.
+ */
 export function parsePodiums(html: string): CareerPodiums {
   const text = htmlToText(html);
   const table =
-    /Position 1 Position 2 Position 3 Podiums((?: \d{4} \d+ \d+ \d+ \d+)*)/.exec(
+    /World Cup Podiums Individual\D*? Position 1 Position 2 Position 3 Podiums((?: \d{4} \d+ \d+ \d+ \d+)*)/.exec(
       text,
     );
   const numbers = (table?.[1] ?? '')
