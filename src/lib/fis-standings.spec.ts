@@ -88,6 +88,55 @@ describe('parseStandings', () => {
     ).toBe('WRL');
   });
 
+  describe('with the winter in its own column', () => {
+    const column = (label: string, points: string, bold = ''): string => `
+      <div class="hidden-md-up justify-left hidden-xs">${label}</div>
+      <div class="g-xs-5 justify-right${bold}">1</div>
+      <div class="pl-xs-1 justify-right${bold}">${points}</div>`;
+    const athlete = (name: string, overall: string, winter: string): string => `
+      <a class="table-row" href="https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=${name.length}&cupcode=COC">
+        <div class="justify-left bold">${name}</div>
+        <span class="country__name-short">AUT</span>
+        ${column('Overall (WIN + SUM)', overall, ' bold')}
+        ${column('Winter Cup Standing', winter)}
+      </a>`;
+    const totals = (page: string): unknown[] =>
+      parseStandings(page).rows.map((item) => [
+        item.rank,
+        item.familyName,
+        item.points,
+      ]);
+
+    it('adds the winter an overall column misses', () => {
+      expect(
+        totals(
+          athlete('AIGNER Clemens', '600', '---') +
+            athlete('HAAGEN Lukas', '279', '665') +
+            athlete('STEINBERGER Jakob', '---', '490') +
+            athlete('MASLE Rok', '200', '290') +
+            athlete('NOBODY Joe', '---', '---'),
+        ),
+      ).toEqual([
+        [1, 'Haagen', 944],
+        [2, 'Aigner', 600],
+        [3, 'Steinberger', 490],
+        [3, 'Masle', 490],
+      ]);
+    });
+
+    it('leaves a complete overall column alone', () => {
+      expect(
+        totals(
+          athlete('AIGNER Clemens', "1'085", '857') +
+            athlete('STROEM Joergen Oliver', '677', '677'),
+        ),
+      ).toEqual([
+        [1, 'Aigner', 1085],
+        [1, 'Stroem', 677],
+      ]);
+    });
+  });
+
   it('returns no rows for a page without a table', () => {
     expect(parseStandings('<html></html>')).toEqual({
       cupCode: undefined,

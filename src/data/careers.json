@@ -7072,6 +7072,13 @@
     "birthDate": "2005-01-08",
     "club": "Azs Zakopane"
   },
+  "221231": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-02-22",
+    "club": "Am Bachtel"
+  },
   "221235": {
     "wins": 0,
     "second": 0,
@@ -7574,6 +7581,13 @@
     "birthDate": "2006-12-15",
     "club": "SSK VELENJE"
   },
+  "251772": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-03-19",
+    "club": "NSK TRZIC FMG"
+  },
   "251777": {
     "wins": 0,
     "second": 0,
@@ -7656,6 +7670,20 @@
     "birthDate": "2006-06-06",
     "club": "SC Oberstdorf"
   },
+  "263927": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2009",
+    "club": "CLUB DES SPORTS COURCHEVEL"
+  },
+  "264065": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2009",
+    "club": "SC Hinterzarten"
+  },
   "265203": {
     "wins": 0,
     "second": 0,
@@ -7691,6 +7719,13 @@
     "birthDate": "2005-11-03",
     "club": "SSK Ljubno BTC"
   },
+  "269977": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2009",
+    "club": "Skotfoss Turn og Idrettsforening"
+  },
   "270266": {
     "wins": 0,
     "second": 0,
@@ -7710,6 +7745,13 @@
     "third": 0,
     "birthDate": "2006-08-04",
     "club": "LKS Olimpia Goleszow"
+  },
+  "271461": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2006",
+    "club": "Gjerpenkollen hoppklubb"
   },
   "274099": {
     "wins": 0,

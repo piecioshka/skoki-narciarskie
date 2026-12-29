@@ -61,24 +61,77 @@ function toNumber(text: string | undefined): number {
   return Number((text ?? '').replace(/\D/g, ''));
 }
 
-function parseRow(html: string): ParsedRow | undefined {
+type Athlete = Omit<ParsedRow, 'rank' | 'points'>;
+
+function parseAthlete(html: string): Athlete | undefined {
   const id = /competitorid=(\d+)/.exec(html)?.[1];
   const name = /<div[^>]*>\s*([^<\s][^<]*?)\s*</.exec(html)?.[1];
   const nation = /country__name-short">([A-Z]{3})</.exec(html)?.[1];
+
+  return id && name && nation
+    ? { ...athleteName(name), nation, fisCompetitorId: Number(id) }
+    : undefined;
+}
+
+function parseRow(html: string): ParsedRow | undefined {
+  const athlete = parseAthlete(html);
   const [rank, points] = [
     ...html.matchAll(/justify-right bold">([^<]+)</g),
   ].map((match) => match[1]);
 
-  if (!id || !name || !nation || !rank || !points) {
+  return athlete && rank && points
+    ? { ...athlete, rank: toNumber(rank), points: toNumber(points) }
+    : undefined;
+}
+
+/** Points of one column of a row; undefined when the page has no such column. */
+function columnPoints(html: string, label: string): number | undefined {
+  const column = html.split(`>${label}</div>`)[1];
+  const [, points] = [
+    ...(column ?? '').matchAll(/justify-right(?: bold)?">([^<]*)</g),
+  ].map((match) => match[1]);
+
+  return column === undefined ? undefined : toNumber(points);
+}
+
+/**
+ * Rows of a Continental Cup page whose overall column misses the winter, as
+ * FIS serves it during the season: the winter points are added and the places
+ * counted again. Undefined when the overall column is complete.
+ */
+function rowsWithWinter(chunks: string[]): ParsedRow[] | undefined {
+  const entries = chunks.flatMap((html) => {
+    const athlete = parseAthlete(html);
+
+    return athlete
+      ? [
+          {
+            athlete,
+            overall: columnPoints(html, 'Overall (WIN + SUM)') ?? 0,
+            summer: columnPoints(html, 'Summer Cup Standing'),
+            winter: columnPoints(html, 'Winter Cup Standing') ?? 0,
+          },
+        ]
+      : [];
+  });
+
+  // An overall lower than its winter part cannot include the winter.
+  if (!entries.some(({ overall, winter }) => winter > overall)) {
     return undefined;
   }
-  return {
-    ...athleteName(name),
-    rank: toNumber(rank),
-    nation,
-    points: toNumber(points),
-    fisCompetitorId: Number(id),
-  };
+
+  const totals = entries
+    .map(({ athlete, overall, summer, winter }) => ({
+      ...athlete,
+      points: (summer ?? overall) + winter,
+    }))
+    .filter(({ points }) => points > 0)
+    .sort((a, b) => b.points - a.points);
+
+  return totals.map((row) => ({
+    ...row,
+    rank: totals.findIndex(({ points }) => points === row.points) + 1,
+  }));
 }
 
 function rowChunks(html: string): string[] {
@@ -86,11 +139,14 @@ function rowChunks(html: string): string[] {
 }
 
 export function parseStandings(html: string): ParsedStandings {
-  const rows = rowChunks(html).flatMap((chunk) => {
-    const row = parseRow(chunk);
+  const chunks = rowChunks(html);
+  const rows =
+    rowsWithWinter(chunks) ??
+    chunks.flatMap((chunk) => {
+      const row = parseRow(chunk);
 
-    return row ? [row] : [];
-  });
+      return row ? [row] : [];
+    });
 
   return {
     cupCode: /athlete-biography[^"]*cupcode=([A-Z]+)/.exec(html)?.[1],
