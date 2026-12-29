@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildPersonCards } from './person-cards';
+import { toPersonKey } from './person-key';
+import { getStandings, getStandingsSeasons } from './standings';
 
 const cards = buildPersonCards();
 
@@ -49,5 +51,23 @@ describe('buildPersonCards', () => {
       factOf('andreas widhoelzl', 'Punkty PŚ'),
     );
     expect(factOf('andreas widholzl', 'Punkty PŚ')).toBeDefined();
+  });
+
+  it('describes an athlete known only from the Continental Cup', () => {
+    const card = cards.get('ben bayer');
+
+    expect(card?.nation).toBe('GER');
+    expect(card?.birthDate).toBeDefined();
+    expect(factOf('ben bayer', 'Najlepsze miejsce w PK')).toBeDefined();
+    expect(factOf('ben bayer', 'Punkty PK')).toBeDefined();
+  });
+
+  it('has a card for everyone in the Continental Cup standings', () => {
+    const missing = getStandingsSeasons('continental-cup')
+      .flatMap((id) => getStandings(id, 'continental-cup')?.rows ?? [])
+      .map((row) => toPersonKey(`${row.givenName} ${row.familyName}`))
+      .filter((key) => !factOf(key, 'Punkty PK'));
+
+    expect(missing).toEqual([]);
   });
 });

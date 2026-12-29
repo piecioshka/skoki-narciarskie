@@ -115,6 +115,25 @@ test.describe('continental cup', () => {
     ).toBeGreaterThan(rows * 0.9);
   });
 
+  test('hovering an athlete in the standings shows the card', async ({
+    page,
+  }) => {
+    await page.goto(`${ROOT}/2025-2026/klasyfikacja/`);
+    // The hover handler exists only once the page script has run.
+    await page.waitForLoadState('load');
+    await page
+      .locator('.table__row', { hasText: 'Ben Bayer' })
+      .locator('.person')
+      .hover();
+
+    const card = page.locator('#person-card');
+
+    await expect(card.locator('.person-card__name')).toHaveText('Ben Bayer');
+    await expect(card.locator('.person-card__photo')).toBeVisible();
+    await expect(card).toContainText('Data urodzenia');
+    await expect(card).toContainText('Najlepsze miejsce w PK');
+  });
+
   test('leads from the standings only to existing nation pages', async ({
     page,
     request,

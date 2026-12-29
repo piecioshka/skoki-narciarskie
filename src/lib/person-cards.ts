@@ -3,6 +3,7 @@
 // people. Built once per language at build time; the browser only renders it.
 import { dict } from '../i18n';
 import { getCareer } from './careers';
+import { CUPS } from './cups';
 import { formatThousands } from './hills';
 import { getNationFlag, getNationName } from './links';
 import { getNations, type AthleteSummary } from './nations';
@@ -31,6 +32,13 @@ export interface PersonCard {
   facts: PersonFact[];
 }
 
+/** What an athlete reached in the overall standings of the Continental Cup. */
+interface ContinentalSummary {
+  nation: string;
+  bestRank: number;
+  points: number;
+}
+
 // One person under every spelling of the name found in the data.
 interface Draft {
   /** Spelling by exact person key. */
@@ -38,6 +46,7 @@ interface Draft {
   nation?: string | undefined;
   fisCompetitorId?: number | undefined;
   summary?: AthleteSummary | undefined;
+  continental?: ContinentalSummary | undefined;
   tournamentWins: string[];
   facts: PersonFact[];
 }
@@ -97,9 +106,42 @@ function addStandingsAthletes(drafts: Drafts): void {
   }
 }
 
+function summarizeContinentalCup(): Map<number, ContinentalSummary> {
+  const summaries = new Map<number, ContinentalSummary>();
+
+  // Newest season first, so the first row met has the latest nation.
+  for (const seasonId of getStandingsSeasons('continental-cup')) {
+    for (const row of getStandings(seasonId, 'continental-cup')?.rows ?? []) {
+      const known = summaries.get(row.fisCompetitorId);
+
+      summaries.set(row.fisCompetitorId, {
+        nation: known?.nation ?? row.nation,
+        bestRank: Math.min(known?.bestRank ?? row.rank, row.rank),
+        points: (known?.points ?? 0) + row.points,
+      });
+    }
+  }
+  return summaries;
+}
+
+/** Runs after the World Cup, whose nation and FIS id take precedence. */
+function addContinentalAthletes(drafts: Drafts): void {
+  const summaries = summarizeContinentalCup();
+
+  for (const seasonId of getStandingsSeasons('continental-cup')) {
+    for (const row of getStandings(seasonId, 'continental-cup')?.rows ?? []) {
+      const draft = draftOf(drafts, `${row.givenName} ${row.familyName}`);
+
+      draft.fisCompetitorId ??= row.fisCompetitorId;
+      draft.continental ??= summaries.get(draft.fisCompetitorId);
+      draft.nation ??= draft.continental?.nation ?? row.nation;
+    }
+  }
+}
+
 /** Athletes named in competition results and on the Polish start lists. */
 function addCompetitionAthletes(drafts: Drafts): void {
-  for (const season of getSeasons()) {
+  for (const season of CUPS.flatMap((cup) => getSeasons(cup))) {
     for (const event of season.events) {
       for (const competition of event.competitions) {
         for (const place of competition.results) {
@@ -198,6 +240,16 @@ function careerFacts(summary: AthleteSummary): PersonFact[] {
   ];
 }
 
+function continentalFacts(summary: ContinentalSummary): PersonFact[] {
+  return [
+    { label: dict.bestContinentalRank, value: String(summary.bestRank) },
+    {
+      label: dict.continentalCupPoints,
+      value: formatThousands(summary.points),
+    },
+  ];
+}
+
 function toCard(draft: Draft, name: string): PersonCard {
   const career =
     draft.fisCompetitorId === undefined
@@ -215,6 +267,7 @@ function toCard(draft: Draft, name: string): PersonCard {
     ...(career?.club ? { club: career.club } : {}),
     facts: [
       ...(draft.summary ? careerFacts(draft.summary) : []),
+      ...(draft.continental ? continentalFacts(draft.continental) : []),
       ...(trophies.length > 0
         ? [{ label: `🏆 ${dict.trophies}`, value: trophies.join(', ') }]
         : []),
@@ -228,6 +281,7 @@ export function buildPersonCards(): Map<string, PersonCard> {
   const drafts: Drafts = new Map();
 
   addStandingsAthletes(drafts);
+  addContinentalAthletes(drafts);
   addCompetitionAthletes(drafts);
   addTournamentPeople(drafts);
   addCoaches(drafts);

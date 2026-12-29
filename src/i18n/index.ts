@@ -138,6 +138,8 @@ interface Dictionary {
   competitionWins: string;
   bestOverallRank: string;
   worldCupPoints: string;
+  bestContinentalRank: string;
+  continentalCupPoints: string;
   born: string;
   age: string;
   sort: string;
@@ -435,6 +437,8 @@ export const dict: Dictionary = {
   competitionWins: 'Zwycięstwa / podia',
   bestOverallRank: 'Najlepsze miejsce w PŚ',
   worldCupPoints: 'Punkty PŚ',
+  bestContinentalRank: 'Najlepsze miejsce w PK',
+  continentalCupPoints: 'Punkty PK',
   born: 'Data urodzenia',
   age: 'Wiek',
   sort: 'Sortuj',

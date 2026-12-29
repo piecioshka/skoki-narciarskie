@@ -195,7 +195,7 @@ Klucz osoby nie rozróżnia transliteracji: `Hoerl` i `Hörl` albo `Haare` i `H�
 
 Najechanie kursorem na osobę z portretem (albo fokus klawiaturą na jej linku) pokazuje dymek: większe zdjęcie, kraj, datę urodzenia, klub i osiągnięcia. `Esc` go chowa.
 
-- dane składa `src/lib/person-cards.ts` z klasyfikacji, `careers.json`, turniejów, kadr i trenerów, raz na język
+- dane składa `src/lib/person-cards.ts` z klasyfikacji obu pucharów, `careers.json`, turniejów, kadr i trenerów, raz na język
 - trafiają do jednego pliku, `/osoby.json` (`src/pages/osoby.json.ts`), który skrypt strony pobiera dopiero przy pierwszym najechaniu
 - `src/scripts/person-card.ts` wiąże dymek z każdym elementem `data-person` (dodaje go komponent `Avatar`); nowe miejsce z portretem dostaje dymek bez dodatkowej pracy
 - dymek to popover pozycjonowany przez CSS anchor positioning (`.person-card` w `global.css`), bez liczenia pozycji w JS; przeglądarka bez tej funkcji po prostu go nie pokazuje
