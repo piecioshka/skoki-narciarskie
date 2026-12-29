@@ -25,6 +25,7 @@ function competition(overrides: Partial<Competition>): Competition {
 function season(competitions: Competition[]): Season {
   return {
     id: '2026-2027',
+    cup: 'world-cup',
     channels: {},
     events: [
       {

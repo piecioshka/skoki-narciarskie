@@ -9,11 +9,12 @@ import {
   parsePodium,
   parseRaces,
   slugify,
+  toCountryCode,
   toHillType,
   toKind,
+  toTimeZone,
 } from '../src/lib/fis-season.ts';
 import { decodeEntities } from '../src/lib/html-text.ts';
-import { getNationCountryCode } from '../src/lib/links.ts';
 import { seasonSchema } from '../src/lib/schema.ts';
 
 const FOUR_HILLS = [
@@ -30,50 +31,6 @@ if (!/^\d{4}-\d{4}$/.test(season)) {
 }
 
 const seasonCode = season.slice(5);
-
-function toCountryCode(nation: string): string {
-  const code = getNationCountryCode(nation);
-
-  // An unknown host would end up without a flag, so the import stops instead.
-  if (!code) {
-    throw new Error(
-      `Unknown host nation: ${nation}; add it to FIS_NATIONS in src/lib/links.ts`,
-    );
-  }
-  return code;
-}
-
-// FIS leaves the time zone of some older events empty; the host country
-// decides then (Russia hosted only in Nizhny Tagil, Canada only in Whistler).
-const ZONES: Record<string, string> = {
-  AT: 'Europe/Vienna',
-  CA: 'America/Vancouver',
-  CH: 'Europe/Zurich',
-  CN: 'Asia/Shanghai',
-  CZ: 'Europe/Prague',
-  DE: 'Europe/Berlin',
-  FI: 'Europe/Helsinki',
-  IT: 'Europe/Rome',
-  JP: 'Asia/Tokyo',
-  KR: 'Asia/Seoul',
-  KZ: 'Asia/Almaty',
-  NO: 'Europe/Oslo',
-  PL: 'Europe/Warsaw',
-  RO: 'Europe/Bucharest',
-  RU: 'Asia/Yekaterinburg',
-  SE: 'Europe/Stockholm',
-  SI: 'Europe/Ljubljana',
-  US: 'America/New_York',
-};
-
-function toTimeZone(fromFis: string | undefined, countryCode: string): string {
-  const zone = fromFis || ZONES[countryCode];
-
-  if (!zone) {
-    throw new Error(`No time zone for host country: ${countryCode}`);
-  }
-  return zone;
-}
 
 const fis = createFisClient({ cache: fileCache() });
 

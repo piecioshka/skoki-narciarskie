@@ -44,6 +44,9 @@ Strona jest w pełni statyczna (Astro, `output: 'static'`). Build nie zna bież�
 - `src/scripts/app.ts` - skrypt przeglądarkowy: godziny w strefie widza, fazy, odliczanie, motyw, skróty
 - `src/scripts/start-alerts.ts` i `src/lib/start-alerts.ts` - powiadomienia przeglądarki o starcie zawodów, dzwonek i przełącznik
 - `src/scripts/alert-log.ts` i `src/lib/alert-log.ts` - dziennik pokazanych powiadomień
+- `src/views/` - treść stron wspólnych dla obu pucharów (strona główna, terminarz, zawody, klasyfikacja); puchar dostają jako prop
+- `src/lib/cups.ts` - przejście na odpowiednik strony w drugim pucharze
+- `src/data/continental/` - sezony i klasyfikacje Pucharu Kontynentalnego
 - `src/pages/` - widoki: strona główna, terminarz sezonu, strona zawodów, endpoint `kalendarz.ics`
 - `e2e/specs/` - testy Playwright z podmienionym zegarem
 - `src/data/standings/` - klasyfikacja generalna, jeden plik na sezon
@@ -65,6 +68,7 @@ Trasy:
 - `/[sezon]/klasyfikacja/` - klasyfikacja generalna
 - `/[sezon]/puchar-narodow/` - Puchar Narodów
 - `/[sezon]/galeria/` - galeria odręcznych programów
+- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/klasyfikacja/` i `[sezon]/kalendarz.ics`
 - `/turnieje/` i `/turnieje/[slug]/` - lista i profile turniejów
 - `/skocznie/` i `/skocznie/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
 - `/skocznie/porownanie/` - tabela porównania parametrów technicznych wszystkich skoczni (sortowanie po kolumnach, największa wartość w kolumnie pogrubiona)
@@ -109,7 +113,7 @@ Plik `src/data/seasons/<sezon>.json`:
     - `channels` - własna lista kanałów konkursu; bez pola obowiązuje lista zawodów, pusta lista znaczy "bez transmisji"
     - `fisCodex` - kodeks konkursu do wyników na żywo; trening go nie ma, bo FIS prowadzi go pod kodeksem kwalifikacji z tego samego dnia
     - `documents` - PDF-y konkursu (listy startowe, wyniki, Media Stats), wpisywane przez `npm run documents`
-    - `polishAthletes` - Polacy z listy startowej FIS
+    - `polishAthletes` - Polacy z listy startowej FIS; `bib` to numer startowy, w drużynówkach drużyna i zawodnik (np. `7-4`)
     - `results` - podium; w sezonach importowanych z FIS jest w pliku, w bieżącym bierze się z pełnych wyników (`podiumFromResults` w `src/lib/podium.ts`)
 
 `date` i `time` są w czasie lokalnym skoczni. `time: null` oznacza, że godzina nie jest jeszcze znana; strona pokazuje wtedy samą datę. `status` przyjmuje `scheduled`, `cancelled` albo `moved`.
@@ -132,6 +136,14 @@ Po zmianie pliku sezonu uruchom `npm test` (walidacja schematu) i `npm run build
 
 Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko typ: normalna, duża, mamucia), stąd `hillSize: null`, `hillType` i `hillName: null`. Nazwa skoczni na stronie pochodzi wtedy z `src/data/hills.json`. Drugie zawody w tej samej miejscowości w jednym sezonie dostają slug z numerem, np. `planica-2`.
 
+## Puchar Kontynentalny
+
+`npm run continental` odświeża bieżący sezon w `src/data/continental/seasons/<sezon>.json`: kalendarz, godziny, dokumenty, podia i Polaków z numerami startowymi. Format pliku jest ten sam co w Pucharze Świata, z polem `cup: "continental-cup"`. Zawody zakończone ponad trzy dni temu, które mają komplet podiów, zostają bez zmian i nie kosztują zapytań. Co godzinę robi to workflow `refresh-data.yml`.
+
+`npm run continental -- <sezon>` pobiera cały starszy sezon (jedno zapytanie na 3 sekundy, strony w `tmp/fis-cache/`). Plików nie edytuje się ręcznie: cały sezon pochodzi z FIS, a pisownię miast i strefy czasowe poprawia `src/lib/fis-continental.ts`.
+
+Puchar Kontynentalny nie ma stron z pełnymi wynikami, plakatu z odliczaniem, powiadomień ani nadawców. Nazwę skoczni pokazuje tylko wtedy, gdy `hills.json` ma w tym mieście skocznię tego samego typu (normalna albo duża).
+
 ## Dodanie sezonu
 
 1. Utwórz `src/data/seasons/<sezon>.json` według opisu wyżej.
@@ -140,7 +152,7 @@ Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko ty
 
 ## Klasyfikacja generalna
 
-`npm run standings` pobiera tabelę Pucharu Świata mężczyzn z FIS i zapisuje ją do `src/data/standings/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem: `npm run standings -- 2025-2026`). Co godzinę robi to workflow `refresh-data.yml`. Zanim sezon się zacznie, strona pokazuje końcową tabelę poprzedniego sezonu.
+`npm run standings` pobiera z FIS tabele Pucharu Świata i Pucharu Kontynentalnego mężczyzn i zapisuje je do `src/data/standings/<sezon>.json` i `src/data/continental/standings/<sezon>.json` (domyślnie najnowszy sezon, inny podaje się argumentem: `npm run standings -- 2025-2026`). Co godzinę robi to workflow `refresh-data.yml`. Zanim sezon się zacznie, strona pokazuje końcową tabelę poprzedniego sezonu.
 
 Nad tabelą stoją tagi krajów (`src/scripts/nation-filter.ts`): wciśnięte zostawiają w tabeli tylko zawodników tych krajów, a wybór jest pamiętany w `localStorage` między sezonami. Kolumna "Wiek" liczy lata z daty urodzenia (`getBirthDate` w `src/lib/people.ts`): w trwającym sezonie na dziś (skrypt strony przelicza je w przeglądarce), w zakończonym na 31 marca, czyli koniec sezonu. Gdy znany jest tylko rok urodzenia, wiek ma znak `~`. Data urodzenia jest w podpowiedzi komórki i w dymku, a kolumna znika na wąskim ekranie. Tabelę sortuje się kliknięciem w nagłówek "Miejsce" albo "Wiek" (`src/scripts/table-sort.ts`, komponent `SortButton`): wiersz niesie wartość kolumny w `data-sort-<klucz>`, a wiersze bez wartości zostają na końcu.
 

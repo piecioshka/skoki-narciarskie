@@ -1,0 +1,19 @@
+---
+import { getStandingsSeasons } from '../../../../lib/standings';
+import StandingsView from '../../../../views/StandingsView.astro';
+
+// Standings reach further back than the schedules, so the pages follow the
+// standings files instead of the season files.
+export function getStaticPaths() {
+  return getStandingsSeasons('continental-cup').map((seasonId) => ({
+    params: { season: seasonId },
+    props: { seasonId },
+  }));
+}
+
+interface Props {
+  seasonId: string;
+}
+---
+
+<StandingsView seasonId={Astro.props.seasonId} cup="continental-cup" />

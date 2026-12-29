@@ -1036,8 +1036,13 @@ body {
   margin-left: 0.375rem;
 }
 
-@media (max-width: 380px) {
-  /* The logo mark alone keeps the 56 px bar on one line. */
+.topbar__cup {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 560px) {
+  /* The logo mark alone leaves room for the cup menu on the 56 px bar. */
   .topbar__logo-text {
     position: absolute;
     width: 1px;
@@ -1045,6 +1050,17 @@ body {
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+
+  .topbar__logo {
+    flex: none;
+  }
+
+  .select.topbar__cup {
+    padding-right: 22px;
+    padding-left: 0.5rem;
+    background-position: right 7px center;
+    font-size: var(--pal-font-size-sm);
   }
 
   .topbar__logo-link {

@@ -1,0 +1,18 @@
+---
+import { getSeasons } from '../../../lib/seasons';
+import type { Season } from '../../../lib/schema';
+import SeasonView from '../../../views/SeasonView.astro';
+
+export function getStaticPaths() {
+  return getSeasons('continental-cup').map((season) => ({
+    params: { season: season.id },
+    props: { season },
+  }));
+}
+
+interface Props {
+  season: Season;
+}
+---
+
+<SeasonView season={Astro.props.season} />

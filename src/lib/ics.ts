@@ -59,7 +59,8 @@ function buildEvent(item: ScheduledCompetition, stamp: string): string[] {
 /** Builds an iCalendar feed with every competition of the season. */
 export function buildCalendar(season: Season, now: Date): string {
   const stamp = formatInstant(now);
-  const name = `${dict.siteName} ${formatSeasonLabel(season.id)}`;
+  const cup = season.cup === 'world-cup' ? '' : `${dict.cups[season.cup]} `;
+  const name = `${dict.siteName} ${cup}${formatSeasonLabel(season.id)}`;
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',

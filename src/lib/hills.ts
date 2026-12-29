@@ -66,10 +66,17 @@ export function venueKey(event: SeasonEvent): string {
 /** Hills of the venue that match the kind of the event, smallest first. */
 export function getEventHills(event: SeasonEvent): Hill[] {
   const flying = isFlyingEvent(event);
-
-  return getHills(venueSlug(event)).filter(
+  const hills = getHills(venueSlug(event)).filter(
     (hill) => hill.hillSize >= FLYING_MIN_HILL_SIZE === flying,
   );
+
+  // The Continental Cup often uses the smaller hill of a World Cup town, which
+  // the hill data may lack; the large one must not stand in for it.
+  return event.type === 'continental-cup'
+    ? hills.filter((hill) =>
+        event.competitions.some((item) => item.hillType === hillCategory(hill)),
+      )
+    : hills;
 }
 
 /** Distinct hill sizes of the competitions of an event, smallest first. */

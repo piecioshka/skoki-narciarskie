@@ -1,5 +1,6 @@
 import type {
   CompetitionKind,
+  Cup,
   EventTag,
   OfficialRole,
   SeasonEvent,
@@ -13,6 +14,9 @@ interface Dictionary {
   siteName: string;
   ogImageAlt: string;
   siteDescription: string;
+  cups: Record<Cup, string>;
+  cupSwitch: string;
+  continentalDescription: string;
   skipToContent: string;
   navSchedule: string;
   navStandings: string;
@@ -30,7 +34,7 @@ interface Dictionary {
   openFullSize: string;
   added: string;
   standingsTitle: (season: string) => string;
-  standingsLead: string;
+  standingsLeads: Record<Cup, string>;
   standingsEmpty: string;
   standingsUpdated: string;
   standingsSource: string;
@@ -164,7 +168,7 @@ interface Dictionary {
   fullSchedule: string;
   seasonOver: string;
   scheduleTitle: (season: string) => string;
-  scheduleLead: string;
+  scheduleLeads: Record<Cup, string>;
   season: string;
   watch: string;
   broadcastUnknown: string;
@@ -265,6 +269,13 @@ export const dict: Dictionary = {
   siteName: 'Skoki narciarskie',
   ogImageAlt:
     'Skoki narciarskie: terminarz Pucharu Świata, transmisje i wyniki',
+  cups: {
+    'world-cup': 'Puchar Świata',
+    'continental-cup': 'Puchar Kontynentalny',
+  },
+  cupSwitch: 'Wybierz puchar',
+  continentalDescription:
+    'Puchar Kontynentalny w skokach narciarskich: daty i godziny konkursów, Polacy na listach startowych, wyniki i klasyfikacja generalna.',
   siteDescription:
     'Terminarz Pucharu Świata w skokach narciarskich: daty i godziny konkursów, linki do transmisji i wyników na żywo.',
   skipToContent: 'Przejdź do treści',
@@ -285,7 +296,11 @@ export const dict: Dictionary = {
   openFullSize: 'Otwórz w pełnym rozmiarze',
   added: 'Dodano',
   standingsTitle: (season) => `Klasyfikacja generalna ${season}`,
-  standingsLead: 'Puchar Świata mężczyzn.',
+  standingsLeads: {
+    'world-cup': 'Puchar Świata mężczyzn.',
+    'continental-cup':
+      'Puchar Kontynentalny mężczyzn, razem z konkursami letnimi.',
+  },
   standingsEmpty:
     'Sezon jeszcze się nie zaczął. Klasyfikacja pojawi się po pierwszym konkursie.',
   standingsUpdated: 'Stan na',
@@ -454,7 +469,11 @@ export const dict: Dictionary = {
   fullSchedule: 'Cały terminarz',
   seasonOver: 'Sezon zakończony. Wszystkie konkursy znajdziesz w terminarzu.',
   scheduleTitle: (season) => `Terminarz sezonu ${season}`,
-  scheduleLead: 'Puchar Świata mężczyzn i Mistrzostwa Świata.',
+  scheduleLeads: {
+    'world-cup': 'Puchar Świata mężczyzn i Mistrzostwa Świata.',
+    'continental-cup':
+      'Puchar Kontynentalny mężczyzn, razem z konkursami letnimi.',
+  },
   season: 'Sezon',
   watch: 'Transmisja',
   broadcastUnknown: 'Nadawca nie jest jeszcze znany',
@@ -489,6 +508,7 @@ export const dict: Dictionary = {
     'Speed Analysis': 'Analiza prędkości',
     'Prize Money Ranking': 'Ranking premii finansowych',
     'World Cup Standing': 'Klasyfikacja generalna',
+    Standings: 'Klasyfikacja generalna',
     'Nations Cup Standing': 'Puchar Narodów',
     'U23 Ranking': 'Klasyfikacja U23',
   },
@@ -518,6 +538,7 @@ export const dict: Dictionary = {
   tags: { 'four-hills': 'Turniej Czterech Skoczni', 'ski-flying': 'Loty' },
   types: {
     'world-cup': 'Puchar Świata',
+    'continental-cup': 'Puchar Kontynentalny',
     'world-championships': 'Mistrzostwa Świata',
   },
   phases: {

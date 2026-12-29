@@ -1,0 +1,1815 @@
+{
+  "season": "2002-2003",
+  "updatedAt": "2026-12-29",
+  "sourceUrl": "https://www.fis-ski.com/DB/ski-jumping/cup-standings.html?sectorcode=JP&seasoncode=2003&cupcode=COC&disciplinecode=ALL&gendercode=M&nationcode=",
+  "rows": [
+    {
+      "rank": 1,
+      "givenName": "Stefan",
+      "familyName": "Thurnbichler",
+      "nation": "AUT",
+      "points": 1252,
+      "fisCompetitorId": 61496
+    },
+    {
+      "rank": 2,
+      "givenName": "Morten",
+      "familyName": "Solem",
+      "nation": "NOR",
+      "points": 958,
+      "fisCompetitorId": 57568
+    },
+    {
+      "rank": 3,
+      "givenName": "Michael",
+      "familyName": "Moellinger",
+      "nation": "GER",
+      "points": 829,
+      "fisCompetitorId": 40881
+    },
+    {
+      "rank": 4,
+      "givenName": "Ferdinand",
+      "familyName": "Bader",
+      "nation": "GER",
+      "points": 813,
+      "fisCompetitorId": 2443
+    },
+    {
+      "rank": 5,
+      "givenName": "Daniel",
+      "familyName": "Forfang",
+      "nation": "NOR",
+      "points": 804,
+      "fisCompetitorId": 17750
+    },
+    {
+      "rank": 6,
+      "givenName": "Bastian",
+      "familyName": "Kaltenboeck",
+      "nation": "AUT",
+      "points": 747,
+      "fisCompetitorId": 29072
+    },
+    {
+      "rank": 7,
+      "givenName": "Kai",
+      "familyName": "Bracht",
+      "nation": "GER",
+      "points": 621,
+      "fisCompetitorId": 6767
+    },
+    {
+      "rank": 8,
+      "givenName": "Bernhard",
+      "familyName": "Metzler",
+      "nation": "AUT",
+      "points": 605,
+      "fisCompetitorId": 39895
+    },
+    {
+      "rank": 9,
+      "givenName": "Christian",
+      "familyName": "Nagiller",
+      "nation": "AUT",
+      "points": 593,
+      "fisCompetitorId": 42577
+    },
+    {
+      "rank": 10,
+      "givenName": "Wolfgang",
+      "familyName": "Loitzl",
+      "nation": "AUT",
+      "points": 523,
+      "fisCompetitorId": 35788
+    },
+    {
+      "rank": 11,
+      "givenName": "Frank",
+      "familyName": "Ludwig",
+      "nation": "GER",
+      "points": 522,
+      "fisCompetitorId": 36166
+    },
+    {
+      "rank": 12,
+      "givenName": "Reinhard",
+      "familyName": "Schwarzenberger",
+      "nation": "AUT",
+      "points": 518,
+      "fisCompetitorId": 55170
+    },
+    {
+      "rank": 13,
+      "givenName": "Balthasar",
+      "familyName": "Schneider",
+      "nation": "AUT",
+      "points": 489,
+      "fisCompetitorId": 54724
+    },
+    {
+      "rank": 14,
+      "givenName": "Jure",
+      "familyName": "Radelj",
+      "nation": "SLO",
+      "points": 448,
+      "fisCompetitorId": 49572
+    },
+    {
+      "rank": 15,
+      "givenName": "Mathias",
+      "familyName": "Hafele",
+      "nation": "AUT",
+      "points": 444,
+      "fisCompetitorId": 22707
+    },
+    {
+      "rank": 16,
+      "givenName": "Janne",
+      "familyName": "Happonen",
+      "nation": "FIN",
+      "points": 423,
+      "fisCompetitorId": 23305
+    },
+    {
+      "rank": 17,
+      "givenName": "Michael",
+      "familyName": "Neumayer",
+      "nation": "GER",
+      "points": 400,
+      "fisCompetitorId": 43223
+    },
+    {
+      "rank": 18,
+      "givenName": "Alexander",
+      "familyName": "Herr",
+      "nation": "GER",
+      "points": 380,
+      "fisCompetitorId": 24547
+    },
+    {
+      "rank": 18,
+      "givenName": "Thomas",
+      "familyName": "Morgenstern",
+      "nation": "AUT",
+      "points": 380,
+      "fisCompetitorId": 68745
+    },
+    {
+      "rank": 20,
+      "givenName": "Pekka",
+      "familyName": "Salminen",
+      "nation": "FIN",
+      "points": 311,
+      "fisCompetitorId": 53229
+    },
+    {
+      "rank": 21,
+      "givenName": "Joerg",
+      "familyName": "Ritzerfeld",
+      "nation": "GER",
+      "points": 305,
+      "fisCompetitorId": 51194
+    },
+    {
+      "rank": 22,
+      "givenName": "Robert",
+      "familyName": "Mateja",
+      "nation": "POL",
+      "points": 299,
+      "fisCompetitorId": 38374
+    },
+    {
+      "rank": 23,
+      "givenName": "Olav Magne",
+      "familyName": "Doennem",
+      "nation": "NOR",
+      "points": 285,
+      "fisCompetitorId": 13860
+    },
+    {
+      "rank": 24,
+      "givenName": "Lauri",
+      "familyName": "Hakola",
+      "nation": "FIN",
+      "points": 281,
+      "fisCompetitorId": 22852
+    },
+    {
+      "rank": 25,
+      "givenName": "Roland",
+      "familyName": "Audenrieth",
+      "nation": "GER",
+      "points": 276,
+      "fisCompetitorId": 2106
+    },
+    {
+      "rank": 26,
+      "givenName": "Haavard",
+      "familyName": "Lie",
+      "nation": "NOR",
+      "points": 263,
+      "fisCompetitorId": 35208
+    },
+    {
+      "rank": 27,
+      "givenName": "Juha-Matti",
+      "familyName": "Ruuskanen",
+      "nation": "FIN",
+      "points": 261,
+      "fisCompetitorId": 52447
+    },
+    {
+      "rank": 28,
+      "givenName": "Stefan",
+      "familyName": "Kaiser",
+      "nation": "AUT",
+      "points": 255,
+      "fisCompetitorId": 28940
+    },
+    {
+      "rank": 29,
+      "givenName": "Yusuke",
+      "familyName": "Kaneko",
+      "nation": "JPN",
+      "points": 250,
+      "fisCompetitorId": 29228
+    },
+    {
+      "rank": 30,
+      "givenName": "Stephan",
+      "familyName": "Hocke",
+      "nation": "GER",
+      "points": 244,
+      "fisCompetitorId": 25115
+    },
+    {
+      "rank": 31,
+      "givenName": "Primoz",
+      "familyName": "Urh-Zupan",
+      "nation": "SLO",
+      "points": 225,
+      "fisCompetitorId": 63164
+    },
+    {
+      "rank": 32,
+      "givenName": "Anders",
+      "familyName": "Bardal",
+      "nation": "NOR",
+      "points": 223,
+      "fisCompetitorId": 2950
+    },
+    {
+      "rank": 33,
+      "givenName": "Akira",
+      "familyName": "Higashi",
+      "nation": "JPN",
+      "points": 219,
+      "fisCompetitorId": 24742
+    },
+    {
+      "rank": 34,
+      "givenName": "Igor",
+      "familyName": "Medved",
+      "nation": "SLO",
+      "points": 215,
+      "fisCompetitorId": 39416
+    },
+    {
+      "rank": 35,
+      "givenName": "Lars",
+      "familyName": "Bystoel",
+      "nation": "NOR",
+      "points": 214,
+      "fisCompetitorId": 8315
+    },
+    {
+      "rank": 36,
+      "givenName": "Jim",
+      "familyName": "Denney",
+      "nation": "USA",
+      "points": 207,
+      "fisCompetitorId": 13242
+    },
+    {
+      "rank": 37,
+      "givenName": "Bine",
+      "familyName": "Norcic",
+      "nation": "SLO",
+      "points": 203,
+      "fisCompetitorId": 43876
+    },
+    {
+      "rank": 38,
+      "givenName": "Hideharu",
+      "familyName": "Miyahira",
+      "nation": "JPN",
+      "points": 200,
+      "fisCompetitorId": 40690
+    },
+    {
+      "rank": 39,
+      "givenName": "Manuel",
+      "familyName": "Fettner",
+      "nation": "AUT",
+      "points": 194,
+      "fisCompetitorId": 17013
+    },
+    {
+      "rank": 40,
+      "givenName": "Bine",
+      "familyName": "Zupan",
+      "nation": "SLO",
+      "points": 192,
+      "fisCompetitorId": 73241
+    },
+    {
+      "rank": 41,
+      "givenName": "Rok",
+      "familyName": "Urbanc",
+      "nation": "SLO",
+      "points": 182,
+      "fisCompetitorId": 73240
+    },
+    {
+      "rank": 42,
+      "givenName": "Frank",
+      "familyName": "Reichel",
+      "nation": "GER",
+      "points": 181,
+      "fisCompetitorId": 50278
+    },
+    {
+      "rank": 43,
+      "givenName": "Stefan",
+      "familyName": "Pieper",
+      "nation": "GER",
+      "points": 180,
+      "fisCompetitorId": 47820
+    },
+    {
+      "rank": 44,
+      "givenName": "Tommy",
+      "familyName": "Ingebrigtsen",
+      "nation": "NOR",
+      "points": 163,
+      "fisCompetitorId": 26815
+    },
+    {
+      "rank": 45,
+      "givenName": "Hiroki",
+      "familyName": "Yamada",
+      "nation": "JPN",
+      "points": 160,
+      "fisCompetitorId": 67141
+    },
+    {
+      "rank": 46,
+      "givenName": "Jernej",
+      "familyName": "Damjan",
+      "nation": "SLO",
+      "points": 157,
+      "fisCompetitorId": 12274
+    },
+    {
+      "rank": 46,
+      "givenName": "Jussi",
+      "familyName": "Hautamaeki",
+      "nation": "FIN",
+      "points": 157,
+      "fisCompetitorId": 23833
+    },
+    {
+      "rank": 48,
+      "givenName": "Takanobu",
+      "familyName": "Okabe",
+      "nation": "JPN",
+      "points": 152,
+      "fisCompetitorId": 44772
+    },
+    {
+      "rank": 49,
+      "givenName": "Thomas",
+      "familyName": "Lobben",
+      "nation": "NOR",
+      "points": 147,
+      "fisCompetitorId": 35646
+    },
+    {
+      "rank": 50,
+      "givenName": "Kalle",
+      "familyName": "Keituri",
+      "nation": "FIN",
+      "points": 144,
+      "fisCompetitorId": 29975
+    },
+    {
+      "rank": 51,
+      "givenName": "Jakub",
+      "familyName": "Janda",
+      "nation": "CZE",
+      "points": 140,
+      "fisCompetitorId": 27594
+    },
+    {
+      "rank": 52,
+      "givenName": "Shingo",
+      "familyName": "Ueno",
+      "nation": "JPN",
+      "points": 137,
+      "fisCompetitorId": 62934
+    },
+    {
+      "rank": 53,
+      "givenName": "Markus",
+      "familyName": "Eigentler",
+      "nation": "AUT",
+      "points": 133,
+      "fisCompetitorId": 15306
+    },
+    {
+      "rank": 53,
+      "givenName": "Harrie",
+      "familyName": "Olli",
+      "nation": "FIN",
+      "points": 133,
+      "fisCompetitorId": 74412
+    },
+    {
+      "rank": 55,
+      "givenName": "Christof",
+      "familyName": "Duffner",
+      "nation": "GER",
+      "points": 126,
+      "fisCompetitorId": 14558
+    },
+    {
+      "rank": 56,
+      "givenName": "Jakub",
+      "familyName": "Jiroutek",
+      "nation": "CZE",
+      "points": 125,
+      "fisCompetitorId": 28051
+    },
+    {
+      "rank": 56,
+      "givenName": "Tomasz",
+      "familyName": "Pochwala",
+      "nation": "POL",
+      "points": 125,
+      "fisCompetitorId": 48335
+    },
+    {
+      "rank": 58,
+      "givenName": "Tsuyoshi",
+      "familyName": "Ichinohe",
+      "nation": "JPN",
+      "points": 119,
+      "fisCompetitorId": 73330
+    },
+    {
+      "rank": 59,
+      "givenName": "Maximilian",
+      "familyName": "Mechler",
+      "nation": "GER",
+      "points": 118,
+      "fisCompetitorId": 39390
+    },
+    {
+      "rank": 60,
+      "givenName": "Noriaki",
+      "familyName": "Kasai",
+      "nation": "JPN",
+      "points": 110,
+      "fisCompetitorId": 29533
+    },
+    {
+      "rank": 61,
+      "givenName": "Jarkko",
+      "familyName": "Heikkonen",
+      "nation": "FIN",
+      "points": 108,
+      "fisCompetitorId": 73763
+    },
+    {
+      "rank": 62,
+      "givenName": "Martin",
+      "familyName": "Koch",
+      "nation": "AUT",
+      "points": 105,
+      "fisCompetitorId": 31329
+    },
+    {
+      "rank": 62,
+      "givenName": "Christian",
+      "familyName": "Meyer",
+      "nation": "NOR",
+      "points": 105,
+      "fisCompetitorId": 39928
+    },
+    {
+      "rank": 64,
+      "givenName": "Emmanuel",
+      "familyName": "Chedal",
+      "nation": "FRA",
+      "points": 102,
+      "fisCompetitorId": 9834
+    },
+    {
+      "rank": 65,
+      "givenName": "Grzegorz",
+      "familyName": "Sobczyk",
+      "nation": "POL",
+      "points": 101,
+      "fisCompetitorId": 57395
+    },
+    {
+      "rank": 66,
+      "givenName": "Tommy",
+      "familyName": "Schwall",
+      "nation": "USA",
+      "points": 98,
+      "fisCompetitorId": 55116
+    },
+    {
+      "rank": 67,
+      "givenName": "Pasi",
+      "familyName": "Hyytia",
+      "nation": "FIN",
+      "points": 91,
+      "fisCompetitorId": 26483
+    },
+    {
+      "rank": 67,
+      "givenName": "Kentaro",
+      "familyName": "Shigematsu",
+      "nation": "JPN",
+      "points": 91,
+      "fisCompetitorId": 56100
+    },
+    {
+      "rank": 69,
+      "givenName": "Maxime",
+      "familyName": "Remy",
+      "nation": "FRA",
+      "points": 90,
+      "fisCompetitorId": 69278
+    },
+    {
+      "rank": 69,
+      "givenName": "Naoki",
+      "familyName": "Yasuzaki",
+      "nation": "JPN",
+      "points": 90,
+      "fisCompetitorId": 67409
+    },
+    {
+      "rank": 71,
+      "givenName": "Rok",
+      "familyName": "Benkovic",
+      "nation": "SLO",
+      "points": 88,
+      "fisCompetitorId": 4062
+    },
+    {
+      "rank": 71,
+      "givenName": "Jure",
+      "familyName": "Bogataj",
+      "nation": "SLO",
+      "points": 88,
+      "fisCompetitorId": 5791
+    },
+    {
+      "rank": 73,
+      "givenName": "Jaan",
+      "familyName": "Juris",
+      "nation": "EST",
+      "points": 86,
+      "fisCompetitorId": 28737
+    },
+    {
+      "rank": 74,
+      "givenName": "Yasuhiro",
+      "familyName": "Shibata",
+      "nation": "JPN",
+      "points": 83,
+      "fisCompetitorId": 56071
+    },
+    {
+      "rank": 75,
+      "givenName": "Nicolas",
+      "familyName": "Dessum",
+      "nation": "FRA",
+      "points": 82,
+      "fisCompetitorId": 13368
+    },
+    {
+      "rank": 75,
+      "givenName": "Sylvain",
+      "familyName": "Freiholz",
+      "nation": "SUI",
+      "points": 82,
+      "fisCompetitorId": 18237
+    },
+    {
+      "rank": 75,
+      "givenName": "Fumihisa",
+      "familyName": "Yumoto",
+      "nation": "JPN",
+      "points": 82,
+      "fisCompetitorId": 73289
+    },
+    {
+      "rank": 78,
+      "givenName": "Grega",
+      "familyName": "Lang",
+      "nation": "SLO",
+      "points": 81,
+      "fisCompetitorId": 33773
+    },
+    {
+      "rank": 79,
+      "givenName": "Daiki",
+      "familyName": "Ito",
+      "nation": "JPN",
+      "points": 80,
+      "fisCompetitorId": 73166
+    },
+    {
+      "rank": 79,
+      "givenName": "Risto",
+      "familyName": "Jussilainen",
+      "nation": "FIN",
+      "points": 80,
+      "fisCompetitorId": 28755
+    },
+    {
+      "rank": 81,
+      "givenName": "Dirk",
+      "familyName": "Else",
+      "nation": "GER",
+      "points": 79,
+      "fisCompetitorId": 15499
+    },
+    {
+      "rank": 82,
+      "givenName": "Kristian",
+      "familyName": "Dlugopolski",
+      "nation": "POL",
+      "points": 73,
+      "fisCompetitorId": 13784
+    },
+    {
+      "rank": 83,
+      "givenName": "Akseli",
+      "familyName": "Kokkonen",
+      "nation": "FIN",
+      "points": 71,
+      "fisCompetitorId": 156281
+    },
+    {
+      "rank": 84,
+      "givenName": "Wojciech",
+      "familyName": "Skupien",
+      "nation": "POL",
+      "points": 68,
+      "fisCompetitorId": 57041
+    },
+    {
+      "rank": 85,
+      "givenName": "Christoph",
+      "familyName": "Strickner",
+      "nation": "AUT",
+      "points": 67,
+      "fisCompetitorId": 68757
+    },
+    {
+      "rank": 85,
+      "givenName": "Radek",
+      "familyName": "Zidek",
+      "nation": "CZE",
+      "points": 67,
+      "fisCompetitorId": 83326
+    },
+    {
+      "rank": 87,
+      "givenName": "Lukasz",
+      "familyName": "Kruczek",
+      "nation": "POL",
+      "points": 66,
+      "fisCompetitorId": 32613
+    },
+    {
+      "rank": 88,
+      "givenName": "Kazuyoshi",
+      "familyName": "Funaki",
+      "nation": "JPN",
+      "points": 65,
+      "fisCompetitorId": 18712
+    },
+    {
+      "rank": 88,
+      "givenName": "Shinichiro",
+      "familyName": "Saito",
+      "nation": "JPN",
+      "points": 65,
+      "fisCompetitorId": 53059
+    },
+    {
+      "rank": 90,
+      "givenName": "Masahiko",
+      "familyName": "Harada",
+      "nation": "JPN",
+      "points": 64,
+      "fisCompetitorId": 23321
+    },
+    {
+      "rank": 91,
+      "givenName": "Jan-Otta",
+      "familyName": "Andersen",
+      "nation": "NOR",
+      "points": 63,
+      "fisCompetitorId": 75180
+    },
+    {
+      "rank": 91,
+      "givenName": "Mario",
+      "familyName": "Kuerschner",
+      "nation": "GER",
+      "points": 63,
+      "fisCompetitorId": 72576
+    },
+    {
+      "rank": 91,
+      "givenName": "Ryohei",
+      "familyName": "Nishimori",
+      "nation": "JPN",
+      "points": 63,
+      "fisCompetitorId": 43664
+    },
+    {
+      "rank": 94,
+      "givenName": "Logan",
+      "familyName": "Gerber",
+      "nation": "USA",
+      "points": 60,
+      "fisCompetitorId": 75429
+    },
+    {
+      "rank": 94,
+      "givenName": "Sota",
+      "familyName": "Okamura",
+      "nation": "JPN",
+      "points": 60,
+      "fisCompetitorId": 44806
+    },
+    {
+      "rank": 96,
+      "givenName": "Magnus",
+      "familyName": "Rostad",
+      "nation": "NOR",
+      "points": 59,
+      "fisCompetitorId": 79113
+    },
+    {
+      "rank": 96,
+      "givenName": "Wojciech",
+      "familyName": "Tajner",
+      "nation": "POL",
+      "points": 59,
+      "fisCompetitorId": 73136
+    },
+    {
+      "rank": 98,
+      "givenName": "Martin",
+      "familyName": "Babis",
+      "nation": "SVK",
+      "points": 58,
+      "fisCompetitorId": 70431
+    },
+    {
+      "rank": 98,
+      "givenName": "David",
+      "familyName": "Jirotka",
+      "nation": "CZE",
+      "points": 58,
+      "fisCompetitorId": 28049
+    },
+    {
+      "rank": 100,
+      "givenName": "Jiri Jun.",
+      "familyName": "Parma",
+      "nation": "CZE",
+      "points": 56,
+      "fisCompetitorId": 46243
+    },
+    {
+      "rank": 101,
+      "givenName": "Hannu",
+      "familyName": "Alakunnas",
+      "nation": "FIN",
+      "points": 55,
+      "fisCompetitorId": 74404
+    },
+    {
+      "rank": 102,
+      "givenName": "Kyle",
+      "familyName": "Kessler",
+      "nation": "USA",
+      "points": 54,
+      "fisCompetitorId": 75538
+    },
+    {
+      "rank": 102,
+      "givenName": "Marc",
+      "familyName": "Vogel",
+      "nation": "SUI",
+      "points": 54,
+      "fisCompetitorId": 64494
+    },
+    {
+      "rank": 104,
+      "givenName": "Gasper",
+      "familyName": "Cavlovic",
+      "nation": "SLO",
+      "points": 53,
+      "fisCompetitorId": 9333
+    },
+    {
+      "rank": 104,
+      "givenName": "Jonas",
+      "familyName": "Nordin",
+      "nation": "SWE",
+      "points": 53,
+      "fisCompetitorId": 70454
+    },
+    {
+      "rank": 106,
+      "givenName": "Vlastibor",
+      "familyName": "Sedlak",
+      "nation": "CZE",
+      "points": 52,
+      "fisCompetitorId": 55369
+    },
+    {
+      "rank": 107,
+      "givenName": "Hartman",
+      "familyName": "Rector",
+      "nation": "USA",
+      "points": 51,
+      "fisCompetitorId": 115922
+    },
+    {
+      "rank": 107,
+      "givenName": "Yukio",
+      "familyName": "Sakano",
+      "nation": "JPN",
+      "points": 51,
+      "fisCompetitorId": 53125
+    },
+    {
+      "rank": 109,
+      "givenName": "Florentin",
+      "familyName": "Durand",
+      "nation": "FRA",
+      "points": 49,
+      "fisCompetitorId": 14764
+    },
+    {
+      "rank": 110,
+      "givenName": "Blaz",
+      "familyName": "Vrhovnik",
+      "nation": "SLO",
+      "points": 48,
+      "fisCompetitorId": 64750
+    },
+    {
+      "rank": 111,
+      "givenName": "Kazuya",
+      "familyName": "Nakagawa",
+      "nation": "JPN",
+      "points": 46,
+      "fisCompetitorId": 42628
+    },
+    {
+      "rank": 111,
+      "givenName": "Teppei",
+      "familyName": "Takano",
+      "nation": "JPN",
+      "points": 46,
+      "fisCompetitorId": 60347
+    },
+    {
+      "rank": 113,
+      "givenName": "Yong-Jik",
+      "familyName": "Choi",
+      "nation": "KOR",
+      "points": 44,
+      "fisCompetitorId": 10086
+    },
+    {
+      "rank": 113,
+      "givenName": "Chil Gu",
+      "familyName": "Kang",
+      "nation": "KOR",
+      "points": 44,
+      "fisCompetitorId": 29236
+    },
+    {
+      "rank": 115,
+      "givenName": "Boy",
+      "familyName": "Baarle Van",
+      "nation": "NED",
+      "points": 43,
+      "fisCompetitorId": 63492
+    },
+    {
+      "rank": 116,
+      "givenName": "Rastislav",
+      "familyName": "Lesko",
+      "nation": "SVK",
+      "points": 42,
+      "fisCompetitorId": 90595
+    },
+    {
+      "rank": 117,
+      "givenName": "Jan",
+      "familyName": "Matura",
+      "nation": "CZE",
+      "points": 41,
+      "fisCompetitorId": 38651
+    },
+    {
+      "rank": 118,
+      "givenName": "Homare",
+      "familyName": "Kishimoto",
+      "nation": "JPN",
+      "points": 39,
+      "fisCompetitorId": 30732
+    },
+    {
+      "rank": 118,
+      "givenName": "Rene",
+      "familyName": "Stefanovie",
+      "nation": "SVK",
+      "points": 39,
+      "fisCompetitorId": 70434
+    },
+    {
+      "rank": 120,
+      "givenName": "Remi",
+      "familyName": "Santiago",
+      "nation": "FRA",
+      "points": 38,
+      "fisCompetitorId": 53537
+    },
+    {
+      "rank": 121,
+      "givenName": "Kimmo",
+      "familyName": "Yliriesto",
+      "nation": "FIN",
+      "points": 37,
+      "fisCompetitorId": 67479
+    },
+    {
+      "rank": 122,
+      "givenName": "Marcin",
+      "familyName": "Bachleda",
+      "nation": "POL",
+      "points": 36,
+      "fisCompetitorId": 2377
+    },
+    {
+      "rank": 122,
+      "givenName": "Michael",
+      "familyName": "Nagiller",
+      "nation": "AUT",
+      "points": 36,
+      "fisCompetitorId": 68747
+    },
+    {
+      "rank": 124,
+      "givenName": "Yuta",
+      "familyName": "Watase",
+      "nation": "JPN",
+      "points": 34,
+      "fisCompetitorId": 65420
+    },
+    {
+      "rank": 125,
+      "givenName": "Mateusz",
+      "familyName": "Rutkowski",
+      "nation": "POL",
+      "points": 33,
+      "fisCompetitorId": 73227
+    },
+    {
+      "rank": 126,
+      "givenName": "Shusaku",
+      "familyName": "Hosoyama",
+      "nation": "JPN",
+      "points": 32,
+      "fisCompetitorId": 25904
+    },
+    {
+      "rank": 126,
+      "givenName": "Kazuya",
+      "familyName": "Yoshioka",
+      "nation": "JPN",
+      "points": 32,
+      "fisCompetitorId": 67638
+    },
+    {
+      "rank": 128,
+      "givenName": "Daniel",
+      "familyName": "Klausmann",
+      "nation": "GER",
+      "points": 31,
+      "fisCompetitorId": 72572
+    },
+    {
+      "rank": 128,
+      "givenName": "Roland",
+      "familyName": "Mueller",
+      "nation": "AUT",
+      "points": 31,
+      "fisCompetitorId": 68746
+    },
+    {
+      "rank": 128,
+      "givenName": "Brian",
+      "familyName": "Welch",
+      "nation": "USA",
+      "points": 31,
+      "fisCompetitorId": 74757
+    },
+    {
+      "rank": 131,
+      "givenName": "Stefan",
+      "familyName": "Becker",
+      "nation": "AUT",
+      "points": 30,
+      "fisCompetitorId": 68735
+    },
+    {
+      "rank": 132,
+      "givenName": "Stefano",
+      "familyName": "Chiapolino",
+      "nation": "ITA",
+      "points": 28,
+      "fisCompetitorId": 71838
+    },
+    {
+      "rank": 133,
+      "givenName": "Julian",
+      "familyName": "Musiol",
+      "nation": "GER",
+      "points": 27,
+      "fisCompetitorId": 72581
+    },
+    {
+      "rank": 133,
+      "givenName": "Simon",
+      "familyName": "Podrebrsek",
+      "nation": "SLO",
+      "points": 27,
+      "fisCompetitorId": 48360
+    },
+    {
+      "rank": 135,
+      "givenName": "Nico",
+      "familyName": "Fettner",
+      "nation": "AUT",
+      "points": 26,
+      "fisCompetitorId": 80213
+    },
+    {
+      "rank": 135,
+      "givenName": "Miroslav",
+      "familyName": "Formanek",
+      "nation": "SVK",
+      "points": 26,
+      "fisCompetitorId": 17763
+    },
+    {
+      "rank": 137,
+      "givenName": "Yasuhiko",
+      "familyName": "Ota",
+      "nation": "JPN",
+      "points": 25,
+      "fisCompetitorId": 45537
+    },
+    {
+      "rank": 137,
+      "givenName": "Tomislaw",
+      "familyName": "Tajner",
+      "nation": "POL",
+      "points": 25,
+      "fisCompetitorId": 60191
+    },
+    {
+      "rank": 139,
+      "givenName": "Michal",
+      "familyName": "Dolezal",
+      "nation": "CZE",
+      "points": 24,
+      "fisCompetitorId": 13928
+    },
+    {
+      "rank": 139,
+      "givenName": "Andraz",
+      "familyName": "Kern",
+      "nation": "SLO",
+      "points": 24,
+      "fisCompetitorId": 78448
+    },
+    {
+      "rank": 141,
+      "givenName": "Uros",
+      "familyName": "Peterka",
+      "nation": "SLO",
+      "points": 23,
+      "fisCompetitorId": 47272
+    },
+    {
+      "rank": 142,
+      "givenName": "Stanislav",
+      "familyName": "Filimonov",
+      "nation": "KAZ",
+      "points": 22,
+      "fisCompetitorId": 17116
+    },
+    {
+      "rank": 142,
+      "givenName": "Steve",
+      "familyName": "Mcneil",
+      "nation": "USA",
+      "points": 22,
+      "fisCompetitorId": 75252
+    },
+    {
+      "rank": 142,
+      "givenName": "Terje",
+      "familyName": "Morka",
+      "nation": "NOR",
+      "points": 22,
+      "fisCompetitorId": 77121
+    },
+    {
+      "rank": 142,
+      "givenName": "Kazuyoshi",
+      "familyName": "Sakurai",
+      "nation": "JPN",
+      "points": 22,
+      "fisCompetitorId": 53149
+    },
+    {
+      "rank": 142,
+      "givenName": "Grzegorz",
+      "familyName": "Sliwka",
+      "nation": "POL",
+      "points": 22,
+      "fisCompetitorId": 57105
+    },
+    {
+      "rank": 142,
+      "givenName": "Taro",
+      "familyName": "Takayanagi",
+      "nation": "JPN",
+      "points": 22,
+      "fisCompetitorId": 60384
+    },
+    {
+      "rank": 148,
+      "givenName": "Ole-Kristian",
+      "familyName": "Strom",
+      "nation": "NOR",
+      "points": 21,
+      "fisCompetitorId": 108903
+    },
+    {
+      "rank": 149,
+      "givenName": "Haakon",
+      "familyName": "Helgesen",
+      "nation": "NOR",
+      "points": 20,
+      "fisCompetitorId": 92411
+    },
+    {
+      "rank": 149,
+      "givenName": "Lukas",
+      "familyName": "Hlava",
+      "nation": "CZE",
+      "points": 20,
+      "fisCompetitorId": 25074
+    },
+    {
+      "rank": 149,
+      "givenName": "Clint",
+      "familyName": "Jones",
+      "nation": "USA",
+      "points": 20,
+      "fisCompetitorId": 28412
+    },
+    {
+      "rank": 149,
+      "givenName": "Martin",
+      "familyName": "Mesik",
+      "nation": "SVK",
+      "points": 20,
+      "fisCompetitorId": 39826
+    },
+    {
+      "rank": 153,
+      "givenName": "Eric",
+      "familyName": "Denney",
+      "nation": "USA",
+      "points": 19,
+      "fisCompetitorId": 75254
+    },
+    {
+      "rank": 153,
+      "givenName": "Besnik",
+      "familyName": "Gashi",
+      "nation": "SWE",
+      "points": 19,
+      "fisCompetitorId": 74490
+    },
+    {
+      "rank": 153,
+      "givenName": "Katsunari",
+      "familyName": "Kimoto",
+      "nation": "JPN",
+      "points": 19,
+      "fisCompetitorId": 30520
+    },
+    {
+      "rank": 153,
+      "givenName": "Yasunori",
+      "familyName": "Suzuki",
+      "nation": "JPN",
+      "points": 19,
+      "fisCompetitorId": 59778
+    },
+    {
+      "rank": 153,
+      "givenName": "Hiroshi",
+      "familyName": "Yoshinari",
+      "nation": "JPN",
+      "points": 19,
+      "fisCompetitorId": 73164
+    },
+    {
+      "rank": 158,
+      "givenName": "Jon",
+      "familyName": "Aaraas",
+      "nation": "NOR",
+      "points": 18,
+      "fisCompetitorId": 90321
+    },
+    {
+      "rank": 158,
+      "givenName": "Giancarlo",
+      "familyName": "Adami",
+      "nation": "ITA",
+      "points": 18,
+      "fisCompetitorId": 71834
+    },
+    {
+      "rank": 158,
+      "givenName": "Alessio",
+      "familyName": "Bolognani",
+      "nation": "ITA",
+      "points": 18,
+      "fisCompetitorId": 71837
+    },
+    {
+      "rank": 158,
+      "givenName": "Ole Christen",
+      "familyName": "Enger",
+      "nation": "NOR",
+      "points": 18,
+      "fisCompetitorId": 15648
+    },
+    {
+      "rank": 158,
+      "givenName": "David",
+      "familyName": "Lazzaroni",
+      "nation": "FRA",
+      "points": 18,
+      "fisCompetitorId": 34374
+    },
+    {
+      "rank": 158,
+      "givenName": "Toni",
+      "familyName": "Nieminen",
+      "nation": "FIN",
+      "points": 18,
+      "fisCompetitorId": 43447
+    },
+    {
+      "rank": 158,
+      "givenName": "Alexey",
+      "familyName": "Silaev",
+      "nation": "RUS",
+      "points": 18,
+      "fisCompetitorId": 73785
+    },
+    {
+      "rank": 158,
+      "givenName": "Kim-Arild",
+      "familyName": "Tandberg",
+      "nation": "NOR",
+      "points": 18,
+      "fisCompetitorId": 79114
+    },
+    {
+      "rank": 166,
+      "givenName": "Johan",
+      "familyName": "Eriksson",
+      "nation": "SWE",
+      "points": 16,
+      "fisCompetitorId": 70448
+    },
+    {
+      "rank": 166,
+      "givenName": "Teruyoshi",
+      "familyName": "Sugimoto",
+      "nation": "JPN",
+      "points": 16,
+      "fisCompetitorId": 59474
+    },
+    {
+      "rank": 168,
+      "givenName": "Yuta",
+      "familyName": "Araseki",
+      "nation": "JPN",
+      "points": 14,
+      "fisCompetitorId": 1586
+    },
+    {
+      "rank": 168,
+      "givenName": "Piotr",
+      "familyName": "Tchaadaev",
+      "nation": "RUS",
+      "points": 14,
+      "fisCompetitorId": 74410
+    },
+    {
+      "rank": 168,
+      "givenName": "Meinrad",
+      "familyName": "Hofmeier",
+      "nation": "GER",
+      "points": 14,
+      "fisCompetitorId": 25310
+    },
+    {
+      "rank": 168,
+      "givenName": "Lassi",
+      "familyName": "Huuskonen",
+      "nation": "FIN",
+      "points": 14,
+      "fisCompetitorId": 26418
+    },
+    {
+      "rank": 168,
+      "givenName": "Kazuki",
+      "familyName": "Nishishita",
+      "nation": "JPN",
+      "points": 14,
+      "fisCompetitorId": 100382
+    },
+    {
+      "rank": 168,
+      "givenName": "Manuel",
+      "familyName": "Resch",
+      "nation": "AUT",
+      "points": 14,
+      "fisCompetitorId": 80228
+    },
+    {
+      "rank": 168,
+      "givenName": "Hiroya",
+      "familyName": "Saito",
+      "nation": "JPN",
+      "points": 14,
+      "fisCompetitorId": 53078
+    },
+    {
+      "rank": 175,
+      "givenName": "Takashi",
+      "familyName": "Mori",
+      "nation": "JPN",
+      "points": 13,
+      "fisCompetitorId": 41466
+    },
+    {
+      "rank": 176,
+      "givenName": "Alan Jacob",
+      "familyName": "Alborn",
+      "nation": "USA",
+      "points": 12,
+      "fisCompetitorId": 639
+    },
+    {
+      "rank": 176,
+      "givenName": "Marco",
+      "familyName": "Beltrame",
+      "nation": "ITA",
+      "points": 12,
+      "fisCompetitorId": 71836
+    },
+    {
+      "rank": 176,
+      "givenName": "Dave",
+      "familyName": "Edlund",
+      "nation": "USA",
+      "points": 12,
+      "fisCompetitorId": 75536
+    },
+    {
+      "rank": 179,
+      "givenName": "Erling",
+      "familyName": "Enger",
+      "nation": "NOR",
+      "points": 11,
+      "fisCompetitorId": 15647
+    },
+    {
+      "rank": 179,
+      "givenName": "Takeshi",
+      "familyName": "Ishizawa",
+      "nation": "JPN",
+      "points": 11,
+      "fisCompetitorId": 73172
+    },
+    {
+      "rank": 179,
+      "givenName": "Ingemar",
+      "familyName": "Mayr",
+      "nation": "NED",
+      "points": 11,
+      "fisCompetitorId": 72235
+    },
+    {
+      "rank": 182,
+      "givenName": "Florian",
+      "familyName": "Knaus",
+      "nation": "AUT",
+      "points": 10,
+      "fisCompetitorId": 80220
+    },
+    {
+      "rank": 182,
+      "givenName": "Stephen",
+      "familyName": "Mackay",
+      "nation": "USA",
+      "points": 10,
+      "fisCompetitorId": 92107
+    },
+    {
+      "rank": 182,
+      "givenName": "Tomokazu",
+      "familyName": "Miura",
+      "nation": "JPN",
+      "points": 10,
+      "fisCompetitorId": 73451
+    },
+    {
+      "rank": 182,
+      "givenName": "Jens",
+      "familyName": "Salumae",
+      "nation": "EST",
+      "points": 10,
+      "fisCompetitorId": 75787
+    },
+    {
+      "rank": 186,
+      "givenName": "Dominik",
+      "familyName": "Bafia",
+      "nation": "CAN",
+      "points": 9,
+      "fisCompetitorId": 73916
+    },
+    {
+      "rank": 187,
+      "givenName": "Gregory",
+      "familyName": "Baxter",
+      "nation": "CAN",
+      "points": 8,
+      "fisCompetitorId": 73918
+    },
+    {
+      "rank": 187,
+      "givenName": "Jan",
+      "familyName": "Ciapala",
+      "nation": "POL",
+      "points": 8,
+      "fisCompetitorId": 82725
+    },
+    {
+      "rank": 187,
+      "givenName": "Ildar",
+      "familyName": "Fatchullin",
+      "nation": "RUS",
+      "points": 8,
+      "fisCompetitorId": 16556
+    },
+    {
+      "rank": 187,
+      "givenName": "Ray",
+      "familyName": "Hocking",
+      "nation": "USA",
+      "points": 8,
+      "fisCompetitorId": 92106
+    },
+    {
+      "rank": 187,
+      "givenName": "Shunji",
+      "familyName": "Ikeda",
+      "nation": "JPN",
+      "points": 8,
+      "fisCompetitorId": 26656
+    },
+    {
+      "rank": 187,
+      "givenName": "Ryan",
+      "familyName": "Watts",
+      "nation": "USA",
+      "points": 8,
+      "fisCompetitorId": 92108
+    },
+    {
+      "rank": 193,
+      "givenName": "Andreas",
+      "familyName": "Aren",
+      "nation": "SWE",
+      "points": 7,
+      "fisCompetitorId": 70447
+    },
+    {
+      "rank": 193,
+      "givenName": "Daijiro",
+      "familyName": "Higuchi",
+      "nation": "JPN",
+      "points": 7,
+      "fisCompetitorId": 24767
+    },
+    {
+      "rank": 193,
+      "givenName": "Stefan",
+      "familyName": "Rammerstorfer",
+      "nation": "AUT",
+      "points": 7,
+      "fisCompetitorId": 68752
+    },
+    {
+      "rank": 193,
+      "givenName": "Hideo",
+      "familyName": "Togawa",
+      "nation": "JPN",
+      "points": 7,
+      "fisCompetitorId": 73169
+    },
+    {
+      "rank": 197,
+      "givenName": "Isak",
+      "familyName": "Grimholm",
+      "nation": "SWE",
+      "points": 6,
+      "fisCompetitorId": 70450
+    },
+    {
+      "rank": 197,
+      "givenName": "Bruno",
+      "familyName": "Hauswirth",
+      "nation": "SUI",
+      "points": 6,
+      "fisCompetitorId": 23826
+    },
+    {
+      "rank": 197,
+      "givenName": "Masayuki",
+      "familyName": "Sato",
+      "nation": "JPN",
+      "points": 6,
+      "fisCompetitorId": 53829
+    },
+    {
+      "rank": 200,
+      "givenName": "Chikanobu",
+      "familyName": "Kokubun",
+      "nation": "JPN",
+      "points": 5,
+      "fisCompetitorId": 73296
+    },
+    {
+      "rank": 200,
+      "givenName": "Andrew",
+      "familyName": "Osadetz",
+      "nation": "CAN",
+      "points": 5,
+      "fisCompetitorId": 73919
+    },
+    {
+      "rank": 200,
+      "givenName": "Eirik",
+      "familyName": "Ulimoen",
+      "nation": "NOR",
+      "points": 5,
+      "fisCompetitorId": 62998
+    },
+    {
+      "rank": 200,
+      "givenName": "Yuki",
+      "familyName": "Yasukawa",
+      "nation": "JPN",
+      "points": 5,
+      "fisCompetitorId": 67406
+    },
+    {
+      "rank": 204,
+      "givenName": "Jens",
+      "familyName": "Gaiser",
+      "nation": "GER",
+      "points": 4,
+      "fisCompetitorId": 92105
+    },
+    {
+      "rank": 204,
+      "givenName": "Thomas",
+      "familyName": "Hoerl",
+      "nation": "AUT",
+      "points": 4,
+      "fisCompetitorId": 25198
+    },
+    {
+      "rank": 204,
+      "givenName": "Gerhard",
+      "familyName": "Hofer",
+      "nation": "AUT",
+      "points": 4,
+      "fisCompetitorId": 25242
+    },
+    {
+      "rank": 204,
+      "givenName": "Hyun-Ki",
+      "familyName": "Kim",
+      "nation": "KOR",
+      "points": 4,
+      "fisCompetitorId": 30417
+    },
+    {
+      "rank": 204,
+      "givenName": "Gerald",
+      "familyName": "Percht",
+      "nation": "AUT",
+      "points": 4,
+      "fisCompetitorId": 46941
+    },
+    {
+      "rank": 204,
+      "givenName": "Ryota",
+      "familyName": "Tomii",
+      "nation": "JPN",
+      "points": 4,
+      "fisCompetitorId": 73257
+    },
+    {
+      "rank": 210,
+      "givenName": "Pasi",
+      "familyName": "Ahonen",
+      "nation": "FIN",
+      "points": 3,
+      "fisCompetitorId": 447
+    },
+    {
+      "rank": 210,
+      "givenName": "Tsubasa",
+      "familyName": "Chonan",
+      "nation": "JPN",
+      "points": 3,
+      "fisCompetitorId": 89897
+    },
+    {
+      "rank": 210,
+      "givenName": "Anders",
+      "familyName": "Johnson",
+      "nation": "USA",
+      "points": 3,
+      "fisCompetitorId": 75428
+    },
+    {
+      "rank": 210,
+      "givenName": "Sergej",
+      "familyName": "Kojevnikov",
+      "nation": "RUS",
+      "points": 3,
+      "fisCompetitorId": 74415
+    },
+    {
+      "rank": 210,
+      "givenName": "Florian",
+      "familyName": "Krumbacher",
+      "nation": "GER",
+      "points": 3,
+      "fisCompetitorId": 32629
+    },
+    {
+      "rank": 215,
+      "givenName": "Junya",
+      "familyName": "Anbo",
+      "nation": "JPN",
+      "points": 2,
+      "fisCompetitorId": 1034
+    },
+    {
+      "rank": 215,
+      "givenName": "Fredrik",
+      "familyName": "Jakobsson",
+      "nation": "SWE",
+      "points": 2,
+      "fisCompetitorId": 27539
+    },
+    {
+      "rank": 215,
+      "givenName": "Hans",
+      "familyName": "Petrat",
+      "nation": "GER",
+      "points": 2,
+      "fisCompetitorId": 47359
+    },
+    {
+      "rank": 215,
+      "givenName": "Maxim",
+      "familyName": "Polunin",
+      "nation": "KAZ",
+      "points": 2,
+      "fisCompetitorId": 48556
+    },
+    {
+      "rank": 215,
+      "givenName": "Jake",
+      "familyName": "Wolf",
+      "nation": "USA",
+      "points": 2,
+      "fisCompetitorId": 75431
+    },
+    {
+      "rank": 215,
+      "givenName": "Kenta",
+      "familyName": "Yamamoto",
+      "nation": "JPN",
+      "points": 2,
+      "fisCompetitorId": 73179
+    },
+    {
+      "rank": 221,
+      "givenName": "Dimitri",
+      "familyName": "Ipatov",
+      "nation": "RUS",
+      "points": 1,
+      "fisCompetitorId": 75190
+    },
+    {
+      "rank": 221,
+      "givenName": "Takayuki",
+      "familyName": "Kiryu",
+      "nation": "JPN",
+      "points": 1,
+      "fisCompetitorId": 73224
+    },
+    {
+      "rank": 221,
+      "givenName": "Yuki",
+      "familyName": "Koike",
+      "nation": "JPN",
+      "points": 1,
+      "fisCompetitorId": 31494
+    },
+    {
+      "rank": 221,
+      "givenName": "Anthony",
+      "familyName": "Myhra",
+      "nation": "USA",
+      "points": 1,
+      "fisCompetitorId": 75255
+    },
+    {
+      "rank": 221,
+      "givenName": "Krzysztof",
+      "familyName": "Styrczula",
+      "nation": "POL",
+      "points": 1,
+      "fisCompetitorId": 73231
+    },
+    {
+      "rank": 221,
+      "givenName": "Shota",
+      "familyName": "Tanaka",
+      "nation": "JPN",
+      "points": 1,
+      "fisCompetitorId": 73176
+    }
+  ]
+}

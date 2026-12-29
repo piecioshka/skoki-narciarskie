@@ -75,7 +75,7 @@ export const officialSchema = z.object({
 
 export const eventSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
-  type: z.enum(['world-cup', 'world-championships']),
+  type: z.enum(['world-cup', 'world-championships', 'continental-cup']),
   tags: z.array(z.enum(['four-hills', 'ski-flying'])),
   fisEventId: z.number().int().positive(),
   city: z.string().min(1),
@@ -107,9 +107,13 @@ export const channelSchema = z.object({
   options: z.array(watchOptionSchema).min(1),
 });
 
+export const cupSchema = z.enum(['world-cup', 'continental-cup']);
+
 export const seasonSchema = z
   .object({
     id: z.string().regex(/^\d{4}-\d{4}$/),
+    // The season files of the World Cup do not name it.
+    cup: cupSchema.default('world-cup'),
     channels: z.record(z.string(), channelSchema).default({}),
     events: z.array(eventSchema).min(1),
   })
@@ -124,6 +128,7 @@ export const seasonSchema = z
     { message: 'Event refers to an unknown channel' },
   );
 
+export type Cup = z.infer<typeof cupSchema>;
 export type Competition = z.infer<typeof competitionSchema>;
 export type SeasonEvent = z.infer<typeof eventSchema>;
 export type Channel = z.infer<typeof channelSchema>;
@@ -143,7 +148,8 @@ export const programSchema = z.object({
 
 export const standingsRowSchema = z.object({
   rank: z.number().int().positive(),
-  givenName: z.string().min(1),
+  // FIS knows a few athletes of old seasons only by the family name.
+  givenName: z.string(),
   familyName: z.string().min(1),
   nation: z.string().regex(/^[A-Z]{3}$/),
   points: z.number().int().nonnegative(),

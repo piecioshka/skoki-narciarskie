@@ -5,6 +5,7 @@ import Avatar from './Avatar.astro';
 import NationFilter from './NationFilter.astro';
 import SortButton from './SortButton.astro';
 import { getAthleteUrl, getNationFlag } from '../lib/links';
+import { getNations } from '../lib/nations';
 import { getBirthDate } from '../lib/people';
 import { getCurrentSeason } from '../lib/seasons';
 import { getAge } from '../lib/time';
@@ -16,6 +17,8 @@ interface Props {
 }
 
 const { standings } = Astro.props;
+// Only nations with World Cup points have a page.
+const nationPages = new Set(getNations().map(({ nation }) => nation));
 // A running season shows the age of today (the page script keeps it current);
 // a finished one the age at its end, on 31 March.
 const isCurrent = standings.season === getCurrentSeason().id;
@@ -107,9 +110,13 @@ const ages = standings.rows.map((row) => {
             {row.points}
           </td>
           <td class="table__cell">
-            <a class="table__link" href={nationPath(row.nation)}>
-              {`${getNationFlag(row.nation)} ${row.nation}`}
-            </a>
+            {nationPages.has(row.nation) ? (
+              <a class="table__link" href={nationPath(row.nation)}>
+                {`${getNationFlag(row.nation)} ${row.nation}`}
+              </a>
+            ) : (
+              `${getNationFlag(row.nation)} ${row.nation}`
+            )}
           </td>
           <td
             class:list={[

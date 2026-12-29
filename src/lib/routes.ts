@@ -1,14 +1,18 @@
 import type { dict } from '../i18n';
 import type { rules } from '../i18n/rules';
+import type { Cup } from './schema';
 
-/** The identity of one page of the site, without language and base path. */
+/**
+ * The identity of one page of the site, without the base path. Pages that both
+ * cups have carry the cup; without one they belong to the World Cup.
+ */
 export type Route =
-  | { name: 'home' }
-  | { name: 'season'; seasonId: string }
-  | { name: 'event'; seasonId: string; slug: string }
+  | { name: 'home'; cup?: Cup }
+  | { name: 'season'; seasonId: string; cup?: Cup }
+  | { name: 'event'; seasonId: string; slug: string; cup?: Cup }
   | { name: 'event-summary'; seasonId: string; slug: string }
   | { name: 'event-results'; seasonId: string; slug: string; page: string }
-  | { name: 'standings'; seasonId: string }
+  | { name: 'standings'; seasonId: string; cup?: Cup }
   | { name: 'gallery'; seasonId: string }
   | { name: 'tournaments' }
   | { name: 'tournament'; slug: string }
@@ -33,21 +37,36 @@ export type NavSection =
   | 'tournaments'
   | 'rules';
 
+/** What stands before the paths of a cup; the World Cup has the site root. */
+const CUP_PREFIX: Record<Cup, string> = {
+  'world-cup': '',
+  'continental-cup': '/puchar-kontynentalny',
+};
+
+export function cupPrefix(cup: Cup = 'world-cup'): string {
+  return CUP_PREFIX[cup];
+}
+
+/** The cup a page belongs to; pages outside of both cups count as World Cup. */
+export function cupOf(route: Route): Cup {
+  return ('cup' in route && route.cup) || 'world-cup';
+}
+
 /** Page path without the base path, e.g. `/2026-2027/wisla/`. */
 export function routePath(route: Route): string {
   switch (route.name) {
     case 'home':
-      return '/';
+      return `${cupPrefix(route.cup)}/`;
     case 'season':
-      return `/${route.seasonId}/`;
+      return `${cupPrefix(route.cup)}/${route.seasonId}/`;
     case 'event':
-      return `/${route.seasonId}/${route.slug}/`;
+      return `${cupPrefix(route.cup)}/${route.seasonId}/${route.slug}/`;
     case 'event-summary':
       return `/${route.seasonId}/${route.slug}/podsumowanie/`;
     case 'event-results':
       return `/${route.seasonId}/${route.slug}/wyniki/${route.page}/`;
     case 'standings':
-      return `/${route.seasonId}/klasyfikacja/`;
+      return `${cupPrefix(route.cup)}/${route.seasonId}/klasyfikacja/`;
     case 'gallery':
       return `/${route.seasonId}/galeria/`;
     case 'tournaments':
@@ -128,8 +147,11 @@ interface NavEntry {
   section: NavSection;
   /** Key that follows the link, listed in the `?` cheat sheet. */
   shortcut: string;
-  /** The section's landing page; the season ones point at the current season. */
-  route: (seasonId: string) => Route;
+  /**
+   * The section's landing page; the season ones point at the current season.
+   * Sections of both cups stay in the cup of the page.
+   */
+  route: (seasonId: string, cup?: Cup) => Route;
   label: (texts: NavTexts) => string;
   hint: (texts: NavTexts) => string;
 }
@@ -139,14 +161,22 @@ export const NAV: readonly NavEntry[] = [
   {
     section: 'schedule',
     shortcut: 's',
-    route: (seasonId) => ({ name: 'season', seasonId }),
+    route: (seasonId, cup) => ({
+      name: 'season',
+      seasonId,
+      ...(cup && { cup }),
+    }),
     label: ({ dict }) => dict.navSchedule,
     hint: ({ dict }) => dict.shortcuts.schedule,
   },
   {
     section: 'standings',
     shortcut: 'r',
-    route: (seasonId) => ({ name: 'standings', seasonId }),
+    route: (seasonId, cup) => ({
+      name: 'standings',
+      seasonId,
+      ...(cup && { cup }),
+    }),
     label: ({ dict }) => dict.navStandings,
     hint: ({ dict }) => dict.shortcutStandings,
   },

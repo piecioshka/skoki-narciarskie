@@ -3,6 +3,10 @@
 import { readdirSync } from 'node:fs';
 
 export const SEASONS_DIR = new URL('../data/seasons/', import.meta.url);
+export const CONTINENTAL_SEASONS_DIR = new URL(
+  '../data/continental/seasons/',
+  import.meta.url,
+);
 
 /** Id of the newest season file, e.g. `2026-2027`. */
 export function latestSeason(dir: URL = SEASONS_DIR): string {

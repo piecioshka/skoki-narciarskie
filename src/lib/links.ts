@@ -1,5 +1,5 @@
 import type { Channel, Competition, Season, SeasonEvent } from './schema';
-import { findTrainingRace } from './training-race';
+import { findTrainingRace } from './training-race.ts';
 
 const FIS = 'https://www.fis-ski.com/DB';
 

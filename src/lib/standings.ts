@@ -3,6 +3,7 @@ import {
   coachesSchema,
   standingsSchema,
   teamsSchema,
+  type Cup,
   type Standings,
   type NationTeams,
 } from './schema';
@@ -11,17 +12,31 @@ const standingsFiles = import.meta.glob('../data/standings/*.json', {
   eager: true,
   import: 'default',
 });
+const continentalFiles = import.meta.glob(
+  '../data/continental/standings/*.json',
+  { eager: true, import: 'default' },
+);
 const teamsFiles = import.meta.glob('../data/teams/*.json', {
   eager: true,
   import: 'default',
 });
 
-const allStandings: Standings[] = Object.values(standingsFiles)
-  .map((raw) => standingsSchema.parse(raw))
-  .sort((a, b) => b.season.localeCompare(a.season));
+function parseFiles(files: Record<string, unknown>): Standings[] {
+  return Object.values(files)
+    .map((raw) => standingsSchema.parse(raw))
+    .sort((a, b) => b.season.localeCompare(a.season));
+}
 
-export function getStandings(seasonId: string): Standings | undefined {
-  return allStandings.find((item) => item.season === seasonId);
+const allStandings: Record<Cup, Standings[]> = {
+  'world-cup': parseFiles(standingsFiles),
+  'continental-cup': parseFiles(continentalFiles),
+};
+
+export function getStandings(
+  seasonId: string,
+  cup: Cup = 'world-cup',
+): Standings | undefined {
+  return allStandings[cup].find((item) => item.season === seasonId);
 }
 
 const allTeams = Object.values(teamsFiles).map((raw) => teamsSchema.parse(raw));
@@ -48,8 +63,8 @@ export function getTeams(
 }
 
 /** Seasons that have a standings file, newest first. */
-export function getStandingsSeasons(): string[] {
-  return allStandings.map((item) => item.season);
+export function getStandingsSeasons(cup: Cup = 'world-cup'): string[] {
+  return allStandings[cup].map((item) => item.season);
 }
 
 const coaches = coachesSchema.parse(rawCoaches);

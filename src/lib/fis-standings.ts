@@ -41,6 +41,22 @@ export function splitName(raw: string): {
   };
 }
 
+/**
+ * Name of an athlete. FIS sometimes writes the given name in capitals too
+ * ("YAMAMOTO RYOTA"); then the last word is the given name.
+ */
+function athleteName(raw: string): ReturnType<typeof splitName> {
+  const name = splitName(raw);
+  const words = name.familyName.split(' ');
+
+  return name.givenName || words.length < 2
+    ? name
+    : {
+        givenName: words.at(-1) ?? '',
+        familyName: words.slice(0, -1).join(' '),
+      };
+}
+
 function toNumber(text: string | undefined): number {
   return Number((text ?? '').replace(/\D/g, ''));
 }
@@ -57,7 +73,7 @@ function parseRow(html: string): ParsedRow | undefined {
     return undefined;
   }
   return {
-    ...splitName(name),
+    ...athleteName(name),
     rank: toNumber(rank),
     nation,
     points: toNumber(points),

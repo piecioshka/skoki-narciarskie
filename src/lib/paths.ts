@@ -1,4 +1,5 @@
-import { routePath, withBase, type Route } from './routes';
+import { cupPrefix, routePath, withBase, type Route } from './routes';
+import type { Cup } from './schema';
 
 /** Prefixes an absolute site path with the deployment base path. */
 export function url(path: string): string {
@@ -10,16 +11,20 @@ export function routeUrl(route: Route): string {
   return url(routePath(route));
 }
 
-export function homePath(): string {
-  return routeUrl({ name: 'home' });
+export function homePath(cup: Cup = 'world-cup'): string {
+  return routeUrl({ name: 'home', cup });
 }
 
-export function seasonPath(seasonId: string): string {
-  return routeUrl({ name: 'season', seasonId });
+export function seasonPath(seasonId: string, cup: Cup = 'world-cup'): string {
+  return routeUrl({ name: 'season', seasonId, cup });
 }
 
-export function eventPath(seasonId: string, slug: string): string {
-  return routeUrl({ name: 'event', seasonId, slug });
+export function eventPath(
+  seasonId: string,
+  slug: string,
+  cup: Cup = 'world-cup',
+): string {
+  return routeUrl({ name: 'event', seasonId, slug, cup });
 }
 
 export function eventSummaryPath(seasonId: string, slug: string): string {
@@ -34,8 +39,8 @@ export function eventResultsPath(
   return routeUrl({ name: 'event-results', seasonId, slug, page });
 }
 
-export function calendarPath(seasonId: string): string {
-  return url(`/${seasonId}/kalendarz.ics`);
+export function calendarPath(seasonId: string, cup: Cup = 'world-cup'): string {
+  return url(`${cupPrefix(cup)}/${seasonId}/kalendarz.ics`);
 }
 
 /** Data of the cards shown over people, fetched by the page script. */

@@ -396,6 +396,23 @@ function setupSeasonSelects(): void {
   }
 }
 
+/** The cup menu holds the address of this page's counterpart in each cup. */
+function setupCupSelect(): void {
+  const select = document.querySelector<HTMLSelectElement>('.js-cup-select');
+
+  if (!select) {
+    return;
+  }
+
+  const initial = select.selectedIndex;
+
+  select.addEventListener('change', () => location.assign(select.value));
+  // Going back restores the page from memory with the other cup selected.
+  window.addEventListener('pageshow', () => {
+    select.selectedIndex = initial;
+  });
+}
+
 /** Ages in the standings follow the calendar, not the day of the build. */
 function showAges(): void {
   const today = toLocalIsoDate(new Date());
@@ -478,6 +495,7 @@ function setup(): void {
     ?.addEventListener('click', toggleTheme);
   setupShortcuts();
   setupSeasonSelects();
+  setupCupSelect();
   openExternalLinksInNewTab();
   setupSharedWatchPanels();
   setupNationFilters();

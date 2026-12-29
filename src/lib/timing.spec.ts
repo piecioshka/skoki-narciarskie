@@ -52,7 +52,7 @@ function event(competitions: Competition[]): SeasonEvent {
 }
 
 function season(events: SeasonEvent[]): Season {
-  return { id: '2026-2027', channels: {}, events };
+  return { id: '2026-2027', cup: 'world-cup', channels: {}, events };
 }
 
 describe('getPhase', () => {

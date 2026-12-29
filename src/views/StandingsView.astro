@@ -1,0 +1,56 @@
+---
+import SeasonSwitch from '../components/SeasonSwitch.astro';
+import StandingsTable from '../components/StandingsTable.astro';
+import { dict } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+import { getNationsCupSeasons } from '../lib/nations-cup';
+import { routeUrl } from '../lib/paths';
+import type { Cup } from '../lib/schema';
+import { formatSeasonLabel } from '../lib/seasons';
+import { getStandings, getStandingsSeasons } from '../lib/standings';
+
+interface Props {
+  seasonId: string;
+  cup: Cup;
+}
+
+const { seasonId, cup } = Astro.props;
+const heading = dict.standingsTitle(formatSeasonLabel(seasonId));
+const title = cup === 'world-cup' ? heading : `${heading} - ${dict.cups[cup]}`;
+const lead = dict.standingsLeads[cup];
+const standings = getStandings(seasonId, cup);
+const hasRows = standings !== undefined && standings.rows.length > 0;
+// FIS publishes the Nations Cup only for recent seasons.
+const hasNationsCup =
+  cup === 'world-cup' && getNationsCupSeasons().includes(seasonId);
+---
+
+<Layout
+  title={title}
+  description={`${title}. ${lead}`}
+  route={{ name: 'standings', seasonId, cup }}
+>
+  <section class="section" aria-labelledby="standings-title">
+    <h2 class="section__title section__title--page" id="standings-title">
+      {heading}
+    </h2>
+    <p class="lead">{lead}</p>
+    {hasNationsCup && (
+      <p class="nations-cup-link">
+        <a class="link" href={routeUrl({ name: 'nations-cup', seasonId })}>
+          {dict.nationsCupTitle(formatSeasonLabel(seasonId))}
+        </a>
+      </p>
+    )}
+    <SeasonSwitch
+      seasons={getStandingsSeasons(cup)}
+      current={seasonId}
+      route={(id) => ({ name: 'standings', seasonId: id, cup })}
+    />
+    {hasRows ? (
+      <StandingsTable standings={standings} />
+    ) : (
+      <p class="notice">{dict.standingsEmpty}</p>
+    )}
+  </section>
+</Layout>

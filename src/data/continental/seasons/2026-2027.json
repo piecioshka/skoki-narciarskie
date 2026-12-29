@@ -1,0 +1,1912 @@
+{
+  "id": "2026-2027",
+  "cup": "continental-cup",
+  "channels": {},
+  "events": [
+    {
+      "slug": "stams",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63098,
+      "city": "Stams",
+      "countryCode": "AT",
+      "hillName": null,
+      "timeZone": "Europe/Vienna",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/031abccf-81c7-4d07-9cd4-5b978eb119af.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7911,
+          "fisCodex": "0371",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-09-19",
+          "time": "13:45",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Gregor Deschwanden",
+              "nation": "SUI",
+              "fisCompetitorId": 124118
+            },
+            {
+              "rank": 3,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f5c2d173-5e55-44e2-bee9-0aad5a31182c.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/09fd643e-5375-4bfc-b419-5b70eeafbe24.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/36344f63-8726-4a0d-8d32-90b985cfd8f8.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/390af3a3-b0c7-4002-bd81-83c516f5c0f3.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f1ad51e0-bf72-45c3-80b5-fd483b32830e.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4f47b7cd-732a-4c41-8279-76ab3a1507c6.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/00172d02-cf03-401f-a41e-f0dd55c0e181.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4117103a-2a6b-44e1-a748-d70756dc2e79.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f4d267d0-dc08-4e71-87c9-c198420bde4a.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/26706885-bbf1-4bf2-8ae5-3b997cd3d1c2.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "31"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "20"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "46"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "26"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "45"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "42"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "34"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7912,
+          "fisCodex": "0372",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-09-20",
+          "time": "13:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Raffael Zimmermann",
+              "nation": "AUT",
+              "fisCompetitorId": 204073
+            },
+            {
+              "rank": 3,
+              "name": "Domen Prevc",
+              "nation": "SLO",
+              "fisCompetitorId": 186516
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1e28cb83-a1d0-43a2-a0aa-a0573029155c.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/2b28b406-c7e3-4b28-932b-c25bed316001.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/58ea858b-c4e7-4837-a5d4-88f76fe06375.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/76f4fbfc-8ab4-4bf1-8388-1dbf106e3c5c.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/62304b68-7cfb-4eb5-b4b8-bbb0393defef.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e52a0997-fba8-45cf-94e1-fc140ee9b020.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e3551484-e322-42ff-ad3d-70b2db983b49.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/cee3fabc-8799-429d-be77-81386f51d401.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "48"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "32"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "36"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "29"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "30"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "31"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hinterzarten",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 62847,
+      "city": "Hinterzarten",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Berlin",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/fa61ca2e-1db4-42ed-ad3d-75fb80fe6505.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7778,
+          "fisCodex": "0300",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-09-26",
+          "time": "19:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Simon Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221384
+            },
+            {
+              "rank": 3,
+              "name": "Ben Bayer",
+              "nation": "GER",
+              "fisCompetitorId": 221813
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0dbf9043-7b66-44cf-b2d1-7b2b585a348c.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a9ffbf8f-596a-42e6-a6be-c8368ab3d757.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/bb38844b-7962-48a1-9ad2-97057797ebf8.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d5529d09-603e-4cbe-82f4-2d9308e3f560.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c5dc44aa-98a7-463d-900c-5c9c8c318753.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/87187a88-6bf8-4d37-bf8c-30ce910532df.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e426dc5d-99f9-4149-84f8-78b52d08960e.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4a99fdfc-8281-46d2-bd65-3947a3ddb7b4.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e6e1c423-b647-4e2f-87fa-be45d40d570f.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "50"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "39"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "42"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "55"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "41"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "30"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "47"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7780,
+          "fisCodex": "0302",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-09-27",
+          "time": "12:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Raffael Zimmermann",
+              "nation": "AUT",
+              "fisCompetitorId": 204073
+            },
+            {
+              "rank": 3,
+              "name": "Ben Bayer",
+              "nation": "GER",
+              "fisCompetitorId": 221813
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c8c8ec11-cb82-4811-b949-3189402956bc.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f91ba382-027d-49c1-ad3c-94fd444e86bb.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6406eedf-21da-468f-b8ad-52bfdee22b0b.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/bdd29c95-ff4f-4f4e-8ef0-df0960453312.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f1d3b0d3-57e9-4f72-b8d6-10394a931def.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a5094af8-7279-451b-a47b-398060577502.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0e28f745-db5a-4981-962b-e035c8053920.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/88dc6f8a-739a-4e16-9aed-51ef7b0e100e.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "32"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "34"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "46"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "47"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "30"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "29"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "klingenthal",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 62844,
+      "city": "Klingenthal",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Berlin",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e21116b1-7e4a-4860-b854-3ca356f78415.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7773,
+          "fisCodex": "0295",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-10-03",
+          "time": "16:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Domen Prevc",
+              "nation": "SLO",
+              "fisCompetitorId": 186516
+            },
+            {
+              "rank": 3,
+              "name": "Jakub Wolny",
+              "nation": "POL",
+              "fisCompetitorId": 149455
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/81098b01-b17a-4783-abb7-16ae3e87e44d.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/ec35e738-670d-42d3-879c-bba1fd385b3e.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/917e614e-91a6-4004-ada0-099f978d341c.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/fc4905f6-aeaf-494a-ac44-3067bd937e64.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/b2f70019-b8ec-4ff5-9fca-6857d2cd4a52.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/3810d8af-6828-44cc-a7cf-19a9661930fd.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c4b3cd33-be27-499e-ab94-202e44df52b8.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/932d0689-8a5e-47bf-8c62-607c5f4040d8.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/bdd03cf3-eb57-47f4-9980-a4df7f2cae3c.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "35"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "41"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "22"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "27"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "34"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "39"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "29"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7774,
+          "fisCodex": "0296",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-10-04",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Anze Lanisek",
+              "nation": "SLO",
+              "fisCompetitorId": 162711
+            },
+            {
+              "rank": 3,
+              "name": "Raffael Zimmermann",
+              "nation": "AUT",
+              "fisCompetitorId": 204073
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/afa146d8-1413-4ad5-bd79-98010c45a2c6.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/79ddf596-ee3c-457d-8678-76032c51fa5e.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e967ebf5-d2bf-4ba5-99e1-fca44e45a9c6.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/31808679-f32d-4c8c-a230-761e0d2ef527.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4c9a9a55-cba6-4a1a-863b-c52dcb8139ad.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6ecec8fa-1d46-47df-8dd6-ef22af2fd655.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/846779a4-9eb2-48c5-9ec3-7f455521f545.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "38"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "20"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "35"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "34"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "23"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "29"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lahti",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63467,
+      "city": "Lahti",
+      "countryCode": "FI",
+      "hillName": null,
+      "timeZone": "Europe/Helsinki",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/55e541ad-d6a0-40ad-9a2c-3b274e46d19c.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7941,
+          "fisCodex": "0388",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Simon Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221384
+            },
+            {
+              "rank": 2,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            },
+            {
+              "rank": 3,
+              "name": "Markus Mueller",
+              "nation": "AUT",
+              "fisCompetitorId": 227609
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/8288ab97-52d1-4536-8137-0cf130c2d093.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/69822430-41e7-4637-9d6c-1eebb61a42a7.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/27f7bf50-fa93-4e96-9a7b-f8a17c4ea77c.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/476a36fc-1305-4fbd-8171-6a9bd8c3aebd.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0c844f14-2531-4b49-a93c-0f2129c97afe.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d55a7def-dfdf-4d65-bf7f-98209471d909.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a197a1e0-cf29-4957-bfcc-5de2cee33e64.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/7e06052d-145b-46b2-9a37-31f6d0b94b07.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1fcf9e27-2594-40ba-9739-85d27cb24483.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/795098bb-18ca-45cf-be57-653e59037a48.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "52"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "16"
+            },
+            {
+              "name": "Konrad Tomasiak",
+              "fisCompetitorId": 270597,
+              "bib": "22"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "12"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "46"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7942,
+          "fisCodex": "0389",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Jakob Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221383
+            },
+            {
+              "rank": 2,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            },
+            {
+              "rank": 3,
+              "name": "Markus Mueller",
+              "nation": "AUT",
+              "fisCompetitorId": 227609
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/dbe63ec9-57d0-4a90-8764-b42d4b79c75c.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e6167e81-c8e7-40d2-8bf9-53d6b27ab66b.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/608f761e-20bd-4b1c-951d-2f7c10ae1cf0.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/fe928bfc-e599-4175-8667-c3be2e219f62.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/571f63cb-6fff-4f9b-b3d0-336e9bd79b09.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/147a75e6-0c12-4cc4-9d43-d58def105060.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5f4a3a72-aef7-41a4-bece-efbfb1cec623.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "49"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "29"
+            },
+            {
+              "name": "Konrad Tomasiak",
+              "fisCompetitorId": 270597,
+              "bib": "35"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "48"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ruka",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63470,
+      "city": "Ruka",
+      "countryCode": "FI",
+      "hillName": null,
+      "timeZone": "Europe/Helsinki",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c5e9c5e8-5a0e-47b3-9091-64f5af4047ae.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7945,
+          "fisCodex": "0392",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-12-12",
+          "time": "12:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            },
+            {
+              "rank": 2,
+              "name": "Rok Masle",
+              "nation": "SLO",
+              "fisCompetitorId": 204078
+            },
+            {
+              "rank": 3,
+              "name": "Jakob Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221383
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/42b85805-5a04-4b59-8ec8-7196217d4ef6.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d7f00116-549c-45ed-abe1-e80357c50d08.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0c5627fc-52b0-49da-a69f-acf21cb1e710.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0ca8b10e-1951-4fb4-b7b4-304c5219d6e0.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4029884f-78e9-49ad-af56-1b2cdad32748.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/890d9cbb-f139-4ea3-ae20-c9b10b82efce.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/bf32edef-5d58-4d81-8bb3-706310e7aa79.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/41931211-3174-4ffc-83cc-6e2a18fab0c1.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/7ec0dafd-4aee-45fc-acdc-c239143649a1.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/3e8d497c-3491-462b-918c-b648b2babdfe.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "27"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "43"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "34"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "10"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "6"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7946,
+          "fisCodex": "0393",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-12-13",
+          "time": "12:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            },
+            {
+              "rank": 2,
+              "name": "Jakob Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221383
+            },
+            {
+              "rank": 3,
+              "name": "Simon Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221384
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/298882d7-d72f-42d0-a1fe-d6e6ccbfbbc0.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/eae1a03f-4ed8-4e1c-9cd7-ba827fc63cc5.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/367c2151-0612-4977-bd60-107c9454ad49.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/bf7c5aa2-5322-46bf-993f-9f4f43b47baf.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/f07635bf-84ce-4676-9319-9e25e2b4c587.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/ddc66454-d0e2-48ae-ad55-b9cb9543cade.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/136bcf65-4233-4ea0-b26e-28bc5a1cc3e9.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/7a9ff6f7-b626-4bf0-b21a-caf3eece33d3.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "38"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "42"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "32"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "10"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "val-di-fiemme",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 64502,
+      "city": "Val di Fiemme",
+      "countryCode": "IT",
+      "hillName": null,
+      "timeZone": "Europe/Rome",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6bb4722c-cd47-4b3e-8ddb-94499309c6d6.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 8016,
+          "fisCodex": "0457",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-12-19",
+          "time": "17:50",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Jakob Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221383
+            },
+            {
+              "rank": 2,
+              "name": "Jaka Kramer",
+              "nation": "SLO",
+              "fisCompetitorId": 277873
+            },
+            {
+              "rank": 3,
+              "name": "Rok Masle",
+              "nation": "SLO",
+              "fisCompetitorId": 204078
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/cf93e814-8f34-4c07-bf65-7ed35732c67d.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d9c8e6b4-8a97-4b3d-aab8-1e6d5115ec50.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/cfc0991b-b23e-432e-a35e-cff0093ce3ff.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/17d9ce7a-4f54-442b-82b8-fe3d0a2e9e6b.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1b6c11cf-8c3d-4c1a-b090-69ba69cd0f98.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/76d0f486-8902-45b0-bfcd-2351e4120ead.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/20dd6d51-aa55-47d5-bd97-bc43491cacda.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1dede341-e711-4e2e-b234-45a873db0a80.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4c78ca7d-e389-4d3c-90fb-98fefef7a03b.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/80817b0f-88d5-4655-b805-bb7f12d3baab.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "46"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "28"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "19"
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "4"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "47"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 8017,
+          "fisCodex": "0458",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-12-20",
+          "time": "08:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Jakob Steinberger",
+              "nation": "AUT",
+              "fisCompetitorId": 221383
+            },
+            {
+              "rank": 2,
+              "name": "Lasse Deimel",
+              "nation": "GER",
+              "fisCompetitorId": 265203
+            },
+            {
+              "rank": 3,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/fca3ffe1-251d-4fda-9337-af6e19bc84a9.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a30253f5-7d31-4443-a578-eb062f42ad18.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4292d962-ff1c-4f89-a955-802293c62ccf.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/74fb785a-f742-4804-a7b2-b60003fdc529.pdf"
+            },
+            {
+              "label": "World Ranking List",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/22b4d1d8-ef8a-4748-a87a-45b2360e3479.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6fa157b5-09e2-4f3c-8e5e-181026cca57c.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "18"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "45"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "30"
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "16"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "engelberg",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63053,
+      "city": "Engelberg",
+      "countryCode": "CH",
+      "hillName": null,
+      "timeZone": "Europe/Zurich",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/44eafe45-195e-49a8-b4ab-60c961fadca0.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7903,
+          "fisCodex": "0363",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-12-27",
+          "time": "15:45",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            },
+            {
+              "rank": 2,
+              "name": "Lasse Deimel",
+              "nation": "GER",
+              "fisCompetitorId": 265203
+            },
+            {
+              "rank": 3,
+              "name": "Hannes Landerer",
+              "nation": "AUT",
+              "fisCompetitorId": 189069
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/23c085fd-8596-4056-b9f0-b167dbaedfa8.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/16560bc1-4b32-442e-a660-f52b59e9e4e9.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/4d2e53ee-408b-4ba8-8b2d-115ca67d37e6.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/18f61fb0-0f6b-4fb2-bc6b-393d5e09559e.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/8ef8336f-6ebb-4113-84ae-213f322ea839.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/11f0127c-e9a3-4f26-b32a-e4d1ca8f3f5d.pdf"
+            },
+            {
+              "label": "Start List Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/6ce81878-10a7-440f-b6bf-7e5fc6fd32e5.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d5e7110b-fba9-4924-8f5c-2e83ba2cef6d.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5666eff8-0a25-4450-a1ed-0ab7775b266f.pdf"
+            },
+            {
+              "label": "Equipment Control Report",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c4228cae-ad8b-40b3-8452-e45b2987e418.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "26"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "60"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "9"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "42"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "27"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7904,
+          "fisCodex": "0364",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-12-28",
+          "time": "12:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            },
+            {
+              "rank": 2,
+              "name": "Lasse Deimel",
+              "nation": "GER",
+              "fisCompetitorId": 265203
+            },
+            {
+              "rank": 3,
+              "name": "Soelve Jokerud Strand",
+              "nation": "NOR",
+              "fisCompetitorId": 236223
+            }
+          ],
+          "documents": [
+            {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/277cc3d3-7b73-4e4f-8b72-bfdee5089339.pdf"
+            },
+            {
+              "label": "Start List Final Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/543687c7-8267-4e69-a263-c34c6f22e291.pdf"
+            },
+            {
+              "label": "Results 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/2e3e7f13-ca53-4236-b9e7-f84340c10189.pdf"
+            },
+            {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/bf0764e2-cf7d-4367-b725-d808693a2445.pdf"
+            },
+            {
+              "label": "Results Trial Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/d8635b74-0c04-4ad6-a5d4-53e6b08363af.pdf"
+            },
+            {
+              "label": "Standings",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/3f875967-c5b1-4439-8ebb-293c6d3ca4fe.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/fe7dc1d3-b813-4503-a196-4955eb393131.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "34"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "25"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "35"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "54"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bischofshofen",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 64503,
+      "city": "Bischofshofen",
+      "countryCode": "AT",
+      "hillName": null,
+      "timeZone": "Europe/Vienna",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a9d6e17f-0bc7-42e1-8ccf-9b3943ed32b9.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 8020,
+          "fisCodex": "0461",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-09",
+          "time": "16:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 8021,
+          "fisCodex": "0462",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-10",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "zhangjiakou",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 64504,
+      "city": "Zhangjiakou",
+      "countryCode": "CN",
+      "hillName": null,
+      "timeZone": "Asia/Shanghai",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/93ebacde-66c7-49a9-8961-5758f645c49a.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 8024,
+          "fisCodex": "0465",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-13",
+          "time": null,
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 8025,
+          "fisCodex": "0466",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-14",
+          "time": null,
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "sapporo",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63371,
+      "city": "Sapporo",
+      "countryCode": "JP",
+      "hillName": null,
+      "timeZone": "Asia/Tokyo",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/71485f84-0d10-45bf-9915-bcc3f7f4ae3b.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7937,
+          "fisCodex": "0384",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-16",
+          "time": null,
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7938,
+          "fisCodex": "0385",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-17",
+          "time": null,
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "lillehammer",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63477,
+      "city": "Lillehammer",
+      "countryCode": "NO",
+      "hillName": null,
+      "timeZone": "Europe/Oslo",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/49cb3667-3819-4426-80ff-f9ec1c7b1f2d.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7952,
+          "fisCodex": "0399",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-30",
+          "time": "14:30",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7953,
+          "fisCodex": "0400",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-01-31",
+          "time": "13:30",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "kranj",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63612,
+      "city": "Kranj",
+      "countryCode": "SI",
+      "hillName": null,
+      "timeZone": "Europe/Ljubljana",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/2954f457-26df-43e5-8d06-5443ce3df50b.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7955,
+          "fisCodex": "0402",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2027-02-06",
+          "time": "17:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7956,
+          "fisCodex": "0403",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2027-02-07",
+          "time": "14:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "brotterode",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63880,
+      "city": "Brotterode",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Berlin",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/b6c24fe8-9cd0-4076-ad64-b7ac9eb5435c.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7961,
+          "fisCodex": "0408",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-02-13",
+          "time": "17:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7962,
+          "fisCodex": "0409",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-02-14",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "iron-mountain",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 64289,
+      "city": "Iron Mountain",
+      "countryCode": "US",
+      "hillName": null,
+      "timeZone": "America/Menominee",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/fd1eba1c-7970-40cf-82cb-1971ba473ef6.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7989,
+          "fisCodex": "0436",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-02-20",
+          "time": "10:30",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7990,
+          "fisCodex": "0437",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-02-20",
+          "time": "13:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7991,
+          "fisCodex": "0438",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-02-21",
+          "time": "13:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "oberstdorf",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 63947,
+      "city": "Oberstdorf",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Berlin",
+      "channels": [],
+      "officials": [],
+      "documents": [
+        {
+          "label": "Event Program",
+          "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/05d10031-d1d7-480e-8cbd-e268109f9f0a.pdf"
+        }
+      ],
+      "competitions": [
+        {
+          "fisRaceId": 7970,
+          "fisCodex": "0417",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2027-02-26",
+          "time": "17:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7969,
+          "fisCodex": "0416",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2027-02-27",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "zakopane",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 64505,
+      "city": "Zakopane",
+      "countryCode": "PL",
+      "hillName": null,
+      "timeZone": "Europe/Warsaw",
+      "channels": [],
+      "officials": [],
+      "documents": [],
+      "competitions": [
+        {
+          "fisRaceId": 8030,
+          "fisCodex": "0471",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-03-13",
+          "time": null,
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 8031,
+          "fisCodex": "0472",
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2027-03-14",
+          "time": null,
+          "status": "scheduled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    }
+  ]
+}

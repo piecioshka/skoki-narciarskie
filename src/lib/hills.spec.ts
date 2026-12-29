@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   competitionHillLabel,
   describeEventHill,
+  getEventHills,
   getHillSizes,
   hillCategory,
   hillOfCompetition,
@@ -71,6 +72,20 @@ describe('getHillSizes', () => {
     ]);
 
     expect(getHillSizes(sample)).toEqual([100, 140]);
+  });
+});
+
+describe('getEventHills', () => {
+  it('takes only hills of the type the Continental Cup jumps on', () => {
+    const on = (hillType: 'normal' | 'large') =>
+      getEventHills(
+        event('oslo', [competition({ hillSize: null, hillType })], {
+          type: 'continental-cup',
+        }),
+      ).map((hill) => hill.name);
+
+    expect(on('large')).toEqual(['Holmenkollbakken']);
+    expect(on('normal')).toEqual([]);
   });
 });
 

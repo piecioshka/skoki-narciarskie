@@ -1,6 +1,6 @@
 # Skoki narciarskie ⛷️
 
-Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy konkurs, gdzie go obejrzeć, kto prowadzi w klasyfikacji i na jakiej skoczni skaczą.
+Serwis kibica Pucharu Świata i Pucharu Kontynentalnego w skokach narciarskich: kiedy jest najbliższy konkurs, gdzie go obejrzeć, kto prowadzi w klasyfikacji i na jakiej skoczni skaczą.
 
 **[piecioshka.github.io/skoki-narciarskie](https://piecioshka.github.io/skoki-narciarskie/)**
 
@@ -10,11 +10,12 @@ Serwis kibica Pucharu Świata w skokach narciarskich: kiedy jest najbliższy kon
 
 - ⏱️ Najbliższy konkurs z odliczaniem do startu _(także kwalifikacje i konkursy drużynowe)_
 - 🗓️ Terminarz sezonu: Puchar Świata mężczyzn i Mistrzostwa Świata, z programem każdych zawodów
+- 🥈 Puchar Kontynentalny mężczyzn: terminarze, podia, Polacy na listach startowych i klasyfikacja generalna _(puchar wybiera się w górnym pasku)_
 - 📸 Zdjęcie z konkursu na stronie zawodów _(z Wikimedia Commons, z podpisem i autorem)_
 - 📺 Linki do polskich nadawców i do wyników na żywo w serwisie FIS
 - 🗄️ Archiwum poprzednich sezonów z podium każdego konkursu
 - 📊 Pełne wyniki treningów, kwalifikacji i konkursów _(odległości, noty sędziów, wiatr, belka, z podziałem na serie)_
-- 🇵🇱 Polacy z listy startowej przy każdym konkursie _(ci, którzy odpadli w kwalifikacjach, wyszarzeni)_
+- 🇵🇱 Polacy z listy startowej przy każdym konkursie, z numerami startowymi _(ci, którzy odpadli w kwalifikacjach, wyszarzeni)_
 - 📝 Podsumowanie zakończonych zawodów: zwycięzcy, miejsca Polaków, zmiany w klasyfikacjach, wpadki faworytów i najwyższe noty sędziów
 - 📖 Zasady skoków objaśnione na schematach
 - 🏆 Klasyfikacja generalna od sezonu 2000/2001 _(z wiekiem zawodników i filtrem krajów)_

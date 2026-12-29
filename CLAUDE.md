@@ -4,12 +4,13 @@
 
 ## What this is
 
-A public static site with the Ski Jumping World Cup schedule: next competition with a countdown, season schedule, event program, links to Polish broadcasters and FIS live results. Polish only, URLs included; old `/pl/` and `/en/` addresses are moved by the 404 page (`src/lib/legacy-paths.ts`).
+A public static site with the Ski Jumping World Cup and Continental Cup schedules: next competition with a countdown, season schedule, event program, links to Polish broadcasters and FIS live results. Polish only, URLs included; old `/pl/` and `/en/` addresses are moved by the 404 page (`src/lib/legacy-paths.ts`).
 
 ## Layout
 
 - `src/data/seasons/` holds one JSON file per season, validated by `src/lib/schema.ts`
 - `src/lib/` holds all logic, with `*.spec.ts` next to the code it tests
+- `src/data/continental/` holds the Continental Cup, written by `npm run continental` and `npm run standings`; its pages under `src/pages/puchar-kontynentalny/` share `src/views/` with the World Cup
 - `src/scripts/app.ts` is the only browser script; anything that depends on "now" lives there
 - `src/pages/powiadomienia/` holds only the notification switches, `src/pages/alerty/` only the log of shown notifications
 - `src/pages/` holds the views, with Polish path segments; `e2e/specs/` drives the built site
@@ -19,7 +20,7 @@ A public static site with the Ski Jumping World Cup schedule: next competition w
 - `src/data/trainings/` holds official training results, also written by `npm run results`
 - `src/lib/result-pages.ts` splits results into the pages linked from the event program
 - `src/lib/person-cards.ts` builds the hover card of every person; `/osoby.json` carries it to `src/scripts/person-card.ts`
-- `.github/workflows/refresh-data.yml` runs `documents`, `results`, `standings` and `nations-cup` every hour and commits the data, so they need no manual run
+- `.github/workflows/refresh-data.yml` runs `documents`, `results`, `standings`, `continental` and `nations-cup` every hour and commits the data, so they need no manual run
 - `tmp/` takes logs, screenshots and throwaway scripts, and is ignored by git
 
 ## Conventions

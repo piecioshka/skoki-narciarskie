@@ -2,17 +2,19 @@
 import { dict } from '../i18n';
 import { getNationFlag, getNationName } from '../lib/links';
 import { eventPath } from '../lib/paths';
-import type { SeasonEvent } from '../lib/schema';
+import type { Cup, SeasonEvent } from '../lib/schema';
 import { getPastWinners } from '../lib/schedule';
 import { getSeasons } from '../lib/seasons';
 import Avatar from './Avatar.astro';
 
 interface Props {
   event: SeasonEvent;
+  /** The cup of the event; winners of the other one are left out. */
+  cup: Cup;
 }
 
-const { event } = Astro.props;
-const past = getPastWinners(getSeasons(), event);
+const { event, cup } = Astro.props;
+const past = getPastWinners(getSeasons(cup), event);
 const groups = [
   { id: 'individual', title: dict.pastIndividual, winners: past.individual },
   { id: 'team', title: dict.pastTeam, winners: past.team },
@@ -36,7 +38,7 @@ const groups = [
                     <td class="table__cell table__cell--date">
                       <a
                         class="table__link"
-                        href={eventPath(winner.seasonId, winner.eventSlug)}
+                        href={eventPath(winner.seasonId, winner.eventSlug, cup)}
                       >
                         {winner.date}
                       </a>

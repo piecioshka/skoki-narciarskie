@@ -42,9 +42,17 @@ How a competition's hill is written (`competitionHillLabel`): "HS132 (K120)", pl
 
 The first three places of a competition (`results` in the season file). Seasons imported from FIS keep it in the file; for the current season `seasons.ts` fills it from the full results (`podiumFromResults`), so every consumer reads one field. Qualifications and trainings have none.
 
+### Cup
+
+One of the two series on the site: the World Cup at the site root and the Continental Cup under `/puchar-kontynentalny/` (`Cup` in `src/lib/schema.ts`). A season and the routes of shared pages carry it; pages outside of both cups (hills, nations, rules) count as World Cup. Event slugs repeat between the cups, so anything matched by slug alone (photos, tournaments, programs) is World Cup only.
+
+### Settled event
+
+A Continental Cup event that ended more than three days ago and has every podium (`isSettled`). The hourly refresh leaves it alone.
+
 ### Refresh scripts
 
-The Node scripts in `scripts/` that read FIS pages and write data files: `documents`, `results`, `standings` and `nations-cup` run every hour in GitHub Actions, `import-season` and `careers` are run by hand. Their parsers live in `src/lib/fis-*.ts`, so they are unit-tested without the network.
+The Node scripts in `scripts/` that read FIS pages and write data files: `documents`, `results`, `standings`, `continental` and `nations-cup` run every hour in GitHub Actions, `import-season` and `careers` are run by hand. Their parsers live in `src/lib/fis-*.ts`, so they are unit-tested without the network.
 
 ### Nations Cup
 

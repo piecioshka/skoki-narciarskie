@@ -30,7 +30,10 @@ const hasSummary = hasEventSummary(event, getResults);
   {...eventTimingAttributes(event)}
   data-event={event.slug}
 >
-  <a class="event-card__link" href={eventPath(season.id, event.slug)}>
+  <a
+    class="event-card__link"
+    href={eventPath(season.id, event.slug, season.cup)}
+  >
     <span class="event-card__dates">{dates}</span>
     <span class="event-card__main">
       <span class="event-card__city">

@@ -40,6 +40,25 @@ describe('routePath', () => {
     [{ name: 'countdown' }, '/odliczanie/'],
     [{ name: 'notifications' }, '/powiadomienia/'],
     [{ name: 'alerts' }, '/alerty/'],
+    [{ name: 'home', cup: 'world-cup' }, '/'],
+    [{ name: 'home', cup: 'continental-cup' }, '/puchar-kontynentalny/'],
+    [
+      { name: 'season', seasonId: '2026-2027', cup: 'continental-cup' },
+      '/puchar-kontynentalny/2026-2027/',
+    ],
+    [
+      {
+        name: 'event',
+        seasonId: '2026-2027',
+        slug: 'ruka',
+        cup: 'continental-cup',
+      },
+      '/puchar-kontynentalny/2026-2027/ruka/',
+    ],
+    [
+      { name: 'standings', seasonId: '2026-2027', cup: 'continental-cup' },
+      '/puchar-kontynentalny/2026-2027/klasyfikacja/',
+    ],
   ])('builds the path of %o', (route, path) => {
     expect(routePath(route)).toBe(path);
   });

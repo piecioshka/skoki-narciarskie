@@ -1,12 +1,17 @@
 import { podiumFromResults } from './podium';
 import { getResults } from './results';
-import { seasonSchema, type Competition, type Season } from './schema';
+import {
+  seasonSchema,
+  type Competition,
+  type Cup,
+  type Season,
+} from './schema';
 
 // One JSON file per season: adding a season means adding a file here.
-const files = import.meta.glob('../data/seasons/*.json', {
-  eager: true,
-  import: 'default',
-});
+const files = import.meta.glob(
+  ['../data/seasons/*.json', '../data/continental/seasons/*.json'],
+  { eager: true, import: 'default' },
+);
 
 // Kinds that end without a podium.
 const NO_PODIUM: Competition['kind'][] = ['qualification', 'training'];
@@ -34,21 +39,22 @@ const seasons: Season[] = Object.values(files)
   }))
   .sort((a, b) => b.id.localeCompare(a.id));
 
-export function getSeasons(): Season[] {
-  return seasons;
+/** Seasons of one cup, newest first. */
+export function getSeasons(cup: Cup = 'world-cup'): Season[] {
+  return seasons.filter((season) => season.cup === cup);
 }
 
-export function getCurrentSeason(): Season {
-  const [latest] = seasons;
+export function getCurrentSeason(cup: Cup = 'world-cup'): Season {
+  const [latest] = getSeasons(cup);
 
   if (!latest) {
-    throw new Error('No season data found in src/data/seasons');
+    throw new Error(`No season data found for ${cup}`);
   }
   return latest;
 }
 
-export function getSeason(id: string): Season {
-  const season = seasons.find((item) => item.id === id);
+export function getSeason(id: string, cup: Cup = 'world-cup'): Season {
+  const season = getSeasons(cup).find((item) => item.id === id);
 
   if (!season) {
     throw new Error(`Unknown season: ${id}`);

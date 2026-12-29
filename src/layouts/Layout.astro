@@ -13,13 +13,15 @@ import {
   routeUrl,
   url,
 } from '../lib/paths';
-import { NAV, routePath, sectionOf, type Route } from '../lib/routes';
-import { getCurrentSeason } from '../lib/seasons';
+import { CUPS, switchCup } from '../lib/cups';
+import { cupOf, NAV, routePath, sectionOf, type Route } from '../lib/routes';
+import { getCurrentSeason, getSeasons } from '../lib/seasons';
+import { getStandingsSeasons } from '../lib/standings';
 import { buildStartAlerts } from '../lib/start-alerts';
 
 interface Props {
-  title?: string;
-  description?: string;
+  title?: string | undefined;
+  description?: string | undefined;
   route: Route;
   jsonLd?: Record<string, unknown>;
 }
@@ -33,16 +35,29 @@ const absolute = (target: string): string =>
 const path = routePath(route);
 const canonical = absolute(path);
 const activeSection = sectionOf(route);
+const cup = cupOf(route);
+const cupLinks = CUPS.map((item) => ({
+  cup: item,
+  label: dict.cups[item],
+  href: routeUrl(
+    item === cup
+      ? route
+      : switchCup(route, item, {
+          schedule: getSeasons(item).map(({ id }) => id),
+          standings: getStandingsSeasons(item),
+        }),
+  ),
+}));
 const navTexts = { dict, rules };
 const navLinks = NAV.map((item) => ({
   id: `${item.section}-link`,
   section: item.section,
   key: item.shortcut,
-  href: routeUrl(item.route(season.id)),
+  href: routeUrl(item.route(getCurrentSeason(cup).id, cup)),
   label: item.label(navTexts),
   hint: item.hint(navTexts),
 }));
-// Every page carries the season's starts, so a notification fires on
+// Every page carries the World Cup starts of the season, so a notification fires on
 // whichever page is open.
 const startAlertsText = JSON.stringify(buildStartAlerts(season)).replaceAll(
   '<',
@@ -117,7 +132,7 @@ const jsonLdText = jsonLd
           <a
             class="topbar__logo-link"
             id="home-link"
-            href={homePath()}
+            href={homePath(cup)}
             data-shortcut="h"
           >
             <img
@@ -130,6 +145,18 @@ const jsonLdText = jsonLd
             <span class="topbar__logo-text">{dict.siteName}</span>
           </a>
         </h1>
+        <select
+          class="select topbar__cup js-cup-select"
+          id="cup-select"
+          aria-label={dict.cupSwitch}
+          autocomplete="off"
+        >
+          {cupLinks.map((item) => (
+            <option value={item.href} selected={item.cup === cup}>
+              {item.label}
+            </option>
+          ))}
+        </select>
         <nav class="topbar__nav" aria-label={dict.mainNav}>
           {navLinks.map((item) => (
             <a
@@ -183,6 +210,15 @@ const jsonLdText = jsonLd
     </main>
 
     <footer class="footer">
+      {cupLinks
+        .filter((item) => item.cup !== cup)
+        .map((item) => (
+          <p class="footer__line">
+            <a class="link" href={item.href}>
+              {item.label}
+            </a>
+          </p>
+        ))}
       <p class="footer__line">
         <a class="link" href={creditsPath()}>
           {dict.creditsTitle}

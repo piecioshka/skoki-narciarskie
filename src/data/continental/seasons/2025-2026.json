@@ -1,0 +1,1774 @@
+{
+  "id": "2025-2026",
+  "cup": "continental-cup",
+  "channels": {},
+  "events": [
+    {
+      "slug": "stams",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58307,
+      "city": "Stams",
+      "countryCode": "AT",
+      "hillName": null,
+      "timeZone": "Europe/Vienna",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7590,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-09-13",
+          "time": "11:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Francisco Moerth",
+              "nation": "AUT",
+              "fisCompetitorId": 205771
+            },
+            {
+              "rank": 3,
+              "name": "Julijan Smid",
+              "nation": "AUT",
+              "fisCompetitorId": 212524
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "19"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "35"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "10"
+            },
+            {
+              "name": "Andrzej Stękała",
+              "fisCompetitorId": 174246,
+              "bib": "34"
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "33"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7591,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-09-14",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Kacper Tomasiak",
+              "nation": "POL",
+              "fisCompetitorId": 239625
+            },
+            {
+              "rank": 2,
+              "name": "Raffael Zimmermann",
+              "nation": "AUT",
+              "fisCompetitorId": 204073
+            },
+            {
+              "rank": 3,
+              "name": "Jonas Schuster",
+              "nation": "AUT",
+              "fisCompetitorId": 196784
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "11"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "33"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "27"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "17"
+            },
+            {
+              "name": "Andrzej Stękała",
+              "fisCompetitorId": 174246,
+              "bib": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hinterzarten",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 57994,
+      "city": "Hinterzarten",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Berlin",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7442,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2025-09-27",
+          "time": "19:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Tomofumi Naito",
+              "nation": "JPN",
+              "fisCompetitorId": 117102
+            },
+            {
+              "rank": 2,
+              "name": "Kacper Tomasiak",
+              "nation": "POL",
+              "fisCompetitorId": 239625
+            },
+            {
+              "rank": 3,
+              "name": "Constantin Schmid",
+              "nation": "GER",
+              "fisCompetitorId": 189105
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "62"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "50"
+            },
+            {
+              "name": "Tomasz Pilch",
+              "fisCompetitorId": 196003,
+              "bib": "7"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "41"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "16"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "54"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "12"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7444,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2025-09-28",
+          "time": "09:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Kacper Tomasiak",
+              "nation": "POL",
+              "fisCompetitorId": 239625
+            },
+            {
+              "rank": 2,
+              "name": "Jonas Schuster",
+              "nation": "AUT",
+              "fisCompetitorId": 196784
+            },
+            {
+              "rank": 2,
+              "name": "Gregor Deschwanden",
+              "nation": "SUI",
+              "fisCompetitorId": 124118
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "66"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "48"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "50"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "20"
+            },
+            {
+              "name": "Tomasz Pilch",
+              "fisCompetitorId": 196003,
+              "bib": "15"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "24"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "klingenthal",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 57995,
+      "city": "Klingenthal",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Amsterdam",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7446,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-10-18",
+          "time": "16:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Sandro Hauswirth",
+              "nation": "SUI",
+              "fisCompetitorId": 182595
+            },
+            {
+              "rank": 2,
+              "name": "Rok Oblak",
+              "nation": "SLO",
+              "fisCompetitorId": 201761
+            },
+            {
+              "rank": 3,
+              "name": "Felix Hoffmann",
+              "nation": "GER",
+              "fisCompetitorId": 166436
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "58"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "44"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "39"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "33"
+            },
+            {
+              "name": "Andrzej Stękała",
+              "fisCompetitorId": 174246,
+              "bib": "14"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "17"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "9"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7447,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-10-19",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Gregor Deschwanden",
+              "nation": "SUI",
+              "fisCompetitorId": 124118
+            },
+            {
+              "rank": 2,
+              "name": "Felix Hoffmann",
+              "nation": "GER",
+              "fisCompetitorId": 166436
+            },
+            {
+              "rank": 3,
+              "name": "Domen Prevc",
+              "nation": "SLO",
+              "fisCompetitorId": 186516
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "58"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "42"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "29"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "8"
+            },
+            {
+              "name": "Andrzej Stękała",
+              "fisCompetitorId": 174246,
+              "bib": "5"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "11"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "38"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ruka",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58531,
+      "city": "Ruka",
+      "countryCode": "FI",
+      "hillName": null,
+      "timeZone": "Europe/Helsinki",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7609,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-12-13",
+          "time": "12:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Isak Andreas Langmo",
+              "nation": "NOR",
+              "fisCompetitorId": 253455
+            },
+            {
+              "rank": 2,
+              "name": "Maximilian Ortner",
+              "nation": "AUT",
+              "fisCompetitorId": 209633
+            },
+            {
+              "rank": 3,
+              "name": "Junshiro Kobayashi",
+              "nation": "JPN",
+              "fisCompetitorId": 126003
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "49"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "18"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "43"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "8"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "4"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7610,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-12-14",
+          "time": "12:10",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Robin Pedersen",
+              "nation": "NOR",
+              "fisCompetitorId": 185562
+            },
+            {
+              "rank": 2,
+              "name": "Maximilian Ortner",
+              "nation": "AUT",
+              "fisCompetitorId": 209633
+            },
+            {
+              "rank": 3,
+              "name": "Soelve Jokerud Strand",
+              "nation": "NOR",
+              "fisCompetitorId": 236223
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "48"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "38"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "24"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "29"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "engelberg",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58771,
+      "city": "Engelberg",
+      "countryCode": "CH",
+      "hillName": null,
+      "timeZone": "Europe/Zurich",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7654,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-12-27",
+          "time": "15:45",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Leitner",
+              "nation": "AUT",
+              "fisCompetitorId": 174348
+            },
+            {
+              "rank": 2,
+              "name": "Markus Mueller",
+              "nation": "AUT",
+              "fisCompetitorId": 227609
+            },
+            {
+              "rank": 3,
+              "name": "Dawid Kubacki",
+              "nation": "POL",
+              "fisCompetitorId": 111251
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "33"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "55"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "60"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "44"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "31"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7655,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2025-12-28",
+          "time": "12:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Benjamin Oestvold",
+              "nation": "NOR",
+              "fisCompetitorId": 212601
+            },
+            {
+              "rank": 2,
+              "name": "Markus Mueller",
+              "nation": "AUT",
+              "fisCompetitorId": 227609
+            },
+            {
+              "rank": 3,
+              "name": "Yukiya Sato",
+              "nation": "JPN",
+              "fisCompetitorId": 149215
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "56"
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "54"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "53"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "33"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sapporo",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58703,
+      "city": "Sapporo",
+      "countryCode": "JP",
+      "hillName": null,
+      "timeZone": "Asia/Tokyo",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7645,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-01-10",
+          "time": "11:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Keiichi Sato",
+              "nation": "JPN",
+              "fisCompetitorId": 182815
+            },
+            {
+              "rank": 2,
+              "name": "Robin Pedersen",
+              "nation": "NOR",
+              "fisCompetitorId": 185562
+            },
+            {
+              "rank": 2,
+              "name": "Niklas Bachlinger",
+              "nation": "AUT",
+              "fisCompetitorId": 222511
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "65"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "68"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "48"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "31"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "49"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7646,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-01-11",
+          "time": "10:00",
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7647,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-01-11",
+          "time": "14:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Joergen Oliver Stroem",
+              "nation": "NOR",
+              "fisCompetitorId": 219189
+            },
+            {
+              "rank": 3,
+              "name": "Ben Bayer",
+              "nation": "GER",
+              "fisCompetitorId": 221813
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "49"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "52"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "34"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "19"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zhangjiakou",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58121,
+      "city": "Zhangjiakou",
+      "countryCode": "CN",
+      "hillName": null,
+      "timeZone": "Asia/Shanghai",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7687,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-01-13",
+          "time": "19:40",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Luca Roth",
+              "nation": "GER",
+              "fisCompetitorId": 188723
+            },
+            {
+              "rank": 2,
+              "name": "Ben Bayer",
+              "nation": "GER",
+              "fisCompetitorId": 221813
+            },
+            {
+              "rank": 3,
+              "name": "Soelve Jokerud Strand",
+              "nation": "NOR",
+              "fisCompetitorId": 236223
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "16"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "17"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "2"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7688,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-01-14",
+          "time": "10:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Luca Roth",
+              "nation": "GER",
+              "fisCompetitorId": 188723
+            },
+            {
+              "rank": 2,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 3,
+              "name": "Fredrik Villumstad",
+              "nation": "NOR",
+              "fisCompetitorId": 182349
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "14"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "17"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eisenerz",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 59146,
+      "city": "Eisenerz",
+      "countryCode": "AT",
+      "hillName": null,
+      "timeZone": "Europe/Vienna",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7669,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-01-24",
+          "time": "14:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Luca Roth",
+              "nation": "GER",
+              "fisCompetitorId": 188723
+            },
+            {
+              "rank": 3,
+              "name": "Clemens Leitner",
+              "nation": "AUT",
+              "fisCompetitorId": 174348
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "45"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "39"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "12"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "17"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "37"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7667,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-01-25",
+          "time": "10:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Philipp Aschenwald",
+              "nation": "AUT",
+              "fisCompetitorId": 147015
+            },
+            {
+              "rank": 2,
+              "name": "Adrian Thon Gundersrud",
+              "nation": "NOR",
+              "fisCompetitorId": 227859
+            },
+            {
+              "rank": 3,
+              "name": "Juri Kesseli",
+              "nation": "SUI",
+              "fisCompetitorId": 229759
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "3"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "36"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "38"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "45"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lillehammer",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 59327,
+      "city": "Lillehammer",
+      "countryCode": "NO",
+      "hillName": null,
+      "timeZone": "Europe/Oslo",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7683,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-01-31",
+          "time": "15:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Joergen Oliver Stroem",
+              "nation": "NOR",
+              "fisCompetitorId": 219189
+            },
+            {
+              "rank": 2,
+              "name": "Isak Andreas Langmo",
+              "nation": "NOR",
+              "fisCompetitorId": 253455
+            },
+            {
+              "rank": 3,
+              "name": "Sindre Ulven Joergensen",
+              "nation": "NOR",
+              "fisCompetitorId": 227853
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "18"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "27"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "32"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "44"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "42"
+            },
+            {
+              "name": "Jan Galica",
+              "fisCompetitorId": 240094,
+              "bib": "15"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "17"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7684,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-02-01",
+          "time": "10:30",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Isak Andreas Langmo",
+              "nation": "NOR",
+              "fisCompetitorId": 253455
+            },
+            {
+              "rank": 2,
+              "name": "Markus Mueller",
+              "nation": "AUT",
+              "fisCompetitorId": 227609
+            },
+            {
+              "rank": 3,
+              "name": "Joergen Oliver Stroem",
+              "nation": "NOR",
+              "fisCompetitorId": 219189
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jan Galica",
+              "fisCompetitorId": 240094,
+              "bib": "5"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "26"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "25"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "40"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "39"
+            },
+            {
+              "name": "Łukasz Łukaszczyk",
+              "fisCompetitorId": 239622,
+              "bib": "27"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kranj",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 62407,
+      "city": "Kranj",
+      "countryCode": "SI",
+      "hillName": null,
+      "timeZone": "Europe/Ljubljana",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7702,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-02-07",
+          "time": "17:15",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Luca Roth",
+              "nation": "GER",
+              "fisCompetitorId": 188723
+            },
+            {
+              "rank": 2,
+              "name": "Jonas Schuster",
+              "nation": "AUT",
+              "fisCompetitorId": 196784
+            },
+            {
+              "rank": 3,
+              "name": "Dawid Kubacki",
+              "nation": "POL",
+              "fisCompetitorId": 111251
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "41"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "11"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "13"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "20"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "48"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "53"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "37"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7703,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-02-08",
+          "time": "14:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Jonas Schuster",
+              "nation": "AUT",
+              "fisCompetitorId": 196784
+            },
+            {
+              "rank": 2,
+              "name": "Maximilian Ortner",
+              "nation": "AUT",
+              "fisCompetitorId": 209633
+            },
+            {
+              "rank": 3,
+              "name": "Isak Andreas Langmo",
+              "nation": "NOR",
+              "fisCompetitorId": 253455
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "31"
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "48"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "52"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "47"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "13"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "33"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brotterode-oberhof",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58674,
+      "city": "Brotterode/Oberhof",
+      "countryCode": "DE",
+      "hillName": null,
+      "timeZone": "Europe/Berlin",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7635,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-02-15",
+          "time": "09:38",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Maximilian Ortner",
+              "nation": "AUT",
+              "fisCompetitorId": 209633
+            },
+            {
+              "rank": 2,
+              "name": "Jonas Schuster",
+              "nation": "AUT",
+              "fisCompetitorId": 196784
+            },
+            {
+              "rank": 3,
+              "name": "Isak Andreas Langmo",
+              "nation": "NOR",
+              "fisCompetitorId": 253455
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "48"
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "45"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "33"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "42"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "17"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "19"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "29"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7636,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "normal",
+          "date": "2026-02-15",
+          "time": "11:45",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Jonas Schuster",
+              "nation": "AUT",
+              "fisCompetitorId": 196784
+            },
+            {
+              "rank": 2,
+              "name": "Joergen Oliver Stroem",
+              "nation": "NOR",
+              "fisCompetitorId": 219189
+            },
+            {
+              "rank": 3,
+              "name": "Maximilian Ortner",
+              "nation": "AUT",
+              "fisCompetitorId": 209633
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "17"
+            },
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "45"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "38"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "48"
+            },
+            {
+              "name": "Aleksander Zniszczoł",
+              "fisCompetitorId": 128281,
+              "bib": "42"
+            },
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "16"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "iron-mountain",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 59545,
+      "city": "Iron Mountain",
+      "countryCode": "US",
+      "hillName": null,
+      "timeZone": "America/Menominee",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7699,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-02-21",
+          "time": null,
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7700,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-02-21",
+          "time": null,
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7701,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-02-22",
+          "time": null,
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7727,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-02-22",
+          "time": null,
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "lahti",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58532,
+      "city": "Lahti",
+      "countryCode": "FI",
+      "hillName": null,
+      "timeZone": "Europe/Helsinki",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7611,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-03-14",
+          "time": "18:00",
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        },
+        {
+          "fisRaceId": 7612,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-03-15",
+          "time": "10:00",
+          "status": "cancelled",
+          "results": [],
+          "polishAthletes": []
+        }
+      ]
+    },
+    {
+      "slug": "zakopane",
+      "type": "continental-cup",
+      "tags": [],
+      "fisEventId": 58518,
+      "city": "Zakopane",
+      "countryCode": "PL",
+      "hillName": null,
+      "timeZone": "Europe/Warsaw",
+      "channels": [],
+      "officials": [],
+      "competitions": [
+        {
+          "fisRaceId": 7605,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-03-19",
+          "time": "18:00",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Jules Chervet",
+              "nation": "FRA",
+              "fisCompetitorId": 218366
+            },
+            {
+              "rank": 3,
+              "name": "Lukas Haagen",
+              "nation": "AUT",
+              "fisCompetitorId": 229736
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "57"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "60"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "42"
+            },
+            {
+              "name": "Konrad Tomasiak",
+              "fisCompetitorId": 270597,
+              "bib": "4"
+            },
+            {
+              "name": "Kacper Juroszek",
+              "fisCompetitorId": 212115,
+              "bib": "6"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "43"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "5"
+            },
+            {
+              "name": "Mateusz Gruszka",
+              "fisCompetitorId": 203442,
+              "bib": "1"
+            },
+            {
+              "name": "Jan Galica",
+              "fisCompetitorId": 240094,
+              "bib": "27"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "32"
+            },
+            {
+              "name": "Andrzej Stękała",
+              "fisCompetitorId": 174246,
+              "bib": "3"
+            },
+            {
+              "name": "Szymon Sarniak",
+              "fisCompetitorId": 279099,
+              "bib": "2"
+            }
+          ]
+        },
+        {
+          "fisRaceId": 7606,
+          "kind": "individual",
+          "hillSize": null,
+          "hillType": "large",
+          "date": "2026-03-20",
+          "time": "13:45",
+          "status": "scheduled",
+          "results": [
+            {
+              "rank": 1,
+              "name": "Clemens Aigner",
+              "nation": "AUT",
+              "fisCompetitorId": 128447
+            },
+            {
+              "rank": 2,
+              "name": "Remo Imhof",
+              "nation": "SUI",
+              "fisCompetitorId": 204197
+            },
+            {
+              "rank": 3,
+              "name": "Killian Peier",
+              "nation": "SUI",
+              "fisCompetitorId": 153777
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Dawid Kubacki",
+              "fisCompetitorId": 111251,
+              "bib": "56"
+            },
+            {
+              "name": "Jakub Wolny",
+              "fisCompetitorId": 149455,
+              "bib": "46"
+            },
+            {
+              "name": "Adam Niżnik",
+              "fisCompetitorId": 212202,
+              "bib": "41"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "58"
+            },
+            {
+              "name": "Kamil Waszek",
+              "fisCompetitorId": 271294,
+              "bib": "30"
+            },
+            {
+              "name": "Jan Galica",
+              "fisCompetitorId": 240094,
+              "bib": "19"
+            },
+            {
+              "name": "Jarosław Krzak",
+              "fisCompetitorId": 204194,
+              "bib": "40"
+            },
+            {
+              "name": "Kacper Juroszek",
+              "fisCompetitorId": 212115,
+              "bib": "24"
+            },
+            {
+              "name": "Mateusz Gruszka",
+              "fisCompetitorId": 203442,
+              "bib": "2"
+            },
+            {
+              "name": "Konrad Tomasiak",
+              "fisCompetitorId": 270597,
+              "bib": "26"
+            },
+            {
+              "name": "Tymoteusz Amilkiewicz",
+              "fisCompetitorId": 220865,
+              "bib": "3"
+            },
+            {
+              "name": "Jan Habdas",
+              "fisCompetitorId": 203984,
+              "bib": "1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

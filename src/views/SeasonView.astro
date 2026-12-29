@@ -1,0 +1,79 @@
+---
+import EventCard from '../components/EventCard.astro';
+import PlacesMap from '../components/PlacesMap.astro';
+import { hillOfEvent } from '../lib/hills';
+import { eventPath } from '../lib/paths';
+import { getEventRange } from '../lib/schedule';
+import Icon from '../components/Icon.astro';
+import { dict } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+import { calendarPath, seasonPath } from '../lib/paths';
+import type { Season } from '../lib/schema';
+import { sortEvents } from '../lib/schedule';
+import { formatSeasonLabel, getSeasons } from '../lib/seasons';
+
+interface Props {
+  season: Season;
+}
+
+const { season } = Astro.props;
+const { cup } = season;
+const seasons = getSeasons(cup);
+const heading = dict.scheduleTitle(formatSeasonLabel(season.id));
+// The cups share the seasons, so the page title names the other cup.
+const title = cup === 'world-cup' ? heading : `${heading} - ${dict.cups[cup]}`;
+// Venues without hill data (no coordinates) are left off the map.
+const points = sortEvents(season).flatMap((event) => {
+  const hill = hillOfEvent(event);
+  const range = getEventRange(event);
+
+  return hill && hill.lat !== null && hill.lon !== null
+    ? [
+        {
+          label: event.city,
+          note:
+            range.start === range.end
+              ? range.start
+              : `${range.start} - ${range.end}`,
+          lat: hill.lat,
+          lon: hill.lon,
+          href: eventPath(season.id, event.slug, cup),
+        },
+      ]
+    : [];
+});
+---
+
+<Layout title={title} route={{ name: 'season', seasonId: season.id, cup }}>
+  <section class="section" aria-labelledby="schedule-title">
+    <div class="section__header">
+      <h2 class="section__title section__title--page" id="schedule-title">
+        {heading}
+      </h2>
+      <a class="button" href={calendarPath(season.id, cup)}>
+        <Icon name="calendar-plus" />
+        {dict.addToCalendar}
+      </a>
+    </div>
+    <p class="lead">{dict.scheduleLeads[cup]}</p>
+    {seasons.length > 1 && (
+      <nav class="season-switch" aria-label={dict.season}>
+        {seasons.map((item) => (
+          <a
+            class="season-switch__link"
+            href={seasonPath(item.id, cup)}
+            aria-current={item.id === season.id ? 'page' : undefined}
+          >
+            {formatSeasonLabel(item.id)}
+          </a>
+        ))}
+      </nav>
+    )}
+    <PlacesMap points={points} label={dict.eventsMap} />
+    <ul class="event-list">
+      {sortEvents(season).map((event) => (
+        <EventCard season={season} event={event} />
+      ))}
+    </ul>
+  </section>
+</Layout>

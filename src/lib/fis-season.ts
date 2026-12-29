@@ -3,9 +3,12 @@
 // this module directly under Node, outside of the Astro build.
 import { splitName } from './fis-standings.ts';
 import { decodeEntities, htmlToText, stripComments } from './html-text.ts';
+import { getNationCountryCode } from './links.ts';
 
 export interface Race {
   fisRaceId: number;
+  /** Race number FIS shows as "Codex"; repeats every season. */
+  fisCodex?: string;
   date: string;
   time: string | null;
   timeZone: string;
@@ -23,6 +26,7 @@ export function slugify(city: string): string {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
+    .replace(/ł/g, 'l')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 }
@@ -32,8 +36,8 @@ export function splitRows(html: string): string[] {
   return html.split(/<(?:a|div)[^>]*class="table-row[^"]*"/).slice(1);
 }
 
-/** Men's and mixed World Cup races of an event page (no qualifications, no women). */
-export function parseRaces(html: string): Race[] {
+/** Men's and mixed races of one cup on an event page (no qualifications, no women). */
+export function parseRaces(html: string, category = 'WC'): Race[] {
   return splitRows(html).flatMap((row) => {
     const id = /raceid=(\d+)/.exec(row)?.[1];
     const when =
@@ -41,17 +45,21 @@ export function parseRaces(html: string): Race[] {
         row,
       );
     const text = htmlToText(row);
-    const kind = /\d{4} (.+?) (WC|QUA) ([AMW])\b/.exec(text);
+    const kind = /\d{4} (.+?) ([A-Z]{2,5}) ([AMW])\b/.exec(text);
 
-    if (!id || !when || !kind || kind[2] !== 'WC' || kind[3] === 'W') {
+    if (!id || !when || !kind || kind[2] !== category || kind[3] === 'W') {
       return [];
     }
 
+    const number = /\b(\d{4}) (?:review )?[A-Z]/.exec(text)?.[1];
+    // Without a codex the year of the date stands before the description.
+    const codex = number === when[1]?.slice(0, 4) ? undefined : number;
     const words = (kind[1] ?? '').split(' ');
 
     return [
       {
         fisRaceId: Number(id),
+        ...(codex ? { fisCodex: codex } : {}),
         date: when[1] ?? '',
         time: when[2] || null,
         timeZone: when[3] ?? 'UTC',
@@ -116,4 +124,56 @@ export function parsePodium(html: string, team: boolean): PodiumPlace[] {
   });
 
   return places.filter((place) => place.rank <= 3).slice(0, 3);
+}
+
+/** Country code of a host nation; throws on a nation the flags do not know. */
+export function toCountryCode(nation: string): string {
+  const code = getNationCountryCode(nation);
+
+  // An unknown host would end up without a flag, so the import stops instead.
+  if (!code) {
+    throw new Error(
+      `Unknown host nation: ${nation}; add it to FIS_NATIONS in src/lib/links.ts`,
+    );
+  }
+  return code;
+}
+
+// FIS leaves the time zone of some older events empty; the host country
+// decides then (Russia hosted only in Nizhny Tagil, Canada only in Whistler).
+const ZONES: Record<string, string> = {
+  AT: 'Europe/Vienna',
+  CA: 'America/Vancouver',
+  CH: 'Europe/Zurich',
+  CN: 'Asia/Shanghai',
+  CZ: 'Europe/Prague',
+  DE: 'Europe/Berlin',
+  EE: 'Europe/Tallinn',
+  FI: 'Europe/Helsinki',
+  FR: 'Europe/Paris',
+  IT: 'Europe/Rome',
+  JP: 'Asia/Tokyo',
+  KR: 'Asia/Seoul',
+  KZ: 'Asia/Almaty',
+  NO: 'Europe/Oslo',
+  PL: 'Europe/Warsaw',
+  RO: 'Europe/Bucharest',
+  RU: 'Asia/Yekaterinburg',
+  SE: 'Europe/Stockholm',
+  SI: 'Europe/Ljubljana',
+  SK: 'Europe/Bratislava',
+  TR: 'Europe/Istanbul',
+  US: 'America/New_York',
+};
+
+export function toTimeZone(
+  fromFis: string | undefined,
+  countryCode: string,
+): string {
+  const zone = fromFis || ZONES[countryCode];
+
+  if (!zone) {
+    throw new Error(`No time zone for host country: ${countryCode}`);
+  }
+  return zone;
 }

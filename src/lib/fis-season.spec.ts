@@ -60,6 +60,21 @@ function race(description: string, mixed = false): Race {
 }
 
 describe('parseRaces', () => {
+  it('reads the races of another cup with their codex', () => {
+    const row = raceRow(
+      7,
+      '2027-01-09',
+      '16:00',
+      'Large Hill',
+      'COC M',
+    ).replace('10 Jan 2026', '09 Jan 16:00 0461');
+
+    expect(parseRaces(row)).toEqual([]);
+    expect(parseRaces(row, 'COC')).toMatchObject([
+      { fisRaceId: 7, fisCodex: '0461', time: '16:00' },
+    ]);
+  });
+
   it('reads men and mixed World Cup races and skips women and qualifications', () => {
     const html = [
       raceRow(101, '2026-01-10', '16:00', 'Large Hill HS137', 'WC M'),
@@ -119,6 +134,7 @@ describe('slugify', () => {
     expect(slugify('Planica / Ratece')).toBe('planica-ratece');
     expect(slugify('Lillehammer ')).toBe('lillehammer');
     expect(slugify('Râșnov')).toBe('rasnov');
+    expect(slugify('Wisła')).toBe('wisla');
   });
 });
 

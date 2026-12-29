@@ -75,6 +75,12 @@ describe('parseStandings', () => {
     ]);
   });
 
+  it('splits a name FIS wrote all in capitals', () => {
+    expect(
+      parseStandings(row(1, 'YAMAMOTO RYOTA', 'JPN', '24', '49')).rows,
+    ).toMatchObject([{ givenName: 'Ryota', familyName: 'Yamamoto' }]);
+  });
+
   it('reports the cup the page actually shows', () => {
     expect(parseStandings(html).cupCode).toBe('WC');
     expect(

@@ -1,8 +1,8 @@
 name: Refresh data
 
 # Every hour: FIS documents (start lists, results, media stats, programs), the
-# full results of finished competitions, the World Cup standings and the
-# Nations Cup. A change is committed to main and
+# full results of finished competitions, the standings of both cups, the
+# Continental Cup season and the Nations Cup. A change is committed to main and
 # the site is published again.
 on:
   schedule:
@@ -44,8 +44,11 @@ jobs:
       - run: npm run results
         continue-on-error: true
       - run: npm run standings
+      # Trouble with the Continental Cup must not hold back the World Cup.
+      - run: npm run continental
+        continue-on-error: true
       - run: npm run nations-cup
-      - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup src/data/results src/data/trainings
+      - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup src/data/results src/data/trainings src/data/continental
 
       - name: Commit and publish
         env:
