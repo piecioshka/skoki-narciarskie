@@ -36,6 +36,24 @@ export interface AthleteProfile {
   club: string | null;
 }
 
+// FIS prints these years, without a day, when it does not know the birth date.
+const PLACEHOLDER_YEARS = ['1900', '1970'];
+
+function toBirthDate(
+  year: string | undefined,
+  month: string | undefined,
+  day: string | undefined,
+): string | null {
+  if (!year) {
+    return null;
+  }
+  if (month && day) {
+    return `${year}-${month}-${day}`;
+  }
+
+  return PLACEHOLDER_YEARS.includes(year) ? null : year;
+}
+
 /** Reads the header of a FIS athlete biography: birth date and club. */
 export function parseProfile(html: string): AthleteProfile {
   const birth =
@@ -48,7 +66,7 @@ export function parseProfile(html: string): AthleteProfile {
   ).trim();
 
   return {
-    birthDate: year ? (day && month ? `${year}-${month}-${day}` : year) : null,
+    birthDate: toBirthDate(year, month, day),
     club: club || null,
   };
 }

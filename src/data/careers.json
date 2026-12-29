@@ -6,11 +6,25 @@
     "birthDate": "1980",
     "club": "Aga I. L."
   },
+  "36": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1977",
+    "club": "Kollenhopp"
+  },
   "445": {
     "wins": 36,
     "second": 44,
     "third": 28,
     "birthDate": "1977",
+    "club": "Lahden Hiihtoseura"
+  },
+  "447": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
     "club": "Lahden Hiihtoseura"
   },
   "639": {
@@ -20,6 +34,13 @@
     "birthDate": "1980",
     "club": "Alaska Jumping Club"
   },
+  "802": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978",
+    "club": "SC Einsiedeln"
+  },
   "973": {
     "wins": 23,
     "second": 31,
@@ -27,12 +48,44 @@
     "birthDate": "1981-06-25",
     "club": "SSC Toggenburg"
   },
+  "1034": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
+  "1059": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Isfjorden IL/Troenderhopp"
+  },
+  "1586": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
   "2106": {
     "wins": 1,
     "second": 0,
     "third": 0,
     "birthDate": "1979",
     "club": "SC Partenkirchen"
+  },
+  "2136": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "WSV Reit im Winkel"
+  },
+  "2374": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
   },
   "2377": {
     "wins": 7,
@@ -55,6 +108,13 @@
     "birthDate": "1982",
     "club": "Steinkjer Skiklubb"
   },
+  "3232": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SC Traunstein"
+  },
   "3439": {
     "wins": 0,
     "second": 0,
@@ -67,6 +127,13 @@
     "third": 0,
     "birthDate": "1986",
     "club": "SSK Menges"
+  },
+  "4969": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SD Dolomiti"
   },
   "5791": {
     "wins": 2,
@@ -82,12 +149,31 @@
     "birthDate": "1978",
     "club": "SC Oberstdorf"
   },
+  "6794": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Sollefteå Gif"
+  },
+  "6889": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "7055": {
     "wins": 2,
     "second": 2,
     "third": 4,
     "birthDate": "1976",
     "club": "Tormod SK. L."
+  },
+  "8030": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "SK Triglav"
   },
   "8315": {
     "wins": 1,
@@ -96,11 +182,28 @@
     "birthDate": "1978",
     "club": "Eldar IL/Kollenhopp"
   },
+  "8841": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "9333": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "SK Triglav"
+  },
   "9382": {
     "wins": 6,
     "second": 3,
     "third": 8,
     "birthDate": "1971"
+  },
+  "9469": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
   },
   "9834": {
     "wins": 0,
@@ -108,6 +211,17 @@
     "third": 1,
     "birthDate": "1983",
     "club": "SC Courchevel"
+  },
+  "9955": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "10028": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979"
   },
   "10064": {
     "wins": 2,
@@ -122,12 +236,69 @@
     "third": 1,
     "birthDate": "1982"
   },
+  "10257": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1974",
+    "club": "Bishkek"
+  },
+  "10696": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "11972": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SSK Menges"
+  },
+  "12092": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Alpina St. Moritz"
+  },
   "12274": {
     "wins": 2,
     "second": 2,
     "third": 4,
     "birthDate": "1983",
     "club": "SSK Sam Ihan"
+  },
+  "12650": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
+  "12926": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1972",
+    "club": "SK Winterberg"
+  },
+  "12999": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
+  },
+  "13241": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "13242": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Duluth Ski Club"
   },
   "13322": {
     "wins": 0,
@@ -157,12 +328,43 @@
     "birthDate": "1980",
     "club": "Oevre Surnadal I. L. / Troenderhopp"
   },
+  "13927": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "13928": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1978",
     "club": "Dukla Liberec"
+  },
+  "14084": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "Steamboat Springs Winter Sports Clu"
+  },
+  "14108": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "14109": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "WSV Andelsbuch"
+  },
+  "14507": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Argentière"
   },
   "14558": {
     "wins": 1,
@@ -171,6 +373,55 @@
     "birthDate": "1971",
     "club": "SC Schoenwald"
   },
+  "14764": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Autrans"
+  },
+  "14890": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "14964": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "14974": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
+  },
+  "14977": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
+  "15121": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "15170": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1981",
+    "club": "Vikersund IF"
+  },
+  "15306": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1980",
+    "club": "SV Innsbruck- Bergisel"
+  },
   "15499": {
     "wins": 0,
     "second": 2,
@@ -178,12 +429,32 @@
     "birthDate": "1977",
     "club": "SV Oberwiesenthal"
   },
+  "15647": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "IF Eiker/Kvikk"
+  },
   "15648": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1983",
     "club": "Konnerud IL"
+  },
+  "15931": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "16162": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Hurdal IL"
   },
   "16556": {
     "wins": 0,
@@ -205,12 +476,38 @@
     "third": 0,
     "birthDate": "1979"
   },
+  "17383": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985"
+  },
+  "17416": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
   "17750": {
     "wins": 2,
     "second": 2,
     "third": 5,
     "birthDate": "1979",
     "club": "Tromsoe Skiklubb"
+  },
+  "17763": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "LKS Dukla Banska Bystrica"
+  },
+  "18035": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1975",
+    "club": "Triglav Kranj"
   },
   "18137": {
     "wins": 0,
@@ -226,6 +523,27 @@
     "birthDate": "1974",
     "club": "Le Brassus"
   },
+  "18281": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SC Oberstdorf"
+  },
+  "18288": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "SC Luedenscheid"
+  },
+  "18408": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "I. F. Friska Viljor"
+  },
   "18651": {
     "wins": 0,
     "second": 0,
@@ -240,6 +558,19 @@
     "birthDate": "1975-04-27",
     "club": "Fit Ski"
   },
+  "18995": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1976",
+    "club": "Army"
+  },
+  "20677": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1973"
+  },
   "20810": {
     "wins": 20,
     "second": 25,
@@ -247,12 +578,33 @@
     "birthDate": "1972",
     "club": "SC Waldzell"
   },
+  "21110": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SSK Ilirija"
+  },
   "21723": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1978",
     "club": "WSV DJK Rastbuechl"
+  },
+  "22230": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Le Brassus"
+  },
+  "22693": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1972",
+    "club": "Nedre Sigdal I. L."
   },
   "22707": {
     "wins": 0,
@@ -288,6 +640,13 @@
     "birthDate": "1968",
     "club": "Snow Brand"
   },
+  "23826": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "SC Gstaad"
+  },
   "23833": {
     "wins": 0,
     "second": 0,
@@ -302,6 +661,18 @@
     "birthDate": "1981",
     "club": "Puijon Hiihtoseura"
   },
+  "24023": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "24202": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "WSV Steinbach"
+  },
   "24547": {
     "wins": 0,
     "second": 1,
@@ -309,12 +680,29 @@
     "birthDate": "1978",
     "club": "SC Villingen"
   },
+  "24661": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "24742": {
     "wins": 2,
     "second": 0,
     "third": 1,
     "birthDate": "1972",
     "club": "Nippon Kucho Service Ski Team"
+  },
+  "24767": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1985"
+  },
+  "24772": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
   },
   "25073": {
     "wins": 0,
@@ -330,6 +718,12 @@
     "birthDate": "1984",
     "club": "TJ Dukla Liberec"
   },
+  "25083": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1973"
+  },
   "25115": {
     "wins": 1,
     "second": 0,
@@ -344,6 +738,40 @@
     "birthDate": "1974",
     "club": "SC Mayrhofen"
   },
+  "25198": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "SC Saalfelden"
+  },
+  "25242": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1982"
+  },
+  "25279": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "New York Ski Ed Foundation"
+  },
+  "25310": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SC Bubenbach"
+  },
+  "25614": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Gjerstad IL"
+  },
   "25780": {
     "wins": 2,
     "second": 8,
@@ -351,12 +779,44 @@
     "birthDate": "1969",
     "club": "SC Woergl"
   },
+  "25785": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1975",
+    "club": "SCM Zella-Mehlis"
+  },
+  "25904": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1984",
+    "club": "Megmilk Snow Brand Ski Team"
+  },
+  "26123": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1981",
+    "club": "Ounasvaaran Hiihtoseura"
+  },
   "26418": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1979",
     "club": "Puijon Hiihtoseura"
+  },
+  "26483": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "26656": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
   },
   "26815": {
     "wins": 0,
@@ -379,6 +839,11 @@
     "birthDate": "1971",
     "club": "SC Schonach-Rohrhardsb."
   },
+  "27539": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "27594": {
     "wins": 6,
     "second": 7,
@@ -386,12 +851,32 @@
     "birthDate": "1978",
     "club": "Dukla Liberec"
   },
+  "27710": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1976"
+  },
+  "28049": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SK Jested Liberec"
+  },
   "28051": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1977",
     "club": "Dukla Liberec"
+  },
+  "28144": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Troenderhopp"
   },
   "28412": {
     "wins": 3,
@@ -420,6 +905,11 @@
     "third": 1,
     "birthDate": "1983",
     "club": "SV Achomitz"
+  },
+  "29022": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
   },
   "29034": {
     "wins": 0,
@@ -462,12 +952,24 @@
     "birthDate": "1972-06-06",
     "club": "Tsuchiya Home Ski Team"
   },
+  "29632": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979"
+  },
   "29975": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1984",
     "club": "Kouvolan Hiihtoseura"
+  },
+  "30161": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1969"
   },
   "30417": {
     "wins": 1,
@@ -476,12 +978,36 @@
     "birthDate": "1983",
     "club": "High1 Resort"
   },
+  "30520": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1976"
+  },
+  "30732": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1980",
+    "club": "Tsuchiya Home"
+  },
   "30815": {
     "wins": 1,
     "second": 1,
     "third": 1,
     "birthDate": "1976",
     "club": "Lahden Hiihtoseura"
+  },
+  "30853": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "30881": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
   },
   "31292": {
     "wins": 0,
@@ -495,6 +1021,44 @@
     "third": 11,
     "birthDate": "1982",
     "club": "SV Villach-Kaernten"
+  },
+  "31349": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SSK Mislinja"
+  },
+  "31494": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "31920": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978",
+    "club": "SC Logos"
+  },
+  "32050": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979"
+  },
+  "32137": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978"
+  },
+  "32223": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978"
   },
   "32297": {
     "wins": 7,
@@ -510,12 +1074,31 @@
     "birthDate": "1975",
     "club": "LKS Klimczok Bystra"
   },
+  "32629": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "SC Oberstdorf"
+  },
+  "32704": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "32824": {
     "wins": 5,
     "second": 4,
     "third": 6,
     "birthDate": "1979",
     "club": "SC Einsiedeln"
+  },
+  "33573": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Jyvaeskylaen Hiihtoseura"
   },
   "33773": {
     "wins": 0,
@@ -559,6 +1142,13 @@
     "birthDate": "1976",
     "club": "Orkdal IL / Troenderhopp"
   },
+  "35646": {
+    "wins": 8,
+    "second": 4,
+    "third": 2,
+    "birthDate": "1983",
+    "club": "IL Moingen"
+  },
   "35716": {
     "wins": 1,
     "second": 0,
@@ -573,12 +1163,44 @@
     "birthDate": "1980",
     "club": "WSC Bad Mitterndorf-Steiermark"
   },
+  "36166": {
+    "wins": 1,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1980",
+    "club": "Oberwiesenthaler SV"
+  },
+  "36259": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "Lena"
+  },
+  "36506": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1974"
+  },
+  "37170": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "37284": {
     "wins": 39,
     "second": 27,
     "third": 26,
     "birthDate": "1977",
     "club": "KS Wisla, Ustronianka"
+  },
+  "37547": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Les Rousses"
   },
   "38374": {
     "wins": 3,
@@ -608,6 +1230,12 @@
     "birthDate": "1981",
     "club": "SSK Ilirija"
   },
+  "39434": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1974"
+  },
   "39826": {
     "wins": 0,
     "second": 0,
@@ -620,6 +1248,25 @@
     "second": 2,
     "third": 0,
     "birthDate": "1979"
+  },
+  "39912": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "39928": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1977",
+    "club": "Selbu IL / Troenderhopp"
+  },
+  "40134": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Puijon Hiihtoseura"
   },
   "40690": {
     "wins": 1,
@@ -635,12 +1282,50 @@
     "birthDate": "1980",
     "club": "Einsiedeln"
   },
+  "40885": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1976"
+  },
+  "40973": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1976"
+  },
+  "41466": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "41599": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Les Diablerets"
+  },
   "42169": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1978",
     "club": "Holmens I. F., Trönderhopp"
+  },
+  "42440": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1975"
+  },
+  "42510": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "Asker Skiclub"
   },
   "42577": {
     "wins": 1,
@@ -649,12 +1334,30 @@
     "birthDate": "1984",
     "club": "SV Innsbruck-Bergisel"
   },
+  "42628": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979"
+  },
   "42683": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1980",
     "club": "Team Mycal"
+  },
+  "42688": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1975"
+  },
+  "43176": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
   },
   "43223": {
     "wins": 0,
@@ -670,11 +1373,70 @@
     "birthDate": "1975",
     "club": "KL SkiJumping Team"
   },
+  "43499": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "43507": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
+  },
+  "43657": {
+    "wins": 0,
+    "second": 3,
+    "third": 1,
+    "birthDate": "1968",
+    "club": "Snowbrand"
+  },
+  "43664": {
+    "wins": 0,
+    "second": 2,
+    "third": 2,
+    "birthDate": "1976",
+    "club": "Maruzen Syokuhin Kogyo"
+  },
+  "43715": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979"
+  },
+  "43876": {
+    "wins": 3,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1981",
+    "club": "SK Triglav Kranj"
+  },
+  "43985": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1972",
+    "club": "Descente"
+  },
+  "44200": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "44238": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "44419": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "44772": {
     "wins": 5,
     "second": 9,
     "third": 9,
-    "birthDate": "1970",
     "club": "Megmilk Snow Brand Ski Team"
   },
   "44806": {
@@ -684,6 +1446,19 @@
     "birthDate": "1977",
     "club": "Snow Brand Ski Team"
   },
+  "45363": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "LKS Dukla Banska Bystrica"
+  },
+  "45537": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978"
+  },
   "45597": {
     "wins": 0,
     "second": 3,
@@ -691,12 +1466,56 @@
     "birthDate": "1974",
     "club": "Afsk"
   },
+  "45785": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Lahden Hiihtoseura"
+  },
+  "46243": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "46619": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
+  "46941": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "47016": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "47271": {
     "wins": 15,
     "second": 10,
     "third": 7,
     "birthDate": "1979",
     "club": "SK Triglav Kranj"
+  },
+  "47272": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1981",
+    "club": "SSK Menges"
+  },
+  "47359": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "WSV Oberaudorf"
   },
   "47446": {
     "wins": 6,
@@ -726,6 +1545,32 @@
     "birthDate": "1983",
     "club": "TS Wisla Zakopane"
   },
+  "48360": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "SSK Ilirija"
+  },
+  "48361": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "48556": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1975"
+  },
+  "49202": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "SKP Strbske Pleso"
+  },
   "49572": {
     "wins": 1,
     "second": 2,
@@ -738,12 +1583,26 @@
     "second": 0,
     "third": 0
   },
+  "51037": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "SK Triglav"
+  },
   "51194": {
     "wins": 5,
     "second": 2,
     "third": 2,
     "birthDate": "1983",
     "club": "WSV Oberhof 05"
+  },
+  "51407": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978",
+    "club": "SSK Mislinja"
   },
   "51865": {
     "wins": 8,
@@ -759,11 +1618,29 @@
     "birthDate": "1984",
     "club": "Puijon Hiihtoseura"
   },
+  "52956": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "club": "Ottestad IL"
+  },
+  "53026": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1975"
+  },
+  "53059": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1977",
+    "club": "Tokyo Biso Kogyo"
+  },
   "53078": {
     "wins": 2,
     "second": 4,
     "third": 10,
-    "birthDate": "1970",
     "club": "Snow Brand"
   },
   "53110": {
@@ -780,12 +1657,25 @@
     "birthDate": "1976",
     "club": "Snow Brand Ski Team"
   },
+  "53149": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1983"
+  },
   "53229": {
     "wins": 2,
     "second": 3,
     "third": 0,
     "birthDate": "1981",
     "club": "Puijon Hiihtoseura"
+  },
+  "53455": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978",
+    "club": "Oestre Toten Skilag"
   },
   "53537": {
     "wins": 0,
@@ -794,6 +1684,32 @@
     "birthDate": "1980",
     "club": "St. Gervais Mt. Blanc"
   },
+  "53829": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1975",
+    "club": "NTT Hokkaido"
+  },
+  "54053": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "54070": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "54489": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "LKS Dukla Banska Bystrica"
+  },
   "54682": {
     "wins": 28,
     "second": 14,
@@ -801,12 +1717,25 @@
     "birthDate": "1978",
     "club": "SC Furtwangen"
   },
+  "54703": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
+  },
   "54724": {
     "wins": 6,
     "second": 9,
     "third": 14,
     "birthDate": "1984",
     "club": "SC Egg"
+  },
+  "55116": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Steamboat Springs Winter Sport Club"
   },
   "55170": {
     "wins": 2,
@@ -822,11 +1751,65 @@
     "birthDate": "1981",
     "club": "Dukla Liberec"
   },
+  "56071": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978"
+  },
+  "56100": {
+    "wins": 2,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "Tokyo Biso Kogyo"
+  },
   "57041": {
     "wins": 3,
     "second": 0,
     "third": 1,
     "birthDate": "1976",
+    "club": "WKS Zakopane"
+  },
+  "57105": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "57156": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1977",
+    "club": "Lillehammerhopp"
+  },
+  "57168": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1977",
+    "club": "Raufoss IL"
+  },
+  "57364": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Nordre Trysil"
+  },
+  "57365": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Nordre Trysil"
+  },
+  "57395": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
     "club": "WKS Zakopane"
   },
   "57499": {
@@ -857,6 +1840,11 @@
     "birthDate": "1976",
     "club": "Einsiedeln"
   },
+  "58617": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
   "58668": {
     "wins": 0,
     "second": 1,
@@ -871,6 +1859,25 @@
     "birthDate": "1979",
     "club": "WSV Johanngeorgenstadt"
   },
+  "59402": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1978",
+    "club": "Dukla Liberec"
+  },
+  "59474": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978"
+  },
+  "59778": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
   "60191": {
     "wins": 0,
     "second": 0,
@@ -884,12 +1891,36 @@
     "third": 1,
     "birthDate": "1983"
   },
+  "60384": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1982",
+    "club": "Nippon Kucho Service Ski Team"
+  },
   "61496": {
     "wins": 17,
     "second": 21,
     "third": 20,
     "birthDate": "1984",
     "club": "Kitzbueheler Ski Club - KSC"
+  },
+  "62403": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1976"
+  },
+  "62476": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "62610": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1971"
   },
   "62934": {
     "wins": 0,
@@ -905,12 +1936,59 @@
     "birthDate": "1978",
     "club": "WSV DJK Rastbuechl"
   },
+  "62998": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Oestre Toten"
+  },
+  "63047": {
+    "wins": 0,
+    "second": 2,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Megmilk Snow Brand Ski Team"
+  },
+  "63131": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "LKS Dukla Banska Bystrica"
+  },
   "63164": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1983",
     "club": "SK Triglav Kranj"
+  },
+  "63281": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "63283": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Dukla Liberec"
+  },
+  "63288": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1975"
+  },
+  "63492": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Delft"
   },
   "63739": {
     "wins": 0,
@@ -919,6 +1997,25 @@
     "birthDate": "1979-12-26",
     "club": "GBU TSOVS Moskovskaya obl MBU SSHOR"
   },
+  "64494": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Einsiedeln"
+  },
+  "64583": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978"
+  },
+  "64749": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
   "64750": {
     "wins": 0,
     "second": 0,
@@ -926,12 +2023,45 @@
     "birthDate": "1981",
     "club": "SSK Ilirija"
   },
+  "64894": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "SK Berchtesgaden"
+  },
+  "65214": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Vinstra IL"
+  },
+  "65391": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
   "65420": {
     "wins": 0,
     "second": 2,
     "third": 0,
     "birthDate": "1982",
     "club": "Megmilk Snow Brand Ski Team"
+  },
+  "65818": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
+  "65884": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Friska Viljor"
   },
   "66092": {
     "wins": 18,
@@ -946,6 +2076,24 @@
     "third": 2,
     "birthDate": "1982",
     "club": "Nagano City Ski Club"
+  },
+  "67404": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "67406": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "67409": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1969",
+    "club": "NTT Hokkaido"
   },
   "67471": {
     "wins": 4,
@@ -968,12 +2116,26 @@
     "birthDate": "1978",
     "club": "Tsuchiya Home Ski Team"
   },
+  "68119": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1979",
+    "club": "LKS Dukla Banska Bystrica"
+  },
   "68209": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1984",
     "club": "Shvsm Dinamo"
+  },
+  "68358": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "SSK Velenje"
   },
   "68416": {
     "wins": 1,
@@ -982,12 +2144,37 @@
     "birthDate": "1979",
     "club": "SD Dolomiti"
   },
+  "68564": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "68605": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "Dinamo"
+  },
+  "68735": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1985"
+  },
   "68743": {
     "wins": 12,
     "second": 13,
     "third": 11,
     "birthDate": "1984",
     "club": "SV Innsbruck-Bergisel-Tirol"
+  },
+  "68744": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1986",
+    "club": "SC Kehlegg"
   },
   "68745": {
     "wins": 23,
@@ -1003,12 +2190,65 @@
     "birthDate": "1986",
     "club": "SV Innsbruck-Bergisel"
   },
+  "68747": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1985",
+    "club": "SV Innsbruck-Bergisel"
+  },
+  "68752": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "68757": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1985",
+    "club": "SV Innsbruck-Bergisel"
+  },
+  "68759": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986"
+  },
+  "68761": {
+    "wins": 1,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1986"
+  },
+  "69276": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "La Rosière"
+  },
   "69278": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1984",
     "club": "Le Bonhomme"
+  },
+  "70431": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "LKS Dukla Banska Bystrica"
+  },
+  "70434": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "LKS Dukla Banska Bystrica"
   },
   "70447": {
     "wins": 0,
@@ -1031,6 +2271,40 @@
     "birthDate": "1985",
     "club": "IF Friska Viljor"
   },
+  "70451": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "IF Friska Viljor"
+  },
+  "70454": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "IF Friska Viljor"
+  },
+  "71834": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "71836": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Sci Cai Monte Lussari"
+  },
+  "71837": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "G.S. Fiamme Gialle"
+  },
   "71838": {
     "wins": 0,
     "second": 0,
@@ -1051,12 +2325,66 @@
     "third": 0,
     "birthDate": "1975"
   },
+  "72558": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "SV Messstetten"
+  },
+  "72562": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "WSV Oberhof"
+  },
   "72563": {
     "wins": 22,
     "second": 15,
     "third": 16,
     "birthDate": "1988",
     "club": "WSV DJK Rastbuechl"
+  },
+  "72565": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "72572": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "ST Schonach-Rohrhardsberg"
+  },
+  "72573": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "SCM Zella-Mehlis"
+  },
+  "72576": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "WSV Ober-Unterschoenau"
+  },
+  "72577": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "72580": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "WSV Oberhof"
   },
   "72581": {
     "wins": 2,
@@ -1071,6 +2399,13 @@
     "third": 1,
     "birthDate": "1988",
     "club": "SC Hinterzarten"
+  },
+  "72630": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "Hinwil"
   },
   "72632": {
     "wins": 0,
@@ -1100,12 +2435,90 @@
     "birthDate": "1985",
     "club": "Dukla Frenstat"
   },
+  "73164": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985"
+  },
   "73166": {
     "wins": 4,
     "second": 6,
     "third": 7,
     "birthDate": "1985",
     "club": "Megmilk Snow Brand Ski Team"
+  },
+  "73167": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985"
+  },
+  "73169": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987"
+  },
+  "73170": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "MEGMILK SNOW BRAND"
+  },
+  "73172": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "73173": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "73176": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Kamori Kanko and Ihara"
+  },
+  "73179": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Winter Sports Club Yoichi"
+  },
+  "73206": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Seikosya Ski Club"
+  },
+  "73209": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "Tokyo Biso Group Ski Team"
+  },
+  "73219": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Yamagata Ski Jumping Club"
+  },
+  "73224": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
   },
   "73227": {
     "wins": 1,
@@ -1128,12 +2541,26 @@
     "birthDate": "1986",
     "club": "KS Eve-nement Zakopane"
   },
+  "73231": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "KS Start Krokiew Zakopane"
+  },
   "73232": {
     "wins": 2,
     "second": 7,
     "third": 14,
     "birthDate": "1987-01-16",
     "club": "WSS Wisla"
+  },
+  "73238": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "SK Triglav Kranj"
   },
   "73240": {
     "wins": 1,
@@ -1156,6 +2583,12 @@
     "birthDate": "1982",
     "club": "Verkhovina Ski School"
   },
+  "73257": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
   "73277": {
     "wins": 0,
     "second": 2,
@@ -1170,12 +2603,30 @@
     "birthDate": "1984",
     "club": "Tokyo Biso Group Ski Team"
   },
+  "73296": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
   "73330": {
     "wins": 2,
     "second": 0,
     "third": 1,
     "birthDate": "1976",
     "club": "Eins"
+  },
+  "73331": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
+  "73348": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
   },
   "73421": {
     "wins": 1,
@@ -1184,6 +2635,12 @@
     "birthDate": "1980",
     "club": "Tsuchiya Home Ski Team"
   },
+  "73451": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
+  },
   "73762": {
     "wins": 1,
     "second": 0,
@@ -1191,11 +2648,52 @@
     "birthDate": "1984",
     "club": "Puijon Hiihtoseura"
   },
+  "73763": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "Harjavallan Jymy"
+  },
   "73785": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1984"
+  },
+  "73786": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1982"
+  },
+  "73916": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Altius Nordic Ski Club"
+  },
+  "73917": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Altius Nordic Ski Club"
+  },
+  "73918": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1989",
+    "club": "Altius Nordic Ski Club"
+  },
+  "73919": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Altius Nordic Ski Club"
   },
   "73920": {
     "wins": 0,
@@ -1203,6 +2701,52 @@
     "third": 0,
     "birthDate": "1987",
     "club": "Altius Nordic Ski Club"
+  },
+  "73921": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Altius Nordic Ski Club"
+  },
+  "73922": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Altius Nordic Ski Club"
+  },
+  "73925": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "73926": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980"
+  },
+  "73928": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Altius Nordic Ski Club"
+  },
+  "74403": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "74404": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Ounasvaaran Hiihtoseura"
   },
   "74410": {
     "wins": 1,
@@ -1218,6 +2762,41 @@
     "birthDate": "1985",
     "club": "Ounasvaara Ski Club"
   },
+  "74413": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "National Sports Foundation"
+  },
+  "74415": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "LSK Lomnice nad Popelkou"
+  },
+  "74488": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "CNSD EMHM - Chamonix"
+  },
+  "74490": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "Holmens IF"
+  },
+  "74757": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "National Sports Foundation"
+  },
   "75148": {
     "wins": 2,
     "second": 5,
@@ -1232,12 +2811,26 @@
     "birthDate": "1986",
     "club": "Almaty"
   },
+  "75176": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1985",
+    "club": "Ski Club VKO"
+  },
   "75179": {
     "wins": 2,
     "second": 1,
     "third": 2,
     "birthDate": "1985",
     "club": "Jardar IL"
+  },
+  "75180": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1984",
+    "club": "Eggedal IL"
   },
   "75190": {
     "wins": 1,
@@ -1246,12 +2839,55 @@
     "birthDate": "1984",
     "club": "Osvsm Magadan"
   },
+  "75192": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "SK Triglav Kranj"
+  },
   "75193": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1985",
     "club": "Speer Ebnat-Kappel"
+  },
+  "75251": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Minneapolis Ski Club"
+  },
+  "75252": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "75253": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "75254": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985"
+  },
+  "75255": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "75427": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Park City Ski and Snowboard"
   },
   "75428": {
     "wins": 2,
@@ -1260,12 +2896,78 @@
     "birthDate": "1989",
     "club": "Park City Ski and Snowboard"
   },
+  "75429": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "75430": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "75431": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984"
+  },
+  "75432": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "National Sports Foundation"
+  },
+  "75433": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1974"
+  },
+  "75434": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "Womens Ski Jumping USA"
+  },
+  "75435": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Troenderhopp"
+  },
+  "75436": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1980",
+    "club": "SSK Ljubno"
+  },
   "75506": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1982",
     "club": "Villach and Netherlands Ski Fed."
+  },
+  "75536": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985-10-14",
+    "club": "St. Paul Ski Club"
+  },
+  "75538": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Minneapolis SKI Club"
   },
   "75708": {
     "wins": 2,
@@ -1288,12 +2990,73 @@
     "birthDate": "1989",
     "club": "SD Dolomiti"
   },
+  "75838": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "SSK Alpina Ziri"
+  },
+  "75988": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "G.S. Fiemme Gialle"
+  },
+  "77002": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1977"
+  },
+  "77028": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Hernes IL"
+  },
+  "77051": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Byaasen IL"
+  },
+  "77121": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "Gjerstad IL"
+  },
+  "78448": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "SK Triglav Kranj"
+  },
   "78558": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1983",
     "club": "Murmansk"
+  },
+  "78725": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985"
+  },
+  "78727": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "TJ Frenstat"
   },
   "78803": {
     "wins": 1,
@@ -1302,12 +3065,73 @@
     "birthDate": "1991",
     "club": "Altius Nordic Ski Club"
   },
+  "78807": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Altius Nordic Ski Club"
+  },
+  "79113": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Orkdal IL"
+  },
+  "79114": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1986",
+    "club": "Vikersund IF"
+  },
+  "79930": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "SC Les Diablerets"
+  },
+  "80213": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "SV Innsbruck-Bergisel"
+  },
+  "80220": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1987"
+  },
   "80221": {
     "wins": 6,
     "second": 4,
     "third": 6,
     "birthDate": "1987",
     "club": "UVB Hinzenbach"
+  },
+  "80228": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1986"
+  },
+  "80229": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1988",
+    "club": "SC Arlberg"
+  },
+  "80230": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1989",
+    "club": "Kitzbueheler Ski Club - KSC"
   },
   "81301": {
     "wins": 0,
@@ -1322,6 +3146,13 @@
     "third": 1,
     "birthDate": "1988",
     "club": "CS CARABINIERI"
+  },
+  "82725": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "AZS AWF Katowice"
   },
   "82727": {
     "wins": 4,
@@ -1344,6 +3175,13 @@
     "birthDate": "1980",
     "club": "Almaty"
   },
+  "83051": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "New York Ski Education Foundation"
+  },
   "83056": {
     "wins": 1,
     "second": 1,
@@ -1351,12 +3189,52 @@
     "birthDate": "1989",
     "club": "Andover Outing Club"
   },
+  "83138": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Fortuna Pöhla"
+  },
+  "83141": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1988",
+    "club": "SZ Breitnau"
+  },
   "83149": {
     "wins": 0,
     "second": 2,
     "third": 2,
     "birthDate": "1987",
     "club": "SG Nickelhuette Aue"
+  },
+  "83153": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "SG Nickelhuette Aue"
+  },
+  "83326": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983"
+  },
+  "89897": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988"
+  },
+  "89952": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1988",
+    "club": "Nippon Kucho Service Ski Team"
   },
   "90236": {
     "wins": 1,
@@ -1371,12 +3249,46 @@
     "birthDate": "1986",
     "club": "Ready/Kollenhopp"
   },
+  "90595": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1975"
+  },
   "90663": {
     "wins": 10,
     "second": 10,
     "third": 8,
     "birthDate": "1985",
     "club": "Ringkollen Skiklubb"
+  },
+  "91409": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1986",
+    "club": "Hosle IL"
+  },
+  "91410": {
+    "wins": 3,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1986",
+    "club": "Asker Skiklubb"
+  },
+  "91411": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "Lahden Hiihtoseura"
+  },
+  "91412": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Les Rousses"
   },
   "91618": {
     "wins": 0,
@@ -1392,6 +3304,52 @@
     "birthDate": "1983",
     "club": "SKA Tysovets"
   },
+  "92105": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1978",
+    "club": "SV Mitteltal-Obertal"
+  },
+  "92106": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982"
+  },
+  "92107": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "National Sports Foundation"
+  },
+  "92108": {
+    "wins": 0,
+    "second": 0,
+    "third": 0
+  },
+  "92156": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Chamonix"
+  },
+  "92157": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Ulisbach"
+  },
+  "92161": {
+    "wins": 2,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1989",
+    "club": "SSK Costella Ilirija"
+  },
   "92162": {
     "wins": 2,
     "second": 3,
@@ -1406,6 +3364,13 @@
     "birthDate": "1983",
     "club": "SC Minsk"
   },
+  "92411": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Gjerstad IL"
+  },
   "92412": {
     "wins": 0,
     "second": 0,
@@ -1413,12 +3378,103 @@
     "birthDate": "1986",
     "club": "Asker Skiklubb"
   },
+  "92418": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Asker Skiklubb"
+  },
+  "92420": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "Spydeberg IL"
+  },
   "92486": {
     "wins": 2,
     "second": 2,
     "third": 1,
     "birthDate": "1990",
     "club": "Megmilk Snow Brand Ski Team"
+  },
+  "92734": {
+    "wins": 0,
+    "second": 2,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "SSD Stol Zirovnica"
+  },
+  "92737": {
+    "wins": 4,
+    "second": 5,
+    "third": 7,
+    "birthDate": "1989",
+    "club": "SK Zagorje"
+  },
+  "93859": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "KS Start Krokiew Zakopane"
+  },
+  "93860": {
+    "wins": 0,
+    "second": 2,
+    "third": 2,
+    "birthDate": "1988",
+    "club": "AZS ZAKOPANE"
+  },
+  "93861": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "KS Start Krokiew Zakopane"
+  },
+  "93863": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "KS Start Krokiew Zakopane"
+  },
+  "93889": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "SK Triglav Kranj"
+  },
+  "93929": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Novy Novgorod"
+  },
+  "93955": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981",
+    "club": "Jilin"
+  },
+  "93956": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1980",
+    "club": "Jilin"
+  },
+  "93957": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1983",
+    "club": "Jilin"
   },
   "94124": {
     "wins": 0,
@@ -1441,6 +3497,48 @@
     "birthDate": "1991",
     "club": "Alpina St. Moritz"
   },
+  "94253": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1993",
+    "club": "Altius Nordic Ski Club"
+  },
+  "94910": {
+    "wins": 6,
+    "second": 4,
+    "third": 5,
+    "birthDate": "1988",
+    "club": "SV Villach"
+  },
+  "95155": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Cska"
+  },
+  "96704": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1990",
+    "club": "S.S. Ravascletto"
+  },
+  "97463": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Skiclub Elva"
+  },
+  "97610": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "VSC Dukla B.Bystrica"
+  },
   "99965": {
     "wins": 0,
     "second": 1,
@@ -1454,6 +3552,13 @@
     "third": 2,
     "birthDate": "1990",
     "club": "SK Berchtesgaden"
+  },
+  "99967": {
+    "wins": 2,
+    "second": 2,
+    "third": 2,
+    "birthDate": "1989",
+    "club": "SC Partenkirchen"
   },
   "99968": {
     "wins": 0,
@@ -1483,6 +3588,19 @@
     "birthDate": "1990",
     "club": "SC Partenkirchen"
   },
+  "100198": {
+    "wins": 2,
+    "second": 3,
+    "third": 4,
+    "birthDate": "1990",
+    "club": "SSK Ilirija"
+  },
+  "100382": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1981"
+  },
   "100406": {
     "wins": 0,
     "second": 2,
@@ -1496,12 +3614,40 @@
     "third": 0,
     "club": "Nizhniy Novgorod"
   },
+  "101234": {
+    "wins": 0,
+    "second": 2,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "SSK Velenje"
+  },
+  "101324": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1987",
+    "club": "Sdushor CSP N. Novgorod"
+  },
   "101911": {
     "wins": 1,
     "second": 0,
     "third": 0,
     "birthDate": "1987",
     "club": "Puijon Hiihtoseura"
+  },
+  "102056": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "SK Triglav Kranj"
+  },
+  "102250": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1989",
+    "club": "SV Meßstetten"
   },
   "102251": {
     "wins": 0,
@@ -1544,12 +3690,61 @@
     "birthDate": "1989-07-09",
     "club": "LSK Lomnice nad Popelkou - TJ Dukla"
   },
+  "105244": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1989",
+    "club": "SG Nickelhuette Aue"
+  },
+  "105251": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "SG Nickelhuette Aue"
+  },
+  "105255": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "SV Biberau"
+  },
+  "106090": {
+    "wins": 2,
+    "second": 2,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Procter Academy"
+  },
+  "106253": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "SSK Ilirija"
+  },
   "106257": {
     "wins": 1,
     "second": 3,
     "third": 4,
     "birthDate": "1989",
     "club": "SSK Alpina Ziri"
+  },
+  "106371": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "WSV Eisenerz"
+  },
+  "106375": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1989",
+    "club": "UVB Hinzenbach"
   },
   "106376": {
     "wins": 4,
@@ -1572,12 +3767,40 @@
     "birthDate": "1990",
     "club": "SV Innsbruck-Bergisel-Tirol"
   },
+  "107972": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1992",
+    "club": "SC GALLIO"
+  },
+  "108006": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "SK Triglav Kranj"
+  },
+  "108009": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "SK Triglav Kranj"
+  },
   "108516": {
     "wins": 0,
     "second": 4,
     "third": 6,
     "birthDate": "1988",
     "club": "SSK Velenje"
+  },
+  "108519": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "NSK Trzic Trifix"
   },
   "108866": {
     "wins": 0,
@@ -1600,6 +3823,13 @@
     "birthDate": "1987",
     "club": "Asker Skiklubb"
   },
+  "108893": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1986",
+    "club": "Fossum IF Ski"
+  },
   "108894": {
     "wins": 4,
     "second": 2,
@@ -1614,12 +3844,54 @@
     "birthDate": "1988",
     "club": "Ullensaker Skiklubb"
   },
+  "108903": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1984",
+    "club": "Roykenhopp"
+  },
+  "109363": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1988",
+    "club": "Saint Paul SKI Club"
+  },
+  "109373": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Ufa"
+  },
   "109565": {
     "wins": 2,
     "second": 1,
     "third": 3,
     "birthDate": "1991",
     "club": "SK Zagorje"
+  },
+  "110527": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Almaty"
+  },
+  "110528": {
+    "wins": 0,
+    "second": 0,
+    "third": 3,
+    "birthDate": "1989",
+    "club": "IF Friska Viljor"
+  },
+  "110529": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Kouvolan Hiihtoseura"
   },
   "110540": {
     "wins": 1,
@@ -1634,6 +3906,41 @@
     "third": 0,
     "birthDate": "1989",
     "club": "Holmens IF"
+  },
+  "110908": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "Holmens IF"
+  },
+  "110912": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "IF Friska Viljor"
+  },
+  "110986": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1988",
+    "club": "SSK Costella Ilirija"
+  },
+  "110987": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "SC Menzenschwand"
+  },
+  "111025": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1981",
+    "club": "SC Buehler"
   },
   "111250": {
     "wins": 0,
@@ -1656,12 +3963,33 @@
     "birthDate": "1993-07-14",
     "club": "NSA"
   },
+  "112294": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Namsos Hopp"
+  },
   "112295": {
     "wins": 1,
     "second": 4,
     "third": 3,
     "birthDate": "1988",
     "club": "Sprova IL"
+  },
+  "112296": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Eidsvold Vaerk Skiklubb"
+  },
+  "112559": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "Skiclub Elva"
   },
   "112735": {
     "wins": 1,
@@ -1691,6 +4019,13 @@
     "birthDate": "1990",
     "club": "Courchevel"
   },
+  "112978": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Courchevel"
+  },
   "113115": {
     "wins": 0,
     "second": 3,
@@ -1698,11 +4033,46 @@
     "birthDate": "1985",
     "club": "Steinkjer Skiklubb"
   },
+  "113128": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991-12-02",
+    "club": "GROWTH Sapporo Ski Club"
+  },
   "115912": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1988"
+  },
+  "115922": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1982",
+    "club": "National Sports Foundation"
+  },
+  "116086": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Einsiedeln"
+  },
+  "116191": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Nomme Sportclub,  Lahden Hiihtoseur"
+  },
+  "117097": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1990",
+    "club": "Megmilk Snow Brand Ski Team"
   },
   "117102": {
     "wins": 1,
@@ -1724,6 +4094,13 @@
     "third": 2,
     "birthDate": "1992",
     "club": "SC Willingen"
+  },
+  "117451": {
+    "wins": 1,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1992",
+    "club": "SC Degenfeld"
   },
   "117461": {
     "wins": 2,
@@ -1753,6 +4130,20 @@
     "birthDate": "1988",
     "club": "Kolbu KK"
   },
+  "118062": {
+    "wins": 2,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1988",
+    "club": "Tromsoe Skiklubb"
+  },
+  "118112": {
+    "wins": 3,
+    "second": 2,
+    "third": 2,
+    "birthDate": "1990",
+    "club": "AZS Zakopane"
+  },
   "118113": {
     "wins": 2,
     "second": 1,
@@ -1774,12 +4165,40 @@
     "birthDate": "1991",
     "club": "AZS Zakopane"
   },
+  "119718": {
+    "wins": 2,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1988",
+    "club": "SSK Ljubno BTC"
+  },
+  "120072": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Le Grand Bornand"
+  },
+  "120374": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1990",
+    "club": "G.S. FIAMME ORO MOENA"
+  },
   "120379": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1994",
     "club": "TS Wisla Zakopane"
+  },
+  "120404": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "New York Ski Ed Foundation"
   },
   "120495": {
     "wins": 0,
@@ -1788,12 +4207,82 @@
     "birthDate": "1992",
     "club": "New York Ski Ed Foundation"
   },
+  "121172": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Hede IK"
+  },
+  "121293": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Vorokhta Ski School"
+  },
+  "121297": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Tormod Skilag"
+  },
+  "121298": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Baekkelaget Skiklubb"
+  },
+  "121405": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Puijon Hiihtoseura"
+  },
   "121678": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1991",
     "club": "Ounasvaaran Hiihtoseura"
+  },
+  "121679": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Lahden Hiihtoseura"
+  },
+  "121681": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1985",
+    "club": "Lahden Hiihtoseura"
+  },
+  "121684": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1989",
+    "club": "Ounasvaaran Hiihtoseura"
+  },
+  "122018": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Kremenets Ski School"
+  },
+  "122690": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1990",
+    "club": "Eidsvold Vaerks Skiklubb"
   },
   "122992": {
     "wins": 1,
@@ -1816,12 +4305,26 @@
     "birthDate": "1984",
     "club": "SC Wiesensteig"
   },
+  "123198": {
+    "wins": 0,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1990",
+    "club": "SSK Costella Ilirija"
+  },
   "123469": {
     "wins": 0,
     "second": 1,
     "third": 1,
     "birthDate": "1992",
     "club": "Asker Skiklubb"
+  },
+  "123599": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "St. Petersburg"
   },
   "123925": {
     "wins": 1,
@@ -1837,12 +4340,26 @@
     "birthDate": "1991-02-27",
     "club": "Horw"
   },
+  "124156": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1992",
+    "club": "SC Bischofshofen"
+  },
   "124157": {
     "wins": 2,
     "second": 0,
     "third": 1,
     "birthDate": "1992",
     "club": "Nordic Team Absam"
+  },
+  "124158": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "SV Innsbruck-Bergisel-Tirol"
   },
   "124280": {
     "wins": 1,
@@ -1851,12 +4368,33 @@
     "birthDate": "1991",
     "club": "ESV Muerzzuschlag"
   },
+  "124307": {
+    "wins": 1,
+    "second": 3,
+    "third": 4,
+    "birthDate": "1988",
+    "club": "NSK Trzic Trifix"
+  },
+  "124590": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1990",
+    "club": "WSV Eisenerz"
+  },
   "126003": {
     "wins": 1,
     "second": 0,
     "third": 0,
     "birthDate": "1991-06-11",
     "club": "Wynn."
+  },
+  "128110": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "Moskva Shvsm"
   },
   "128111": {
     "wins": 0,
@@ -1865,12 +4403,33 @@
     "birthDate": "1991-10-28",
     "club": "SDUSHOR 33 MOSKOVSKAYA OBLAST - RES"
   },
+  "128113": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Perm, Center for Sports Traini"
+  },
+  "128210": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "National Team"
+  },
   "128224": {
     "wins": 1,
     "second": 1,
     "third": 2,
     "birthDate": "1990",
     "club": "SK Triglav Kranj"
+  },
+  "128230": {
+    "wins": 3,
+    "second": 2,
+    "third": 6,
+    "birthDate": "1989",
+    "club": "SK Winterberg"
   },
   "128280": {
     "wins": 0,
@@ -1892,6 +4451,20 @@
     "third": 45,
     "birthDate": "1993-05-13",
     "club": "SV Schwarzach-Salzburg"
+  },
+  "128296": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1993",
+    "club": "SC Oberstdorf"
+  },
+  "128331": {
+    "wins": 0,
+    "second": 3,
+    "third": 1,
+    "birthDate": "1996",
+    "club": "AZS ZAKOPANE"
   },
   "128402": {
     "wins": 3,
@@ -1928,12 +4501,47 @@
     "birthDate": "1990",
     "club": "Kitano Construction Corp.Ski Team"
   },
+  "128457": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1990-04-20",
+    "club": "FLEX"
+  },
   "128458": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1991",
     "club": "Tokyo Biso Group Ski Team"
+  },
+  "128459": {
+    "wins": 0,
+    "second": 3,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "GARDEN SUZUKI"
+  },
+  "128558": {
+    "wins": 1,
+    "second": 2,
+    "third": 2,
+    "birthDate": "1993",
+    "club": "LKS Klimczok Bystra"
+  },
+  "128559": {
+    "wins": 0,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1992",
+    "club": "WSS Wisla"
+  },
+  "128561": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "UKS SOLTYSIANIE STARE BYSTRE"
   },
   "128618": {
     "wins": 8,
@@ -1963,6 +4571,34 @@
     "birthDate": "1990",
     "club": "Soere Aal IL"
   },
+  "128839": {
+    "wins": 0,
+    "second": 1,
+    "third": 4,
+    "birthDate": "1992",
+    "club": "Grabserberg"
+  },
+  "129421": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Almaty Skiclub"
+  },
+  "130632": {
+    "wins": 0,
+    "second": 2,
+    "third": 1,
+    "birthDate": "1991",
+    "club": "SSK Sam Ihan"
+  },
+  "130644": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1992",
+    "club": "NSK Trzic Trifix"
+  },
   "130646": {
     "wins": 1,
     "second": 0,
@@ -1984,12 +4620,33 @@
     "birthDate": "1993-08-09",
     "club": "ShVSM of Ivano-Frankivsk"
   },
+  "131882": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "CS Dinamo Buc- Centrul Sportiv Bv"
+  },
+  "131883": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1993",
+    "club": "CSU Brasov"
+  },
   "131935": {
     "wins": 1,
     "second": 0,
     "third": 0,
     "birthDate": "1992",
     "club": "SK Triglav Kranj"
+  },
+  "132086": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "TJ Frenstad p.R."
   },
   "132096": {
     "wins": 11,
@@ -2012,12 +4669,47 @@
     "birthDate": "1985",
     "club": "Lieksan Hiihtoseura"
   },
+  "133939": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Byaasen IL"
+  },
   "134127": {
     "wins": 0,
     "second": 0,
     "third": 2,
     "birthDate": "1993",
     "club": "Bois D'amont"
+  },
+  "134452": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Xonrupt"
+  },
+  "134485": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Am Bachtel Wald"
+  },
+  "134705": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1991",
+    "club": "Nove Mesto na Morave"
+  },
+  "134707": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "AZS ZAKOPANE"
   },
   "134802": {
     "wins": 1,
@@ -2047,12 +4739,101 @@
     "birthDate": "1989-11-19",
     "club": "Sdushor CSP N. Novgorod"
   },
+  "135817": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "Sdushor CSP  N.Novgorod-Krasnoyarsk"
+  },
+  "136139": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "Kremenets Ski School"
+  },
+  "136168": {
+    "wins": 0,
+    "second": 2,
+    "third": 1,
+    "birthDate": "1994",
+    "club": "GRUPPO SCIATORI FIAMME GIALLE"
+  },
+  "136172": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "G.S. FIAMME ORO MOENA"
+  },
+  "136242": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1994-04-16"
+  },
+  "136243": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987"
+  },
+  "136812": {
+    "wins": 1,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1994",
+    "club": "Kuusamon Era-Veikot"
+  },
   "136813": {
     "wins": 2,
     "second": 1,
     "third": 0,
     "birthDate": "1994-12-28",
     "club": "Kainuun Hiihtoseura"
+  },
+  "136845": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Altius Nordic ski Club"
+  },
+  "136847": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Altius Nordic Ski Club"
+  },
+  "138181": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1993",
+    "club": "SK Zagorje"
+  },
+  "138197": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "SSK Logatec"
+  },
+  "138312": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1994",
+    "club": "SC Steinbach- Hallenberg"
+  },
+  "138385": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1993",
+    "club": "Sz Breitnau"
   },
   "138409": {
     "wins": 1,
@@ -2061,12 +4842,47 @@
     "birthDate": "1993",
     "club": "Ssk Ponikve"
   },
+  "138410": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1994",
+    "club": "SSK Velenje"
+  },
+  "138411": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Sk Triglav kranj"
+  },
+  "138412": {
+    "wins": 0,
+    "second": 5,
+    "third": 1,
+    "birthDate": "1993",
+    "club": "SSK Alpina Ziri"
+  },
   "138474": {
     "wins": 3,
     "second": 1,
     "third": 3,
     "birthDate": "1986",
     "club": "Grong IL"
+  },
+  "139045": {
+    "wins": 3,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Grabserberg"
+  },
+  "139121": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1993",
+    "club": "SC Auerbach"
   },
   "139237": {
     "wins": 1,
@@ -2082,6 +4898,13 @@
     "birthDate": "1993",
     "club": "SC Seekirchen-Salzburg"
   },
+  "139958": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Meiji University"
+  },
   "139964": {
     "wins": 1,
     "second": 2,
@@ -2096,12 +4919,26 @@
     "birthDate": "1991",
     "club": "Hornindal IL"
   },
+  "140330": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Vikersund If"
+  },
   "140331": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1991",
     "club": "Baekkelagets SK"
+  },
+  "142644": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1989",
+    "club": "Byaasen IL"
   },
   "142646": {
     "wins": 0,
@@ -2117,6 +4954,26 @@
     "birthDate": "1987",
     "club": "Steinkjer Skiklubb"
   },
+  "143646": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Lahden Hiihtoseura"
+  },
+  "143834": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "National team"
+  },
+  "143883": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995"
+  },
   "143980": {
     "wins": 1,
     "second": 0,
@@ -2131,12 +4988,68 @@
     "birthDate": "1995",
     "club": "Einsiedeln"
   },
+  "144097": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1995",
+    "club": "Jyvaeskylan Hiihtoseura"
+  },
+  "144099": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1995-06-22",
+    "club": "Puijon Hiihtoseura"
+  },
+  "144564": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1991",
+    "club": "Perm, Center for Sports Trainig"
+  },
+  "144566": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1990",
+    "club": "Ski school SDUSSHOR Start SCT Perm"
+  },
   "144610": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1994-10-14",
     "club": "Moscow Region TSSP"
+  },
+  "144999": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Skl Nove mesto na morave"
+  },
+  "145300": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1995",
+    "club": "Wsv Schmiedefeld"
+  },
+  "145303": {
+    "wins": 1,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1995",
+    "club": "WSV 08 Lauscha"
+  },
+  "145524": {
+    "wins": 0,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1993",
+    "club": "Sc Ruhpolding"
   },
   "147015": {
     "wins": 0,
@@ -2159,12 +5072,26 @@
     "birthDate": "1996",
     "club": "HSV Absam-Bergisel-Tirol"
   },
+  "147022": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "TJ Dukla Frenstat pod Radhostem"
+  },
   "147499": {
     "wins": 6,
     "second": 4,
     "third": 5,
     "birthDate": "1994",
     "club": "SC Seekirchen-Salzburg"
+  },
+  "147546": {
+    "wins": 2,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Stranden IL"
   },
   "147547": {
     "wins": 8,
@@ -2187,12 +5114,33 @@
     "birthDate": "1994",
     "club": "Gstaad"
   },
+  "148064": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1994",
+    "club": "SG Klagenfurt-Kaernten"
+  },
+  "148099": {
+    "wins": 2,
+    "second": 2,
+    "third": 3,
+    "birthDate": "1995",
+    "club": "SC Degenfeld"
+  },
   "148842": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1991",
     "club": "Skiclub Telemark"
+  },
+  "149213": {
+    "wins": 1,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1995-07-09",
+    "club": "Tokyo Biso Group Ski Team"
   },
   "149215": {
     "wins": 2,
@@ -2201,12 +5149,45 @@
     "birthDate": "1995-06-19",
     "club": "Megmilk Snow Brand Ski Team"
   },
+  "149438": {
+    "wins": 0,
+    "second": 1,
+    "third": 3,
+    "birthDate": "1996",
+    "club": "WSS Wisla"
+  },
   "149455": {
     "wins": 1,
     "second": 0,
     "third": 0,
     "birthDate": "1995-05-15",
     "club": "LKS Klimczok Bystra"
+  },
+  "149499": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "HSV Absam-Bergisel"
+  },
+  "150863": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1988",
+    "club": "Bois d Amont"
+  },
+  "151261": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993"
+  },
+  "151262": {
+    "wins": 2,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997-07-16"
   },
   "151263": {
     "wins": 0,
@@ -2215,12 +5196,46 @@
     "birthDate": "1997-09-28",
     "club": "Aras Edas Sports Club"
   },
+  "151265": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1997"
+  },
+  "152881": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987",
+    "club": "Moscow"
+  },
   "152956": {
     "wins": 0,
     "second": 1,
     "third": 1,
     "birthDate": "1993-08-29",
     "club": "Sdushor CSP N. Novgorod Dinamo"
+  },
+  "153114": {
+    "wins": 8,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "SC 1906 Oberstdorf"
+  },
+  "153243": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "Aurskog Finstadbru"
+  },
+  "153555": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1992",
+    "club": "Aurskog Finstadbru"
   },
   "153777": {
     "wins": 0,
@@ -2229,6 +5244,41 @@
     "birthDate": "1995-03-28",
     "club": "Vallee du Joux"
   },
+  "153811": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Kuusamon Era-Veikot"
+  },
+  "154090": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Lahden Hiihtoseura"
+  },
+  "154093": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Andsumae Skiclub"
+  },
+  "154501": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1992",
+    "club": "FUJIFILM BI AKITA Ski Club"
+  },
+  "154664": {
+    "wins": 0,
+    "second": 2,
+    "third": 1,
+    "birthDate": "1996",
+    "club": "WSC 07 Ruhla"
+  },
   "155620": {
     "wins": 37,
     "second": 24,
@@ -2236,12 +5286,40 @@
     "birthDate": "1996-11-08",
     "club": "TEAM ROY"
   },
+  "155636": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Nd Ratece - planica"
+  },
+  "155639": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Ssk Sam ihan"
+  },
   "155672": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1985",
     "club": "WSV Eisenerz-Steiermark"
+  },
+  "156213": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1996",
+    "club": "Altius Nordic Ski Club"
+  },
+  "156215": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Altius Nordic ski club"
   },
   "156281": {
     "wins": 2,
@@ -2264,6 +5342,27 @@
     "birthDate": "1995",
     "club": "SV Innsbruck-Bergisel-Tirol"
   },
+  "156918": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "LSK Lomnice nad Popelkou-Dukla"
+  },
+  "156931": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "SV Dornbirn-Vorarlberg"
+  },
+  "157212": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "SC Hinterzarten"
+  },
   "157213": {
     "wins": 0,
     "second": 1,
@@ -2278,6 +5377,20 @@
     "birthDate": "1996-09-19",
     "club": "Flying Laboratory SC"
   },
+  "161108": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992",
+    "club": "Lahden Hiihtoseura"
+  },
+  "161572": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Elva Skiclub"
+  },
   "161594": {
     "wins": 0,
     "second": 0,
@@ -2285,12 +5398,33 @@
     "birthDate": "1995",
     "club": "TJ Dukla Liberec"
   },
+  "162674": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Kuusamon Erae-Veikot"
+  },
+  "162677": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Lahden Hiihtoseura"
+  },
   "162711": {
     "wins": 11,
     "second": 21,
     "third": 11,
     "birthDate": "1996-04-20",
     "club": "Ssk Menges"
+  },
+  "164320": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995-01-27",
+    "club": "Daichi"
   },
   "164621": {
     "wins": 0,
@@ -2306,12 +5440,86 @@
     "birthDate": "1997-10-22",
     "club": "Sk Triglav kranj"
   },
+  "165074": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1999",
+    "club": "TS Wisla Zakopane"
+  },
+  "165235": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1987"
+  },
+  "165254": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Sdushor  CSP  N. Novgorod"
+  },
+  "165747": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1992"
+  },
+  "165847": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1998"
+  },
+  "165872": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1997",
+    "club": "SSK Ljubno BTC"
+  },
+  "165925": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "LKS Klimczok Bystra"
+  },
+  "165937": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Heming"
+  },
   "165938": {
     "wins": 1,
     "second": 3,
     "third": 3,
     "birthDate": "1996",
     "club": "Lensbygda"
+  },
+  "165939": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Nordbygda Loten"
+  },
+  "166045": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Einsiedeln"
+  },
+  "166419": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "TJ Trinec"
   },
   "166435": {
     "wins": 3,
@@ -2334,12 +5542,47 @@
     "birthDate": "1996",
     "club": "SV Baiersbronn"
   },
+  "166447": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1997",
+    "club": "SC Degenfeld"
+  },
+  "166472": {
+    "wins": 1,
+    "second": 2,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Koszegi Sport Egyesulet"
+  },
+  "166473": {
+    "wins": 1,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1997",
+    "club": "CS Dinamo Buc-Centrul Sportiv Bv"
+  },
+  "166865": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1996",
+    "club": "Tokyo Biso Kogyo Corporation"
+  },
   "167385": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1995",
     "club": "Park City Ski and Snowboard"
+  },
+  "167413": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Tolga IL"
   },
   "167417": {
     "wins": 1,
@@ -2348,6 +5591,34 @@
     "birthDate": "1993",
     "club": "Byaasen"
   },
+  "170864": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1994",
+    "club": "St. Paul Ski Club"
+  },
+  "171208": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Baekkelagets SK"
+  },
+  "171350": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1999-03-26",
+    "club": "CS OLIMPIC CETATE RASNOV"
+  },
+  "171440": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "ST Schonach-Rohrhardsberg"
+  },
   "171479": {
     "wins": 5,
     "second": 8,
@@ -2355,12 +5626,33 @@
     "birthDate": "1997",
     "club": "SSK ILIRIJA"
   },
+  "171539": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Saint Gervais"
+  },
   "172117": {
     "wins": 1,
     "second": 1,
     "third": 1,
     "birthDate": "1994-02-03",
     "club": "Moscow RHSH Stolica Start Perm"
+  },
+  "172302": {
+    "wins": 1,
+    "second": 2,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "SG Nickelhuette Aue"
+  },
+  "172303": {
+    "wins": 0,
+    "second": 1,
+    "third": 2,
+    "birthDate": "1997",
+    "club": "Sg Nickelhuette aue"
   },
   "173399": {
     "wins": 0,
@@ -2375,6 +5667,13 @@
     "third": 1,
     "birthDate": "1994-10-31",
     "club": "Saint-Petersburg  KOR1 Dinamo"
+  },
+  "174194": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Ski school SDUSSHOR Start SCT Kudym"
   },
   "174244": {
     "wins": 9,
@@ -2397,12 +5696,40 @@
     "birthDate": "1999-03-10",
     "club": "SC Oberstdorf"
   },
+  "174270": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Sv Innsbruck-bergisel"
+  },
+  "174278": {
+    "wins": 2,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1999",
+    "club": "KSG Klagenfurt-Kaernten"
+  },
   "174348": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1998",
     "club": "Nordic Team Absam-Tirol"
+  },
+  "174516": {
+    "wins": 7,
+    "second": 5,
+    "third": 5,
+    "birthDate": "1997-11-07",
+    "club": "TSU St. Veit-Salzburg"
+  },
+  "174534": {
+    "wins": 1,
+    "second": 3,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "U.S VENTRON"
   },
   "174572": {
     "wins": 1,
@@ -2411,12 +5738,40 @@
     "birthDate": "1997",
     "club": "Nove Mesto-Dukla"
   },
+  "174631": {
+    "wins": 0,
+    "second": 2,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Norge Ski Club"
+  },
+  "174870": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "Gausdal Skilag"
+  },
   "174872": {
     "wins": 9,
     "second": 6,
     "third": 10,
     "birthDate": "1998-06-27",
     "club": "Raelingen Skiklubb"
+  },
+  "175050": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1998",
+    "club": "Sv Baiersbronn"
+  },
+  "175070": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1997",
+    "club": "SC Willingen"
   },
   "175089": {
     "wins": 0,
@@ -2425,6 +5780,13 @@
     "birthDate": "1997-12-19",
     "club": "GRUPPO SPORTIVO FIAMME ORO"
   },
+  "175591": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "Tsuchiya Home Ski Club"
+  },
   "175837": {
     "wins": 3,
     "second": 5,
@@ -2432,12 +5794,54 @@
     "birthDate": "1996-05-04",
     "club": "ASVOE Nordic Team Salzkammergut (NTS)"
   },
+  "176562": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1995",
+    "club": "Flying Eagles ski club"
+  },
   "177223": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "1997",
     "club": "Altius Nordic Ski Club"
+  },
+  "178035": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2000-04-13",
+    "club": "CS DINAMO BUC-CENTRUL SPORTIV BV."
+  },
+  "178038": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2000-12-11",
+    "club": "CS DINAMO BUC-CENTRUL SPORTIV BV"
+  },
+  "178526": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "Tokyo Biso Group Ski Team"
+  },
+  "178956": {
+    "wins": 1,
+    "second": 3,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "SRS LZS Sokol Szczyrk"
+  },
+  "179178": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1994",
+    "club": "Furnes Ski"
   },
   "179422": {
     "wins": 0,
@@ -2474,12 +5878,47 @@
     "birthDate": "1996",
     "club": "TJ Dukla Liberec"
   },
+  "180743": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1998",
+    "club": "SG Nickelhuette Aue"
+  },
+  "180761": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "SSK Ilirija"
+  },
+  "180762": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1997-10-18",
+    "club": "Nd Ratece planica"
+  },
+  "180884": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Jyvaeskylae Ski club"
+  },
   "180887": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1998",
     "club": "Ounasvaaran Hiihtoseura"
+  },
+  "180888": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999-07-05",
+    "club": "Puijon Hiihtoseura"
   },
   "180889": {
     "wins": 1,
@@ -2495,12 +5934,32 @@
     "birthDate": "1999-08-29",
     "club": "Team Aigro"
   },
+  "181633": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1998",
+    "club": "Sv Messstetten"
+  },
+  "181956": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999-04-03"
+  },
   "182033": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "2000",
     "club": "Elva Skiclub"
+  },
+  "182038": {
+    "wins": 0,
+    "second": 4,
+    "third": 2,
+    "birthDate": "1998",
+    "club": "SSK Ilirija"
   },
   "182059": {
     "wins": 1,
@@ -2509,6 +5968,20 @@
     "birthDate": "2000",
     "club": "Courchevel"
   },
+  "182062": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "CLUB DES SPORTS COURCHEVEL"
+  },
+  "182203": {
+    "wins": 2,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1997",
+    "club": "SC Steinbach-Hallenberg"
+  },
   "182349": {
     "wins": 6,
     "second": 7,
@@ -2516,12 +5989,33 @@
     "birthDate": "1999",
     "club": "SKIMT"
   },
+  "182406": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "WSS Wisla"
+  },
   "182407": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1999-06-02",
     "club": "WSS Wisla"
+  },
+  "182446": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1998",
+    "club": "SS-R LZS Sokol Szczyrk"
+  },
+  "182546": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Lieksa Ski club"
   },
   "182547": {
     "wins": 0,
@@ -2551,6 +6045,13 @@
     "birthDate": "1997-07-27",
     "club": "Megmilk Snow Brand Ski Team"
   },
+  "184561": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1989",
+    "club": "EOS Dramas"
+  },
   "184854": {
     "wins": 0,
     "second": 1,
@@ -2565,12 +6066,61 @@
     "birthDate": "1996-08-31",
     "club": "Stalkameratene Il"
   },
+  "185892": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1997",
+    "club": "Ounasvaara Ski club"
+  },
+  "185898": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Liabygda"
+  },
   "186516": {
     "wins": 23,
     "second": 12,
     "third": 7,
     "birthDate": "1999-06-04",
     "club": "Sk Triglav kranj"
+  },
+  "186686": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Lieksan Hiihtoseura"
+  },
+  "187276": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Sc Partenkirchen"
+  },
+  "187277": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Sc Partenkirchen"
+  },
+  "187800": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Soer-Fron Il"
+  },
+  "188341": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995-11-02",
+    "club": "Nishniy Tagil"
   },
   "188525": {
     "wins": 0,
@@ -2593,12 +6143,54 @@
     "birthDate": "2000-04-14",
     "club": "Sv Messstetten"
   },
+  "188946": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Lahden Hiihtoseura"
+  },
+  "189024": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Am Bachtel wald"
+  },
+  "189038": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1999",
+    "club": "Ssk Velenje"
+  },
+  "189067": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "1999",
+    "club": "SK Saalfelden-Salzburg"
+  },
   "189068": {
     "wins": 0,
     "second": 2,
     "third": 0,
     "birthDate": "2002",
     "club": "ESV Muerzzuschlag"
+  },
+  "189069": {
+    "wins": 0,
+    "second": 1,
+    "third": 2,
+    "birthDate": "2002-10-20",
+    "club": "SV Innsbruck Bergisel"
+  },
+  "189096": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1999",
+    "club": "Nordre Land i.L"
   },
   "189097": {
     "wins": 2,
@@ -2614,12 +6206,26 @@
     "birthDate": "1999-11-27",
     "club": "Wsv Oberaudorf"
   },
+  "189317": {
+    "wins": 2,
+    "second": 0,
+    "third": 2,
+    "birthDate": "1997",
+    "club": "Sc Auerbach"
+  },
   "189318": {
     "wins": 1,
     "second": 2,
     "third": 4,
     "birthDate": "1997",
     "club": "SF Gmund-Duernbach"
+  },
+  "189934": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "COP of Winter Sports"
   },
   "190011": {
     "wins": 1,
@@ -2642,12 +6248,33 @@
     "birthDate": "2001-04-12",
     "club": "AZS AWF Katowice"
   },
+  "190302": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "Ts Wisla zakopane"
+  },
   "192144": {
     "wins": 0,
     "second": 0,
     "third": 0,
     "birthDate": "1995-07-13",
     "club": "ZDUSHOR ZVS CSP"
+  },
+  "192462": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Nordlys Il"
+  },
+  "192464": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Eidsvold Vaerks Skiklubb"
   },
   "192465": {
     "wins": 6,
@@ -2656,6 +6283,27 @@
     "birthDate": "1995",
     "club": "Roeykenhopp"
   },
+  "192476": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Baekkelagets SK"
+  },
+  "193621": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "Tampereen Pyrinto"
+  },
+  "193864": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2000-03-24",
+    "club": "Aras Edas Sports Club"
+  },
   "194057": {
     "wins": 0,
     "second": 0,
@@ -2663,12 +6311,26 @@
     "birthDate": "2001",
     "club": "Am Bachtel"
   },
+  "194068": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "Kitzbueheler Ski Club - KSC"
+  },
   "194909": {
     "wins": 1,
     "second": 5,
     "third": 2,
     "birthDate": "2001-05-24",
     "club": "NIPPON BEER"
+  },
+  "195477": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1996",
+    "club": "Holmens If"
   },
   "195981": {
     "wins": 0,
@@ -2683,6 +6345,13 @@
     "third": 3,
     "birthDate": "2000",
     "club": "WSS Wisla"
+  },
+  "196004": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Lks Klimczok bystra"
   },
   "196057": {
     "wins": 0,
@@ -2712,6 +6381,34 @@
     "birthDate": "2002-01-18",
     "club": "Ssk Ljubno btc"
   },
+  "196465": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-01-25",
+    "club": "Seinäjoen Hiihtoseura"
+  },
+  "196652": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2003-02-05",
+    "club": "Wsv Oberaudorf"
+  },
+  "196654": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2002-01-14",
+    "club": "Sv Baiersbronn"
+  },
+  "196655": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2002",
+    "club": "Wsv 08 lauscha"
+  },
   "196759": {
     "wins": 11,
     "second": 5,
@@ -2726,6 +6423,27 @@
     "birthDate": "2003-08-25",
     "club": "SV Innsbruck Bergisel"
   },
+  "196962": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998-11-02",
+    "club": "GBU MO TSCP OVS"
+  },
+  "197208": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Soere Aal"
+  },
+  "197479": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1998-06-14",
+    "club": "Ssk Velenje"
+  },
   "197640": {
     "wins": 5,
     "second": 15,
@@ -2733,12 +6451,75 @@
     "birthDate": "1998-10-16",
     "club": "SC Bischofshofen"
   },
+  "197930": {
+    "wins": 2,
+    "second": 0,
+    "third": 3,
+    "birthDate": "1999-08-15",
+    "club": "SV Schwarzach"
+  },
+  "199181": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "SV Schwarzach"
+  },
+  "199944": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "GAU TSCP MDMiS RT"
+  },
+  "200441": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "Jardar"
+  },
+  "200458": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "Orkdal Il"
+  },
   "200666": {
     "wins": 2,
     "second": 1,
     "third": 1,
     "birthDate": "1999-07-23",
     "club": "SSK Ilirija"
+  },
+  "201214": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "2000-11-21",
+    "club": "Farm Fujita"
+  },
+  "201225": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "Ssk Mislinja"
+  },
+  "201614": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003",
+    "club": "Bannalp-Wolfenschiessen"
+  },
+  "201629": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "S.C. GARDENA RAIFFEISEN GHERDEINA A.D."
   },
   "201641": {
     "wins": 1,
@@ -2761,6 +6542,13 @@
     "birthDate": "2001-07-16",
     "club": "SSK NORICA ZIRI"
   },
+  "201764": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000-09-24",
+    "club": "Sk Triglav kranj"
+  },
   "201766": {
     "wins": 3,
     "second": 4,
@@ -2775,6 +6563,19 @@
     "birthDate": "2001-04-12",
     "club": "Flying Eagles Ski Club Inc"
   },
+  "202749": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998-09-16",
+    "club": "COOTS SC"
+  },
+  "203240": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-02-08"
+  },
   "203375": {
     "wins": 1,
     "second": 0,
@@ -2782,12 +6583,40 @@
     "birthDate": "2000",
     "club": "Lensbygda Sportsklubb"
   },
+  "203442": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001-04-04",
+    "club": "Azs Zakopane"
+  },
+  "203443": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Azs Zakopane"
+  },
+  "203478": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Sc Hinterzarten"
+  },
   "203984": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "2003-12-02",
     "club": "Lks Klimczok bystra"
+  },
+  "204041": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2001",
+    "club": "Wsg Rodewisch"
   },
   "204073": {
     "wins": 0,
@@ -2803,12 +6632,40 @@
     "birthDate": "2004-04-20",
     "club": "SSK Ilirija"
   },
+  "204084": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002-05-31",
+    "club": "Sg Nickelhuette aue"
+  },
+  "204087": {
+    "wins": 0,
+    "second": 0,
+    "third": 3,
+    "birthDate": "2003",
+    "club": "Sc Ruhpolding"
+  },
+  "204129": {
+    "wins": 3,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2003",
+    "club": "SV Dornbirn"
+  },
   "204186": {
     "wins": 0,
     "second": 1,
     "third": 0,
     "birthDate": "2001",
     "club": "TJ Dukla Liberec"
+  },
+  "204194": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2000-08-09",
+    "club": "KS AZS AWF Katowice"
   },
   "204197": {
     "wins": 0,
@@ -2824,12 +6681,82 @@
     "birthDate": "2004-05-27",
     "club": "Einsiedeln"
   },
+  "204302": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2001-11-20",
+    "club": "CLUB DES SPORTS COURCHEVEL"
+  },
+  "204483": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Sc Schonach"
+  },
   "204489": {
     "wins": 7,
     "second": 6,
     "third": 6,
     "birthDate": "1996",
     "club": "Baekkelagets SK"
+  },
+  "204490": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1996",
+    "club": "Oevrevoll/Hosle il"
+  },
+  "204725": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "Tus Neuenrade"
+  },
+  "204828": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000-10-08",
+    "club": "Sankt-Petersburg"
+  },
+  "205311": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997-01-24",
+    "club": "Moscow region GBU  Bashkortostan MB"
+  },
+  "205430": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1998",
+    "club": "Norge Ski Club"
+  },
+  "205771": {
+    "wins": 1,
+    "second": 3,
+    "third": 0,
+    "birthDate": "1999-07-09",
+    "club": "WSC Bad Mitterndorf"
+  },
+  "207794": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1995",
+    "club": "Tromsoe Skiklub"
+  },
+  "209629": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2002",
+    "club": "Sk Triglav kranj"
   },
   "209633": {
     "wins": 0,
@@ -2845,12 +6772,75 @@
     "birthDate": "2000",
     "club": "Baekkelaget Sk"
   },
+  "209873": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999-11-18",
+    "club": "Mysen If"
+  },
+  "210391": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2000-10-02",
+    "club": "TJ Dukla Frenstat pod Radhostem"
+  },
+  "210392": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "TJ Dukla Liberec"
+  },
+  "211342": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "2001-09-13",
+    "club": "Tsuchiya Home Ski Team"
+  },
+  "211913": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2004-11-01",
+    "club": "Azs Zakopane"
+  },
+  "212077": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2004",
+    "club": "Ssk Menges"
+  },
   "212115": {
     "wins": 1,
     "second": 1,
     "third": 0,
     "birthDate": "2001",
     "club": "AZS AWF Katowice"
+  },
+  "212116": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001-07-24",
+    "club": "KS AZS AWF Katowice"
+  },
+  "212202": {
+    "wins": 3,
+    "second": 4,
+    "third": 0,
+    "birthDate": "2002-10-07",
+    "club": "Ts Wisla zakopane"
+  },
+  "212217": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1993",
+    "club": "Chinese Ski Association"
   },
   "212387": {
     "wins": 0,
@@ -2866,6 +6856,13 @@
     "birthDate": "2004-07-30",
     "club": "Puijon Hiihtoseura"
   },
+  "212524": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2003-06-12",
+    "club": "SV Achomitz-Zahomc"
+  },
   "212601": {
     "wins": 11,
     "second": 3,
@@ -2880,11 +6877,74 @@
     "birthDate": "2003-07-03",
     "club": "Lahden Hiihtoseura"
   },
+  "212737": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2002",
+    "club": "SSK NORICA ZIRI"
+  },
+  "213088": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "Kuusamon Era-veikot"
+  },
+  "213109": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "Byaasen Skiklub"
+  },
   "213180": {
     "wins": 0,
     "second": 1,
     "third": 1,
     "birthDate": "2004-07-22"
+  },
+  "213515": {
+    "wins": 0,
+    "second": 2,
+    "third": 2,
+    "birthDate": "2000",
+    "club": "Ssk Ljubno btc"
+  },
+  "213902": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1994",
+    "club": "Kirov Vyatka start"
+  },
+  "214003": {
+    "wins": 2,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "WSC Bad Mitterndorf"
+  },
+  "215252": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000-12-18",
+    "club": "Tatarstan"
+  },
+  "216072": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002-05-28",
+    "club": "Sdushor Aist nizhny tagil"
+  },
+  "216944": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Tromsoe Skiklub"
   },
   "217472": {
     "wins": 0,
@@ -2900,6 +6960,48 @@
     "birthDate": "2000-08-08",
     "club": "Steamboat Springs Winter Sports Club"
   },
+  "217716": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Kuusamon Era-veikot"
+  },
+  "218142": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Lahden Hiihtoseura"
+  },
+  "218318": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "2001",
+    "club": "SSK Velenje"
+  },
+  "218365": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-03-08",
+    "club": "SKI CLUB NANCEEN"
+  },
+  "218366": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2003-12-31",
+    "club": "CLUB DES SPORTS CHAMONIX"
+  },
+  "218402": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "Sv Innsbruck bergisel"
+  },
   "218403": {
     "wins": 1,
     "second": 0,
@@ -2914,12 +7016,61 @@
     "birthDate": "2001-02-07",
     "club": "IL Koll"
   },
+  "219187": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Botne Skiklubb"
+  },
   "219189": {
     "wins": 1,
     "second": 2,
     "third": 1,
     "birthDate": "2000-08-21",
     "club": "Alta If"
+  },
+  "219193": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Fossum IF"
+  },
+  "219352": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "Steinkjer Skiklubb"
+  },
+  "220561": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-01-26",
+    "club": "Lensbygda Sk"
+  },
+  "220608": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-06-13",
+    "club": "TJ Dukla Liberec"
+  },
+  "220609": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-12-09",
+    "club": "JRA Frenstat p. R."
+  },
+  "220865": {
+    "wins": 0,
+    "second": 2,
+    "third": 1,
+    "birthDate": "2005-01-08",
+    "club": "Azs Zakopane"
   },
   "221235": {
     "wins": 0,
@@ -2928,12 +7079,89 @@
     "birthDate": "2003-05-07",
     "club": "MBU DOD SDUSSH Leninogorsk"
   },
+  "221325": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2005-05-01",
+    "club": "SSK Sam Ihan"
+  },
+  "221326": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-05-31",
+    "club": "SSK Ilirija"
+  },
+  "221383": {
+    "wins": 3,
+    "second": 1,
+    "third": 1,
+    "birthDate": "2005-08-18",
+    "club": "Sc Mayrhofen"
+  },
+  "221384": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2005-08-18",
+    "club": "Sc Mayrhofen"
+  },
+  "221407": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999-09-15",
+    "club": "Ssr Lzs sokol szczyrk"
+  },
+  "221427": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-11-27",
+    "club": "Lahden Hiihtoseura"
+  },
+  "221584": {
+    "wins": 0,
+    "second": 1,
+    "third": 2,
+    "birthDate": "2004-04-17",
+    "club": "Sv Baiersbronn"
+  },
+  "221601": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2004-04-29",
+    "club": "SKI CLUB NANCEEN"
+  },
   "221813": {
     "wins": 0,
     "second": 1,
     "third": 4,
     "birthDate": "2004-06-17",
     "club": "Vfl Pfullingen"
+  },
+  "222152": {
+    "wins": 0,
+    "second": 2,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Ssd Stol zirovnica"
+  },
+  "222511": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001-12-22",
+    "club": "WSV Schoppernau"
+  },
+  "222514": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "Wss Wisla"
   },
   "223050": {
     "wins": 1,
@@ -2942,12 +7170,40 @@
     "birthDate": "2000-05-29",
     "club": "Megmilk Snow Brand Ski Team"
   },
+  "227249": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000-04-17",
+    "club": "Orkdal Il"
+  },
+  "227553": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-04-21",
+    "club": "Ssk Ljubno btc"
+  },
   "227609": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "2002-07-17",
     "club": "SG Klagenfurt"
+  },
+  "227616": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-04-07",
+    "club": "Nsk Trzic fmg"
+  },
+  "227851": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1999",
+    "club": "Leira Il"
   },
   "227853": {
     "wins": 0,
@@ -2963,6 +7219,41 @@
     "birthDate": "2002-04-29",
     "club": "Jardar Il"
   },
+  "227960": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1998-12-09",
+    "club": "Byaasen Il"
+  },
+  "228547": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2004-03-18",
+    "club": "CLUB DES SPORTS CHAMONIX"
+  },
+  "229116": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005",
+    "club": "Megmilk Snow Brand Ski Team"
+  },
+  "229323": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2006-05-13",
+    "club": "JRA Frenstat p. R."
+  },
+  "229326": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "TJ Dukla Liberec"
+  },
   "229337": {
     "wins": 0,
     "second": 1,
@@ -2977,12 +7268,33 @@
     "birthDate": "2006-01-12",
     "club": "Kitzbueheler Ski Club - KSC"
   },
+  "229568": {
+    "wins": 1,
+    "second": 1,
+    "third": 1,
+    "birthDate": "2004-08-10",
+    "club": "S.C LES CONTAMINES MONTJOIE"
+  },
   "229687": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "2005-03-02",
     "club": "Lks Poroniec poronin"
+  },
+  "229689": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2006-07-03",
+    "club": "WSV 1923 Bad Freienwalde e.V."
+  },
+  "229736": {
+    "wins": 4,
+    "second": 2,
+    "third": 3,
+    "birthDate": "2006-05-02",
+    "club": "Eisenbahner Sv muerzzuschlag"
   },
   "229759": {
     "wins": 0,
@@ -2991,12 +7303,47 @@
     "birthDate": "2005-09-12",
     "club": "Einsiedeln"
   },
+  "229859": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2006",
+    "club": "Wss Wisla"
+  },
   "229872": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "2004-02-21",
     "club": "SG Nickelhuette Aue"
+  },
+  "231584": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000-07-21",
+    "club": "Sdushor Start perm region"
+  },
+  "232087": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "Sc Mayrhofen"
+  },
+  "234788": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-03-18",
+    "club": "Gausdal Skiklubb"
+  },
+  "235503": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003",
+    "club": "Ks Evenement zakopane"
   },
   "235721": {
     "wins": 0,
@@ -3012,6 +7359,20 @@
     "birthDate": "2000-08-05",
     "club": "Vikersund If"
   },
+  "236227": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Hurdal Il"
+  },
+  "237330": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2003-03-17",
+    "club": "Sdushor Nizhniy Tagil"
+  },
   "237347": {
     "wins": 0,
     "second": 1,
@@ -3019,12 +7380,68 @@
     "birthDate": "2004-08-23",
     "club": "Steamboat Springs Winter Sports Club"
   },
+  "237714": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002-09-24",
+    "club": "Chinese Ski Association"
+  },
+  "237715": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "Chinese Ski Association"
+  },
+  "237716": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000-05-15",
+    "club": "Chinese Ski Association"
+  },
+  "237718": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-10-16",
+    "club": "Chinese Ski Association"
+  },
+  "237724": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001-08-20",
+    "club": "Chinese Ski Association"
+  },
   "237825": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "1997-08-02",
     "club": "COOTS SC"
+  },
+  "237826": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "1997",
+    "club": "BICOUSHA"
+  },
+  "238217": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2004",
+    "club": "COP of Winter Sports"
+  },
+  "238367": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2006",
+    "club": "Team Aigro"
   },
   "238368": {
     "wins": 0,
@@ -3040,12 +7457,40 @@
     "birthDate": "2007-04-23",
     "club": "KPSLSK"
   },
+  "239427": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2007-07-06",
+    "club": "C.S. CARABINIERI SEZ. SCI"
+  },
+  "239482": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2007-09-28",
+    "club": "SSK Menges"
+  },
+  "239622": {
+    "wins": 0,
+    "second": 2,
+    "third": 2,
+    "birthDate": "2007-06-30",
+    "club": "TS Wisla Zakopane"
+  },
   "239625": {
     "wins": 0,
     "second": 1,
     "third": 1,
     "birthDate": "2007-01-20",
     "club": "LKS Klimczo Bystra"
+  },
+  "239707": {
+    "wins": 3,
+    "second": 2,
+    "third": 0,
+    "birthDate": "2007-01-03",
+    "club": "SC Degenfeld"
   },
   "239926": {
     "wins": 1,
@@ -3060,12 +7505,101 @@
     "birthDate": "2004-07-20",
     "club": "Kuusamon Era-Veikot"
   },
+  "240015": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-06-28"
+  },
+  "240094": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "2004-04-19",
+    "club": "KS Eve-Nement Zakopane"
+  },
   "245133": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "2001-10-14",
     "club": "Byaasen IL"
+  },
+  "245955": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2004-11-24",
+    "club": "Joelster IL"
+  },
+  "249715": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002-04-10",
+    "club": "GAU SSHOR ZVS Sakhalin"
+  },
+  "250242": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-07-15",
+    "club": "Vallset IL"
+  },
+  "250353": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002",
+    "club": "Byaasen IL"
+  },
+  "251123": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2003-09-18",
+    "club": "Sjetne IL"
+  },
+  "251667": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-06-11",
+    "club": "SC Willingen"
+  },
+  "251771": {
+    "wins": 1,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2006-12-15",
+    "club": "SSK VELENJE"
+  },
+  "251777": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2006-07-01",
+    "club": "SG Klagenfurt"
+  },
+  "252513": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2004-08-07"
+  },
+  "253050": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2008-03-18",
+    "club": "CLUB DES SPORTS COURCHEVEL"
+  },
+  "253269": {
+    "wins": 1,
+    "second": 3,
+    "third": 2,
+    "birthDate": "2005-08-08",
+    "club": "SC Schwarzenberg"
   },
   "253455": {
     "wins": 2,
@@ -3074,12 +7608,81 @@
     "birthDate": "2004-07-27",
     "club": "Fjelloern IL"
   },
+  "258200": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-05-18",
+    "club": "SC Hinterzarten"
+  },
+  "258999": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2005-03-29",
+    "club": "Siilinjarven Ponnistus"
+  },
+  "261088": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2001",
+    "club": "Chinese Ski Association"
+  },
   "261496": {
     "wins": 0,
     "second": 0,
     "third": 1,
     "birthDate": "2006-03-30",
     "club": "Steamboat Springs Winter Sports Club"
+  },
+  "262270": {
+    "wins": 0,
+    "second": 3,
+    "third": 0,
+    "birthDate": "2008-10-20",
+    "club": "LKS PORONIEC PORONIN"
+  },
+  "262477": {
+    "wins": 1,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2007-11-04"
+  },
+  "263030": {
+    "wins": 0,
+    "second": 0,
+    "third": 2,
+    "birthDate": "2006-06-06",
+    "club": "SC Oberstdorf"
+  },
+  "265203": {
+    "wins": 0,
+    "second": 3,
+    "third": 0,
+    "birthDate": "2006-09-14",
+    "club": "SC Hinterzarten"
+  },
+  "265789": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2000",
+    "club": "Byaasen IL"
+  },
+  "267371": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2002-04-18",
+    "club": "Ounasvaaran Hiihtoseura"
+  },
+  "268626": {
+    "wins": 0,
+    "second": 1,
+    "third": 1,
+    "birthDate": "2005-11-09",
+    "club": "Schiclub Bischofshofen"
   },
   "269726": {
     "wins": 0,
@@ -3088,6 +7691,32 @@
     "birthDate": "2005-11-03",
     "club": "SSK IHAN"
   },
+  "270266": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2007-09-08"
+  },
+  "270597": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2009",
+    "club": "LKS Klimczok"
+  },
+  "271294": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2006-08-04",
+    "club": "LKS Olimpia Goleszow"
+  },
+  "274099": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2007-10-26"
+  },
   "274243": {
     "wins": 0,
     "second": 1,
@@ -3095,11 +7724,59 @@
     "birthDate": "2005-03-28",
     "club": "New York Ski Ed Foundation"
   },
+  "274961": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2007-03-09",
+    "club": "ALTIUS NORDIC"
+  },
+  "275007": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2007-06-18",
+    "club": "ND RATECE PLANICA"
+  },
+  "276159": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2007-02-16",
+    "club": "Istad IL"
+  },
+  "277873": {
+    "wins": 0,
+    "second": 1,
+    "third": 0,
+    "birthDate": "2008-10-30",
+    "club": "SSK LJUBNO BTC"
+  },
+  "278513": {
+    "wins": 0,
+    "second": 0,
+    "third": 0,
+    "birthDate": "2006-07-15",
+    "club": "LKS Klimczok Bystra"
+  },
+  "279099": {
+    "wins": 1,
+    "second": 0,
+    "third": 1,
+    "birthDate": "2008-04-09",
+    "club": "KS EVE-NEMENT Zakopane"
+  },
   "280175": {
     "wins": 1,
     "second": 0,
     "third": 0,
     "birthDate": "2008-07-05",
     "club": "New York Ski Ed Foundation"
+  },
+  "305790": {
+    "wins": 0,
+    "second": 0,
+    "third": 1,
+    "birthDate": "1997-05-13"
   }
 }

@@ -408,7 +408,7 @@ export const dict: Dictionary = {
   photoBy: 'Zdjęcie',
   creditsTitle: 'Autorzy zdjęć',
   creditsLead:
-    'Zdjęcia pochodzą z Wikimedia Commons i są używane na wolnych licencjach.',
+    'Zdjęcia pochodzą z Wikimedia Commons i są używane na wolnych licencjach. Część portretów jest przycięta do twarzy. Wyjątkiem są portrety zawodników z serwisu FIS, oznaczone © FIS.',
   photo: 'Zdjęcie',
   author: 'Autor',
   license: 'Licencja',

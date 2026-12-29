@@ -442,3 +442,20 @@ export type ResultAthlete = z.infer<typeof resultAthleteSchema>;
 export type ResultTeam = z.infer<typeof resultTeamSchema>;
 export type ResultJump = z.infer<typeof resultJumpSchema>;
 export type StandingRow = z.infer<typeof standingRowSchema>;
+
+// FIS biography data of the athletes, keyed by FIS competitor id.
+const careerSchema = z.object({
+  wins: z.number().int().nonnegative(),
+  second: z.number().int().nonnegative(),
+  third: z.number().int().nonnegative(),
+  // ISO date, or only the year when FIS publishes no more.
+  birthDate: z
+    .string()
+    .regex(/^\d{4}(-\d{2}-\d{2})?$/)
+    .optional(),
+  club: z.string().min(1).optional(),
+});
+
+export const careersSchema = z.record(z.string(), careerSchema);
+
+export type Career = z.infer<typeof careerSchema>;

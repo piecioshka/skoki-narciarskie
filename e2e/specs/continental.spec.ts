@@ -101,6 +101,20 @@ test.describe('continental cup', () => {
     );
   });
 
+  test('shows ages and portraits in the standings', async ({ page }) => {
+    await page.goto(`${ROOT}/2025-2026/klasyfikacja/`);
+
+    const rows = await page.locator('.table__row').count();
+
+    // A few athletes have no portrait in any source and get their initials.
+    expect(
+      await page.locator('.table__row img.avatar').count(),
+    ).toBeGreaterThan(rows * 0.8);
+    expect(
+      await page.locator('.table__row [data-birth]').count(),
+    ).toBeGreaterThan(rows * 0.9);
+  });
+
   test('leads from the standings only to existing nation pages', async ({
     page,
     request,

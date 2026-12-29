@@ -185,7 +185,7 @@ Zdjęcia pochodzą z Wikimedia Commons i są na wolnych licencjach; wyjątkiem s
 - zawody: `src/assets/events/`, opis w `src/data/event-photos.json` pod slugiem zawodów (`file`, podpis `caption`, autor, licencja, adres źródła). To zdjęcie z konkursu rozegranego w tym miejscu, zwykle z wcześniejszej edycji, dlatego podpis mówi, z którego roku; pokazuje je strona zawodów każdego sezonu i podsumowanie. Zawody bez wpisu nie mają zdjęcia
 - osoby: `src/assets/people/`, indeks w `src/data/avatars.json` pod kluczem z nazwiska bez znaków diakrytycznych (`piotr zyla`); osoba bez zdjęcia dostaje kółko z inicjałami
 
-Portret z Commons trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika.
+Portret z Commons trafia do indeksu tylko wtedy, gdy krótki opis hasła w Wikipedii potwierdza, że chodzi o skoczka albo trenera, żeby nie pokazać imiennika. Pewne jest też dopasowanie po numerze FIS: Wikidata trzyma go we właściwości P2775 (to samo `competitorId`), razem ze zdjęciem (P18) i datą urodzenia (P569). Ujęcia z daleka i zdjęcia grupowe się pomija, a resztę kadruje do twarzy.
 
 Zawodnik bez zdjęcia na Commons dostaje portret z FIS: `https://www.fis-ski.com/DB/general/load-competitor-picture/<competitorId>.html`, w indeksie z autorem "FIS", licencją "© FIS" i biografią FIS jako źródłem. FIS dla osoby bez zdjęcia zwraca zaślepkę (sylwetkę) o rozmiarze dokładnie 6250 B, PNG albo JPEG; takich plików się nie dodaje.
 
@@ -224,8 +224,8 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 
 ## Kariery, trenerzy i składy
 
-- `npm run careers` pobiera biografię FIS każdego zawodnika z danych (klasyfikacje, wyniki konkursów, polskie listy startowe) i zapisuje do `src/data/careers.json` zwycięstwa i podia w konkursach indywidualnych PŚ, datę urodzenia i klub. To kilkaset zapytań w odstępach 3 s, więc pierwszy przebieg trwa ok. 25 minut; kolejne korzystają z `tmp/fis-cache/`.
-- `src/data/people.json` trzyma daty urodzenia z Wikidata, pod tym samym kluczem co portrety: osób bez biografii FIS w danych (trenerzy, sztab, dawni zwycięzcy turniejów) oraz zawodników, którym FIS podaje tylko rok urodzenia. Pełna data z FIS ma pierwszeństwo, a data z Wikidata trafia do pliku tylko wtedy, gdy zgadza się z rokiem z FIS.
+- `npm run careers` pobiera biografię FIS każdego zawodnika obu pucharów (klasyfikacje, wyniki konkursów, polskie listy startowe) i zapisuje do `src/data/careers.json` zwycięstwa i podia w konkursach indywidualnych PŚ, datę urodzenia i klub. To ponad 1100 zapytań w odstępach 3 s, więc pierwszy przebieg trwa ok. godziny; kolejne korzystają z `tmp/fis-cache/`. `npm run careers -- --missing` pobiera tylko zawodników, których w pliku jeszcze nie ma.
+- `src/data/people.json` trzyma daty urodzenia z Wikidata, pod tym samym kluczem co portrety: osób bez biografii FIS w danych (trenerzy, sztab, dawni zwycięzcy turniejów) oraz zawodników, którym FIS podaje tylko rok urodzenia. Pełna data z FIS ma pierwszeństwo, a data z Wikidata trafia do pliku tylko wtedy, gdy zgadza się z rokiem z FIS. Sam rok 1970 albo 1900 w biografii FIS oznacza brak daty, więc `parseProfile` go pomija.
 - `src/data/coaches.json` to trenerzy główni reprezentacji jako kadencje pełnych sezonów (`from`, `to`); sezon należy do trenera, który go zaczynał. Sezony bez pewnego źródła zostają bez wpisu.
 - `src/data/teams/<sezon>.json` trzyma kadry wszystkich krajów pod kluczem `nations` (kod FIS). Grupa może mieć własną nazwę (`name`), inaczej dostaje ogólną etykietę według `id` (`a`, `b`, `national`).
 

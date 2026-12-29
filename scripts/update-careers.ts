@@ -1,36 +1,48 @@
 // Fetches the FIS biography of every athlete in the data (overall standings,
-// competition results, Polish start lists) and writes the career World Cup
-// wins and podiums (individual competitions), the birth date and the club to
-// src/data/careers.json.
-// Usage: npm run careers
+// competition results and Polish start lists of both cups) and writes the
+// career World Cup wins and podiums (individual competitions), the birth date
+// and the club to src/data/careers.json.
+// Usage: npm run careers [-- --missing]
+// With --missing only athletes who are not in the file yet are fetched.
 import { readdirSync, readFileSync } from 'node:fs';
-import {
-  parsePodiums,
-  parseProfile,
-  type AthleteProfile,
-  type CareerPodiums,
-} from '../src/lib/fis-careers.ts';
+import { parsePodiums, parseProfile } from '../src/lib/fis-careers.ts';
 import { createFisClient, FIS_URL, fileCache } from '../src/lib/fis-client.ts';
-import { seasonSchema, standingsSchema } from '../src/lib/schema.ts';
+import {
+  careersSchema,
+  seasonSchema,
+  standingsSchema,
+  type Career,
+} from '../src/lib/schema.ts';
+import {
+  CONTINENTAL_SEASONS_DIR,
+  SEASONS_DIR,
+} from '../src/lib/season-files.ts';
 import { writeJson } from '../src/lib/write-json.ts';
 
-const STANDINGS_DIR = new URL('../src/data/standings/', import.meta.url);
-const SEASONS_DIR = new URL('../src/data/seasons/', import.meta.url);
+// Both cups: the World Cup and the Continental Cup.
+const STANDINGS_DIRS = [
+  new URL('../src/data/standings/', import.meta.url),
+  new URL('../src/data/continental/standings/', import.meta.url),
+];
 const fis = createFisClient({ cache: fileCache() });
 
-function readJson(file: string, dir: URL): unknown {
-  return JSON.parse(readFileSync(new URL(file, dir), 'utf8'));
+function readFiles(dirs: URL[]): unknown[] {
+  return dirs.flatMap((dir) =>
+    readdirSync(dir).map((file): unknown =>
+      JSON.parse(readFileSync(new URL(file, dir), 'utf8')),
+    ),
+  );
 }
 
 const ids = new Set<number>();
 
-for (const file of readdirSync(STANDINGS_DIR)) {
-  for (const row of standingsSchema.parse(readJson(file, STANDINGS_DIR)).rows) {
+for (const raw of readFiles(STANDINGS_DIRS)) {
+  for (const row of standingsSchema.parse(raw).rows) {
     ids.add(row.fisCompetitorId);
   }
 }
-for (const file of readdirSync(SEASONS_DIR)) {
-  for (const event of seasonSchema.parse(readJson(file, SEASONS_DIR)).events) {
+for (const raw of readFiles([SEASONS_DIR, CONTINENTAL_SEASONS_DIR])) {
+  for (const event of seasonSchema.parse(raw).events) {
     for (const competition of event.competitions) {
       for (const person of [
         ...competition.results,
@@ -44,10 +56,22 @@ for (const file of readdirSync(SEASONS_DIR)) {
   }
 }
 
-const careers: Record<string, CareerPodiums & Partial<AthleteProfile>> = {};
+const TARGET = new URL('../src/data/careers.json', import.meta.url);
+const known = process.argv.includes('--missing')
+  ? careersSchema.parse(JSON.parse(readFileSync(TARGET, 'utf8')))
+  : {};
+const careers: Record<string, Career> = {};
+const wanted = [...ids].filter((id) => !(String(id) in known));
 let done = 0;
 
 for (const id of [...ids].sort((a, b) => a - b)) {
+  const stored = known[String(id)];
+
+  if (stored) {
+    careers[String(id)] = stored;
+    continue;
+  }
+
   const page = await fis.get(
     `${FIS_URL}/general/athlete-biography.html?sectorcode=JP&competitorid=${id}&type=podiums`,
   );
@@ -61,9 +85,9 @@ for (const id of [...ids].sort((a, b) => a - b)) {
   };
   done += 1;
   if (done % 25 === 0) {
-    console.log(`${done}/${ids.size}`);
+    console.log(`${done}/${wanted.length}`);
   }
 }
 
-await writeJson(new URL('../src/data/careers.json', import.meta.url), careers);
+await writeJson(TARGET, careers);
 console.log(`${ids.size} athletes written`);

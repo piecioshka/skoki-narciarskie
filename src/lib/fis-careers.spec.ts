@@ -70,6 +70,13 @@ describe('parseProfile', () => {
     });
   });
 
+  it.each(['1970', '1900'])('takes the year %s alone as unknown', (year) => {
+    expect(parseProfile(profilePage(year, '')).birthDate).toBeNull();
+    expect(parseProfile(profilePage(`05-12-${year}`, '')).birthDate).toBe(
+      `${year}-12-05`,
+    );
+  });
+
   it('gives nulls for a page without a profile', () => {
     expect(parseProfile('<p>Not found</p>')).toEqual({
       birthDate: null,
