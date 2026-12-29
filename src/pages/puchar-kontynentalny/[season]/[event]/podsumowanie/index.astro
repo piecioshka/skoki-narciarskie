@@ -1,0 +1,27 @@
+---
+import { hasEventSummary } from '../../../../../lib/event-summary';
+import { getResults } from '../../../../../lib/results';
+import type { Season, SeasonEvent } from '../../../../../lib/schema';
+import { getSeasons } from '../../../../../lib/seasons';
+import SummaryView from '../../../../../views/SummaryView.astro';
+
+export function getStaticPaths() {
+  return getSeasons('continental-cup').flatMap((season) =>
+    season.events
+      .filter((event) => hasEventSummary(event, getResults))
+      .map((event) => ({
+        params: { season: season.id, event: event.slug },
+        props: { season, event },
+      })),
+  );
+}
+
+interface Props {
+  season: Season;
+  event: SeasonEvent;
+}
+
+const { season, event } = Astro.props;
+---
+
+<SummaryView season={season} event={event} />

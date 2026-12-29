@@ -68,7 +68,7 @@ Trasy:
 - `/[sezon]/klasyfikacja/` - klasyfikacja generalna
 - `/[sezon]/puchar-narodow/` - Puchar Narodów
 - `/[sezon]/galeria/` - galeria odręcznych programów
-- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/[zawody]/wyniki/[strona]/`, `[sezon]/klasyfikacja/`, `[sezon]/kalendarz.ics`, `kraje/` i `kraje/[kod]/`
+- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/[zawody]/wyniki/[strona]/`, `[sezon]/[zawody]/podsumowanie/`, `[sezon]/klasyfikacja/`, `[sezon]/kalendarz.ics`, `kraje/` i `kraje/[kod]/`
 - `/turnieje/` i `/turnieje/[slug]/` - lista i profile turniejów
 - `/skocznie/` i `/skocznie/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
 - `/skocznie/porownanie/` - tabela porównania parametrów technicznych wszystkich skoczni (sortowanie po kolumnach, największa wartość w kolumnie pogrubiona)
@@ -146,7 +146,9 @@ Górny pasek pokazuje tylko działy wybranego pucharu (`navOf` w `src/lib/routes
 
 Pełne wyniki konkursów skok po skoku zapisuje `npm run results` do `src/data/continental/results/<sezon>/`. Mają je tylko sezony, których plik zawiera adresy dokumentów FIS, czyli od 2026-2027; sezony importowane wstecz mają same podia.
 
-Puchar Kontynentalny nie ma podsumowań zawodów, wyników treningów, plakatu z odliczaniem, powiadomień ani nadawców. Nazwę skoczni pokazuje tylko wtedy, gdy `hills.json` ma w tym mieście skocznię tego samego typu (normalna albo duża).
+Podsumowanie zawodów ma ten sam widok co w Pucharze Świata (`src/views/SummaryView.astro`). Klasyfikację generalną i Puchar Narodów po konkursie liczy `src/lib/cup-points.ts` z pełnych wyników, bo układ PDF-ów FIS z klasyfikacją zmienia się w trakcie sezonu. Lato (maj-październik) i zima mają osobne klasyfikacje, tak jak w FIS. Konkurs bez pełnych wyników przerywa liczenie, więc późniejsze zawody tego okresu nie pokażą tabel, dopóki brakujące wyniki się nie pojawią.
+
+Puchar Kontynentalny nie ma wyników treningów, plakatu z odliczaniem, powiadomień ani nadawców. Nazwę skoczni pokazuje tylko wtedy, gdy `hills.json` ma w tym mieście skocznię tego samego typu (normalna albo duża).
 
 ## Dodanie sezonu
 
@@ -222,7 +224,7 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 - strona `/[sezon]/[zawody]/podsumowanie/` powstaje dla zawodów, których każdy rozegrany konkurs ma plik wyników (`hasEventSummary`), i wtedy strona zawodów dostaje przycisk "Podsumowanie zawodów"
 - treść liczy `src/lib/event-summary.ts`: podia, miejsca Polaków (także w kwalifikacjach), drużyny z II serii konkursów drużynowych, zmiany w klasyfikacji generalnej i Pucharze Narodów względem stanu sprzed zawodów, wpadki, najwyższe noty sędziów, najdłuższe skoki, największe awanse i spadki w serii finałowej, najmłodszy i najstarszy zawodnik z punktami
 - wpadka to zawodnik z czołowej dziesiątki klasyfikacji generalnej sprzed zawodów (przed pierwszymi zawodami sezonu: z końcowej tabeli poprzedniego), który odpadł w kwalifikacjach albo nie wszedł do serii finałowej, oraz każdy, kto po pierwszej serii był w czołowej szóstce i spadł o co najmniej 8 miejsc
-- teksty strony są w `src/i18n/summary.ts`; powody dyskwalifikacji FIS podaje po angielsku, tłumaczenia dopisuje się w `reasons`
+- teksty strony są w `src/i18n/summary.ts`; powody dyskwalifikacji FIS podaje po angielsku, tłumaczenia dopisuje się w `REASONS`
 - strona pokazuje zdjęcie z zawodów (`src/data/event-photos.json`), a gdy go nie ma, zdjęcie skoczni
 - podium konkursów bieżącego sezonu na stronie zawodów, w tabeli zwycięzców z poprzednich lat, na stronach reprezentacji i w dymkach osób bierze się z tych samych plików wyników (`src/lib/podium.ts`)
 

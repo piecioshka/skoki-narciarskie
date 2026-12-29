@@ -22,9 +22,7 @@ const { season, event, class: className } = Astro.props;
 const range = getEventRange(event);
 const dates =
   range.start === range.end ? range.start : `${range.start} - ${range.end}`;
-// Only the World Cup has summary pages.
-const hasSummary =
-  season.cup === 'world-cup' && hasEventSummary(event, getResults);
+const hasSummary = hasEventSummary(event, getResults);
 ---
 
 <li
@@ -61,7 +59,7 @@ const hasSummary =
   {hasSummary && (
     <a
       class="button button--summary event-card__summary"
-      href={eventSummaryPath(season.id, event.slug)}
+      href={eventSummaryPath(season.id, event.slug, season.cup)}
       aria-label={`${summaryTexts.button}: ${event.city}`}
     >
       <Icon name="trophy" />

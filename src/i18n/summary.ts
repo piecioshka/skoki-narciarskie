@@ -1,3 +1,4 @@
+import type { CupPeriod } from '../lib/cup-points';
 import type { FlopKind } from '../lib/event-summary';
 
 interface SummaryText {
@@ -22,6 +23,9 @@ interface SummaryText {
   team: string;
   cup: string;
   cupNote: string;
+  /** Which standing of the Continental Cup the tables show. */
+  periodTitle: Record<CupPeriod, string>;
+  periodNote: string;
   nationsCup: string;
   change: string;
   gained: string;
@@ -60,11 +64,26 @@ interface SummaryText {
   disqualifications: string;
   perfectMarks: string;
   pointsShort: string;
-  /** Reasons of a disqualification as FIS prints them, in the page language. */
-  reasons: Record<string, string>;
+  /** Reason of a disqualification, translated from the wording of FIS. */
+  reason: (note: string) => string;
   source: string;
   photosNote: string;
 }
+
+// FIS words the same reason in many ways; the first pattern that fits wins.
+const REASONS: [RegExp, string][] = [
+  [/permeability/i, 'zła przepuszczalność materiału kombinezonu'],
+  [/crotch/i, 'krok kombinezonu niezgodny z przepisami'],
+  [/leg length|leg exceeds/i, 'zła długość nogawki kombinezonu'],
+  [/suit size|suit exceeds/i, 'za duży kombinezon'],
+  [/boots sole height/i, 'za wysoka podeszwa butów'],
+  [/shoes exceeds/i, 'za duże buty'],
+  [/helmet missing conformity/i, 'brak etykiety homologacji na kasku'],
+  [/ski too long|too long ski/i, 'za długie narty'],
+  [/gloves/i, 'rękawice niezgodne z przepisami'],
+  [/shields|spoilers/i, 'osłony albo spoilery niezgodne z przepisami'],
+  [/mounting of front binding/i, 'źle zamontowane wiązanie'],
+];
 
 export const summary: SummaryText = {
   button: 'Podsumowanie zawodów',
@@ -89,6 +108,9 @@ export const summary: SummaryText = {
   cup: 'Klasyfikacja generalna',
   cupNote:
     'Czołowa dziesiątka po zawodach i zmiana względem stanu sprzed nich.',
+  periodTitle: { summer: 'lato', winter: 'zima' },
+  periodNote:
+    'Letnie i zimowe konkursy Pucharu Kontynentalnego mają osobne klasyfikacje. Punkty liczone z wyników konkursów.',
   nationsCup: 'Puchar Narodów',
   change: 'Zmiana',
   gained: 'Zdobyte punkty',
@@ -131,11 +153,11 @@ export const summary: SummaryText = {
   disqualifications: 'Dyskwalifikacje',
   perfectMarks: 'Noty 20,0 od pojedynczych sędziów',
   pointsShort: 'pkt',
-  reasons: {
-    'Ski too long': 'za długie narty',
-    'Suit size': 'za duży kombinezon',
-    'Boots sole height': 'za wysoka podeszwa butów',
-    'Helmet missing conformity label': 'brak etykiety homologacji na kasku',
+  reason: (note) => {
+    const known = REASONS.find(([pattern]) => pattern.test(note))?.[1];
+    const size = /(\d+) ?mm/.exec(note)?.[1];
+
+    return known ? `${known}${size ? `, ${size} mm` : ''}` : note;
   },
   source: 'Źródło: oficjalne wyniki FIS',
   photosNote:

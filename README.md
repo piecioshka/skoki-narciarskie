@@ -10,7 +10,7 @@ Serwis kibica Pucharu Świata i Pucharu Kontynentalnego w skokach narciarskich: 
 
 - ⏱️ Najbliższy konkurs z odliczaniem do startu _(także kwalifikacje i konkursy drużynowe)_
 - 🗓️ Terminarz sezonu: Puchar Świata mężczyzn i Mistrzostwa Świata, z programem każdych zawodów
-- 🥈 Puchar Kontynentalny mężczyzn: terminarze, podia, Polacy na listach startowych, pełne wyniki skok po skoku i klasyfikacja generalna _(puchar wybiera się w górnym pasku)_
+- 🥈 Puchar Kontynentalny mężczyzn: terminarze, podia, Polacy na listach startowych, pełne wyniki skok po skoku, podsumowania zawodów i klasyfikacja generalna _(puchar wybiera się w górnym pasku)_
 - 📸 Zdjęcie z konkursu na stronie zawodów _(z Wikimedia Commons, z podpisem i autorem)_
 - 📺 Linki do polskich nadawców i do wyników na żywo w serwisie FIS
 - 🗄️ Archiwum poprzednich sezonów z podium każdego konkursu

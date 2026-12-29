@@ -62,8 +62,7 @@ const nationName = (nation: string): string => {
   return countryCode ? getCountryName(countryCode) : nation;
 };
 // Tournaments, handwritten programs and event photos are matched by slug, and
-// the slugs of the Continental Cup repeat those of the World Cup. Summary pages
-// exist only for the World Cup.
+// the slugs of the Continental Cup repeat those of the World Cup.
 const isWorldCup = cup === 'world-cup';
 const tournaments = isWorldCup
   ? getEventTournaments(season.id, event.slug)
@@ -166,12 +165,12 @@ const jsonLd = {
         </>
       ))}
     </p>
-    {isWorldCup && hasEventSummary(event, getResults) && (
+    {hasEventSummary(event, getResults) && (
       <p class="event-header__actions">
         <a
           class="button button--summary"
           id="event-summary-link"
-          href={eventSummaryPath(season.id, event.slug)}
+          href={eventSummaryPath(season.id, event.slug, cup)}
         >
           <Icon name="trophy" />
           {summaryTexts.button}

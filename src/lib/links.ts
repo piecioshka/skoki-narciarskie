@@ -97,6 +97,7 @@ export function getFlag(countryCode: string): string {
 // FIS uses its own three-letter nation codes; flags need ISO 3166-1 alpha-2.
 const FIS_NATIONS: Record<string, string> = {
   AUT: 'AT',
+  AZE: 'AZ',
   BLR: 'BY',
   BUL: 'BG',
   CAN: 'CA',

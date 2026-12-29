@@ -1,5 +1,6 @@
 // Everything the summary page of a finished event shows, worked out from the
 // full results of its competitions. Pure data: the page adds the wording.
+import { periodOf } from './cup-points';
 import { toLooseKey, toPersonKey } from './people';
 import { getAge } from './time';
 import type {
@@ -12,7 +13,7 @@ import type {
   StandingRow,
 } from './schema';
 
-type ResultsLookup = (
+export type ResultsLookup = (
   fisRaceId: number | null,
 ) => CompetitionResults | undefined;
 
@@ -299,9 +300,11 @@ function standingChanges(
   key: StandingKey,
 ): { changes: StandingChange[]; before: StandingRow[] | undefined } {
   const index = season.events.indexOf(event);
+  const period = periodOf(event.competitions[0]?.date ?? '');
   const earlier = season.events
     .slice(0, Math.max(index, 0))
-    .flatMap((item) => item.competitions);
+    .flatMap((item) => item.competitions)
+    .filter(({ date }) => periodOf(date) === period);
   const before = lastStanding(earlier, lookup, key);
   const after = lastStanding(event.competitions, lookup, key) ?? [];
   const previous = new Map((before ?? []).map((row) => [rowKey(row), row]));
@@ -323,6 +326,27 @@ function standingChanges(
   };
 }
 
+/**
+ * The reason alone, without the card, the round and the rule number. The World
+ * Cup repeats the rule before the reason ("YC SCE C 4.4.1 (+15mm) SCE C 4.4.1 -
+ * Suit size"), the Continental Cup does not ("YC 1st round: Suit size +10 mm |
+ * SCE C 4.4.1").
+ */
+export function reasonOf(note: string): string {
+  const repeated = /SCE (?:C )?([\d.]+).*SCE (?:C )?\1 - (?<reason>.+)$/.exec(
+    note,
+  )?.groups?.['reason'];
+
+  return (
+    repeated?.split(' - ').at(-1) ??
+    note
+      .replace(/^[YR]C /, '')
+      .replace(/^\w+ round: /, '')
+      .replace(/^SCE (C )?[\d.]+ - /, '')
+      .replace(/ \| SCE (C )?[\d.]+$/, '')
+  );
+}
+
 function flopsOf(entry: Entry, favourites: Map<string, number>): Flop[] {
   const isQualification = entry.competition.kind === 'qualification';
 
@@ -339,7 +363,7 @@ function flopsOf(entry: Entry, favourites: Map<string, number>): Flop[] {
     const firstRoundRank = athlete.jumps[0]?.rank;
 
     if (athlete.status === 'disqualified') {
-      const reason = athlete.note?.split(' - ').at(-1);
+      const reason = athlete.note && reasonOf(athlete.note);
 
       return [
         { ...base, type: 'disqualified', ...(reason ? { note: reason } : {}) },

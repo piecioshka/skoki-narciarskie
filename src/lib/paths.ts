@@ -27,8 +27,12 @@ export function eventPath(
   return routeUrl({ name: 'event', seasonId, slug, cup });
 }
 
-export function eventSummaryPath(seasonId: string, slug: string): string {
-  return routeUrl({ name: 'event-summary', seasonId, slug });
+export function eventSummaryPath(
+  seasonId: string,
+  slug: string,
+  cup: Cup = 'world-cup',
+): string {
+  return routeUrl({ name: 'event-summary', seasonId, slug, cup });
 }
 
 export function eventResultsPath(

@@ -90,8 +90,6 @@ test.describe('continental cup', () => {
 
   test('shows full results of every round', async ({ page }) => {
     await page.goto(`${ROOT}/2026-2027/stams/`);
-    // The summary page is made only for the World Cup.
-    await expect(page.locator('#event-summary-link')).toHaveCount(0);
     await page
       .locator('.competition')
       .first()
@@ -113,6 +111,40 @@ test.describe('continental cup', () => {
     await expect(rows.first()).toContainText('251,3');
     await page.locator('.back-link').click();
     await expect(page).toHaveURL(`${ROOT}/2026-2027/stams/`);
+  });
+
+  test('sums up a finished event', async ({ page }) => {
+    await page.goto(`${ROOT}/2026-2027/engelberg/`);
+    await page.locator('#event-summary-link').click();
+    await expect(page).toHaveURL(`${ROOT}/2026-2027/engelberg/podsumowanie/`);
+    await expect(page.locator('[data-race]')).toHaveCount(2);
+
+    // The winter standing, counted without the summer competitions.
+    const cup = page.locator('[data-standing="cup"]');
+
+    await expect(page.locator('#cup-title')).toHaveText(
+      'Klasyfikacja generalna (zima)',
+    );
+    await expect(cup.locator('tbody tr').first()).toContainText('Lukas Haagen');
+    await expect(cup.locator('tbody tr').first()).toContainText('665');
+    await expect(page.locator('[data-list="flops"]')).toContainText(
+      'dyskwalifikacja (źle zamontowane wiązanie)',
+    );
+    // The photo of the World Cup event with the same slug is not shown.
+    await expect(page.locator('[data-event-photo]')).toHaveCount(0);
+
+    await page.locator('[data-standing="nations-cup"] a').first().click();
+    await expect(page).toHaveURL(`${ROOT}/kraje/aut/`);
+  });
+
+  test('links the summary from the schedule', async ({ page }) => {
+    await page.goto(`${ROOT}/2026-2027/`);
+    await expect(
+      page.locator('[data-event="stams"] .event-card__summary'),
+    ).toHaveAttribute('href', `${ROOT}/2026-2027/stams/podsumowanie/`);
+    await expect(
+      page.locator('[data-event="bischofshofen"] .event-card__summary'),
+    ).toHaveCount(0);
   });
 
   test('switches between the rounds of one competition', async ({ page }) => {

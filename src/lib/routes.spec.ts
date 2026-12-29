@@ -23,6 +23,15 @@ describe('routePath', () => {
     ],
     [
       {
+        name: 'event-summary',
+        seasonId: '2026-2027',
+        slug: 'ruka',
+        cup: 'continental-cup',
+      },
+      '/puchar-kontynentalny/2026-2027/ruka/podsumowanie/',
+    ],
+    [
+      {
         name: 'event-results',
         seasonId: '2026-2027',
         slug: 'ruka',
