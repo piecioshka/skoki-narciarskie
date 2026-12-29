@@ -754,6 +754,10 @@ test.describe('nations', () => {
     for (const width of [1150, 1440]) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto('/kraje/');
+      // System fonts differ in width; this one is among the widest.
+      await page.addStyleTag({
+        content: '.topbar * { font-family: Verdana, "DejaVu Sans" !important }',
+      });
 
       const links = page.locator('.topbar__nav a');
       const first = await links.first().boundingBox();
