@@ -405,9 +405,21 @@
           "windPoints": 4.9,
           "points": 142,
           "rank": 9
+        },
+        {
+          "round": 2,
+          "distance": 130,
+          "marks": [18.5, 18.5, 18.5, 18.5, 18.5],
+          "judgePoints": 55.5,
+          "gate": 14,
+          "gatePoints": 0,
+          "wind": -0.46,
+          "windPoints": 7.5,
+          "points": 141,
+          "rank": 10
         }
       ],
-      "total": 142,
+      "total": 283,
       "status": "ranked",
       "advanced": true
     },

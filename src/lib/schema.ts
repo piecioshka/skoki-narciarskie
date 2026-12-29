@@ -343,7 +343,8 @@ export const coachesSchema = z.record(
 // `npm run results` (src/lib/fis-results.ts describes the fields).
 const resultJumpSchema = z.object({
   round: z.number().int().positive(),
-  speed: z.number(),
+  // Missing when FIS did not measure it.
+  speed: z.number().optional(),
   distance: z.number(),
   marks: z.array(z.number()).length(5),
   judgePoints: z.number(),

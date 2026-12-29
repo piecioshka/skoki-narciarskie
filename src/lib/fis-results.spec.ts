@@ -103,6 +103,21 @@ describe('parseIndividualResults', () => {
     expect(rows[0]?.jumps[0]?.rank).toBeUndefined();
   });
 
+  it('reads a jump without the inrun speed', () => {
+    const [athlete] = parseIndividualResults(
+      [
+        ' CLUB     DATE OF BIRTH    [km/h]    [m]',
+        '     11 AIGNER Clemens',
+        '        AUT   89.9   132.0  81.6  18.5  18.5  18.5  18.5  18.5  55.5  14   -0.30  4.9  142.0   9.',
+        ' 10.    SV Innsbruck-Bergisel-Tirol    2 FEB 1993    130.0  78.0  18.5  18.5  18.5  18.5  18.5  55.5  14   -0.46  7.5  141.0  10.',
+      ].join('\n'),
+    );
+
+    expect(athlete).toMatchObject({ rank: 10, bib: 11, total: 283 });
+    expect(athlete?.jumps[1]).toMatchObject({ distance: 130, points: 141 });
+    expect(athlete?.jumps[1]?.speed).toBeUndefined();
+  });
+
   it('gives nothing for a text without a results table', () => {
     expect(parseIndividualResults('Start List')).toEqual([]);
   });

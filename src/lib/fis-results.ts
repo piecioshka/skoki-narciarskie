@@ -7,8 +7,8 @@
 
 export interface ResultJump {
   round: number;
-  /** Inrun speed in km/h. */
-  speed: number;
+  /** Inrun speed in km/h; FIS leaves it out when it was not measured. */
+  speed?: number;
   distance: number;
   /** Marks of the five judges, A to E. */
   marks: number[];
@@ -112,7 +112,7 @@ const DATE = new RegExp(String.raw`(\d{1,2}) (${MONTHS.join('|')}) (\d{4})`);
 // may be printed as "©10→09" or "6➔©5" when the coach lowered it,
 // and a distance as "*121.0".
 const JUMP = new RegExp(
-  String.raw`(\d{2,3}\.\d)\s+\*?(\d{2,3}\.\d)\s+(-?\d{1,3}\.\d)\s+` +
+  String.raw`(?:(\d{2,3}\.\d)\s+)?\*?(\d{2,3}\.\d)\s+(-?\d{1,3}\.\d)\s+` +
     String.raw`(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+` +
     String.raw`(\d{1,2}\.\d)\s+(?:©?\d+[→➔]©?)?(\d{1,2})\s+(.*)$`,
 );
@@ -144,9 +144,9 @@ function parseJump(line: string): Omit<ResultJump, 'round'> | undefined {
     return undefined;
   }
 
+  const speed = match[1] === undefined ? undefined : Number(match[1]);
   const numbers = match.slice(1, 11).map(Number);
-  const [speed = 0, distance = 0, , a = 0, b = 0, c = 0, d = 0, e = 0] =
-    numbers;
+  const [, distance = 0, , a = 0, b = 0, c = 0, d = 0, e = 0] = numbers;
   const rest = (match[11] ?? '').trim().split(/\s+/);
   const last = rest[rest.length - 1] ?? '';
   // A competition ends the line with the place in the round ("=14.").
@@ -165,7 +165,7 @@ function parseJump(line: string): Omit<ResultJump, 'round'> | undefined {
   ].reverse();
 
   return {
-    speed,
+    ...(speed === undefined ? {} : { speed }),
     distance,
     marks: [a, b, c, d, e],
     judgePoints: numbers[8] ?? 0,

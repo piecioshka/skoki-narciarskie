@@ -525,9 +525,22 @@
           "windPoints": -7.3,
           "points": 137.8,
           "rank": 7
+        },
+        {
+          "round": 2,
+          "speed": 90.8,
+          "distance": 147,
+          "marks": [10.5, 11, 10.5, 8.5, 11],
+          "judgePoints": 32,
+          "gate": 11,
+          "gatePoints": 0,
+          "wind": 0.76,
+          "windPoints": -8.2,
+          "points": 123.4,
+          "rank": 18
         }
       ],
-      "total": 137.8,
+      "total": 261.2,
       "status": "ranked",
       "advanced": true
     },
@@ -752,9 +765,22 @@
           "windPoints": 1.5,
           "points": 140.3,
           "rank": 4
+        },
+        {
+          "round": 2,
+          "speed": 90.4,
+          "distance": 134.5,
+          "marks": [9, 9, 9.5, 9, 7.5],
+          "judgePoints": 27,
+          "gate": 10,
+          "gatePoints": 3.8,
+          "wind": 0.08,
+          "windPoints": -0.9,
+          "points": 107,
+          "rank": 25
         }
       ],
-      "total": 140.3,
+      "total": 247.3,
       "status": "ranked",
       "advanced": true
     },

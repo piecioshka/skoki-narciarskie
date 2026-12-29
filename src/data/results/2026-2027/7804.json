@@ -909,6 +909,31 @@
       "advanced": true
     },
     {
+      "rank": 35,
+      "bib": 18,
+      "givenName": "Pius",
+      "familyName": "Paschke",
+      "nation": "GER",
+      "club": "WSV Kiefersfelden",
+      "birthDate": "1990-05-20",
+      "jumps": [
+        {
+          "round": 1,
+          "distance": 122.5,
+          "marks": [18, 18, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 13,
+          "gatePoints": 3.6,
+          "wind": 0.27,
+          "windPoints": -2.9,
+          "points": 119.2
+        }
+      ],
+      "total": 119.2,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
       "rank": 36,
       "bib": 60,
       "givenName": "Kasperi",
