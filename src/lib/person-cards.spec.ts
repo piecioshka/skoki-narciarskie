@@ -70,4 +70,12 @@ describe('buildPersonCards', () => {
 
     expect(missing).toEqual([]);
   });
+
+  it('sums the Continental Cup points of both FIS ids of one person', () => {
+    // Belarus until 2006, Russia from 2011, under three spellings.
+    for (const key of ['petr chaadaev', 'piotr tchaadaev']) {
+      expect(factOf(key, 'Punkty PK')).toBe('189');
+      expect(factOf(key, 'Najlepsze miejsce w PK')).toBe('50');
+    }
+  });
 });

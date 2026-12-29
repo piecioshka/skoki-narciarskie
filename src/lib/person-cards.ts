@@ -8,6 +8,7 @@ import { formatThousands } from './hills';
 import { getNationFlag, getNationName } from './links';
 import { getNations, type AthleteSummary } from './nations';
 import { getBirthDate, toLooseKey, toPersonKey } from './people';
+import type { StandingsRow } from './schema';
 import { getSeasons } from './seasons';
 import {
   getAllTeams,
@@ -34,6 +35,7 @@ export interface PersonCard {
 
 /** What an athlete reached in the overall standings of the Continental Cup. */
 interface ContinentalSummary {
+  /** The latest one. */
   nation: string;
   bestRank: number;
   points: number;
@@ -109,12 +111,12 @@ function addStandingsAthletes(drafts: Drafts): void {
 function summarizeContinentalCup(): Map<number, ContinentalSummary> {
   const summaries = new Map<number, ContinentalSummary>();
 
-  // Newest season first, so the first row met has the latest nation.
   for (const seasonId of getStandingsSeasons('continental-cup')) {
     for (const row of getStandings(seasonId, 'continental-cup')?.rows ?? []) {
       const known = summaries.get(row.fisCompetitorId);
 
       summaries.set(row.fisCompetitorId, {
+        // Newest season first, so the first row met has the latest nation.
         nation: known?.nation ?? row.nation,
         bestRank: Math.min(known?.bestRank ?? row.rank, row.rank),
         points: (known?.points ?? 0) + row.points,
@@ -124,18 +126,49 @@ function summarizeContinentalCup(): Map<number, ContinentalSummary> {
   return summaries;
 }
 
+/** FIS ids of one person: an athlete who changed nations may have two. */
+function groupIdsByPerson(rows: StandingsRow[]): Map<number, Set<number>> {
+  const idsByName = new Map<string, Set<number>>();
+  const groups = new Map<number, Set<number>>();
+
+  for (const row of rows) {
+    const id = row.fisCompetitorId;
+    const name = toLooseKey(toPersonKey(`${row.givenName} ${row.familyName}`));
+    const merged = new Set([
+      id,
+      ...(idsByName.get(name) ?? []),
+      ...(groups.get(id) ?? []),
+    ]);
+
+    idsByName.set(name, merged);
+    for (const member of merged) {
+      groups.set(member, merged);
+    }
+  }
+  return groups;
+}
+
 /** Runs after the World Cup, whose nation and FIS id take precedence. */
 function addContinentalAthletes(drafts: Drafts): void {
   const summaries = summarizeContinentalCup();
+  const rows = getStandingsSeasons('continental-cup').flatMap(
+    (seasonId) => getStandings(seasonId, 'continental-cup')?.rows ?? [],
+  );
+  const groups = groupIdsByPerson(rows);
 
-  for (const seasonId of getStandingsSeasons('continental-cup')) {
-    for (const row of getStandings(seasonId, 'continental-cup')?.rows ?? []) {
-      const draft = draftOf(drafts, `${row.givenName} ${row.familyName}`);
+  for (const row of rows) {
+    const draft = draftOf(drafts, `${row.givenName} ${row.familyName}`);
+    const own = [...(groups.get(row.fisCompetitorId) ?? [])].flatMap(
+      (id) => summaries.get(id) ?? [],
+    );
 
-      draft.fisCompetitorId ??= row.fisCompetitorId;
-      draft.continental ??= summaries.get(draft.fisCompetitorId);
-      draft.nation ??= draft.continental?.nation ?? row.nation;
-    }
+    draft.fisCompetitorId ??= row.fisCompetitorId;
+    draft.continental ??= {
+      nation: summaries.get(row.fisCompetitorId)?.nation ?? row.nation,
+      bestRank: Math.min(...own.map((item) => item.bestRank)),
+      points: own.reduce((sum, item) => sum + item.points, 0),
+    };
+    draft.nation ??= draft.continental.nation;
   }
 }
 
