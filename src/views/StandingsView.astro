@@ -48,7 +48,7 @@ const hasNationsCup =
       route={(id) => ({ name: 'standings', seasonId: id, cup })}
     />
     {hasRows ? (
-      <StandingsTable standings={standings} />
+      <StandingsTable standings={standings} cup={cup} />
     ) : (
       <p class="notice">{dict.standingsEmpty}</p>
     )}

@@ -1,8 +1,9 @@
 import { getCareer } from './careers';
 import { toPersonKey } from './people';
-import type { CompetitionKind } from './schema';
+import type { CompetitionKind, Cup } from './schema';
 import { getSeasons } from './seasons';
 import { getStandings, getStandingsSeasons } from './standings';
+import { getBuildNow } from './timing';
 import { getTournaments } from './tournaments';
 
 export interface AthleteSummary {
@@ -11,10 +12,10 @@ export interface AthleteSummary {
   seasons: number;
   firstSeason: string;
   lastSeason: string;
-  /** World Cup points summed over every season in the standings data. */
+  /** Points of the cup summed over every season in the standings data. */
   points: number;
   bestRank: number;
-  /** Overall World Cup titles. */
+  /** Overall titles of the cup, without the running season. */
   titles: number;
   /** Top-three finishes in the overall standings. */
   overallPodiums: number;
@@ -45,7 +46,7 @@ export interface SeasonSquad {
 
 export interface NationSummary {
   nation: string;
-  /** Athletes with World Cup points in each season, newest season first. */
+  /** Athletes with points of the cup in each season, newest season first. */
   squads: SeasonSquad[];
   points: number;
   titles: number;
@@ -55,13 +56,27 @@ export interface NationSummary {
 
 const TEAM_KINDS: CompetitionKind[] = ['team', 'super-team', 'mixed-team'];
 
-function collectAthletes(): Map<string, Map<number, AthleteSummary>> {
+/** The newest season while it lasts: its leader has not won anything yet. */
+function getRunningSeason(cup: Cup): string | undefined {
+  const [season] = getSeasons(cup);
+  const today = getBuildNow().toISOString().slice(0, 10);
+
+  return season?.events.some((event) =>
+    event.competitions.some((competition) => competition.date >= today),
+  )
+    ? season.id
+    : undefined;
+}
+
+function collectAthletes(cup: Cup): Map<string, Map<number, AthleteSummary>> {
   const nations = new Map<string, Map<number, AthleteSummary>>();
+
+  const running = getRunningSeason(cup);
 
   // Oldest season first, so `firstSeason` and the latest spelling of a name
   // fall out of the iteration order.
-  for (const seasonId of [...getStandingsSeasons()].reverse()) {
-    for (const row of getStandings(seasonId)?.rows ?? []) {
+  for (const seasonId of [...getStandingsSeasons(cup)].reverse()) {
+    for (const row of getStandings(seasonId, cup)?.rows ?? []) {
       const athletes =
         nations.get(row.nation) ?? new Map<number, AthleteSummary>();
       const known = athletes.get(row.fisCompetitorId);
@@ -75,7 +90,9 @@ function collectAthletes(): Map<string, Map<number, AthleteSummary>> {
         lastSeason: seasonId,
         points: (known?.points ?? 0) + row.points,
         bestRank: Math.min(known?.bestRank ?? row.rank, row.rank),
-        titles: (known?.titles ?? 0) + (row.rank === 1 ? 1 : 0),
+        titles:
+          (known?.titles ?? 0) +
+          (row.rank === 1 && seasonId !== running ? 1 : 0),
         overallPodiums: (known?.overallPodiums ?? 0) + (row.rank <= 3 ? 1 : 0),
         tournamentWins: known?.tournamentWins ?? [],
         wins: known?.wins ?? 0,
@@ -117,9 +134,9 @@ function addCompetitionResults(athletes: AthleteSummary[]): void {
   }
 }
 
-function collectSquads(nation: string): SeasonSquad[] {
-  return getStandingsSeasons().flatMap((seasonId) => {
-    const athletes = (getStandings(seasonId)?.rows ?? [])
+function collectSquads(nation: string, cup: Cup): SeasonSquad[] {
+  return getStandingsSeasons(cup).flatMap((seasonId) => {
+    const athletes = (getStandings(seasonId, cup)?.rows ?? [])
       .filter((row) => row.nation === nation)
       .map((row) => ({
         name: `${row.givenName} ${row.familyName}`,
@@ -132,8 +149,8 @@ function collectSquads(nation: string): SeasonSquad[] {
   });
 }
 
-function collectTeamResults(nation: string): TeamResult[] {
-  return getSeasons().flatMap((season) =>
+function collectTeamResults(nation: string, cup: Cup): TeamResult[] {
+  return getSeasons(cup).flatMap((season) =>
     season.events.flatMap((event) =>
       event.competitions
         .filter((competition) => TEAM_KINDS.includes(competition.kind))
@@ -153,34 +170,40 @@ function collectTeamResults(nation: string): TeamResult[] {
   );
 }
 
-let cache: NationSummary[] | undefined;
+const cache = new Map<Cup, NationSummary[]>();
 
 /** Every nation with at least one athlete in the standings, best first. */
-export function getNations(): NationSummary[] {
-  if (cache) {
-    return cache;
+export function getNations(cup: Cup = 'world-cup'): NationSummary[] {
+  const cached = cache.get(cup);
+
+  if (cached) {
+    return cached;
   }
 
-  const all = [...collectAthletes()].map(([nation, byId]) => {
+  const all = [...collectAthletes(cup)].map(([nation, byId]) => {
     const athletes = [...byId.values()];
 
-    addTournamentWins(athletes);
-    addCompetitionResults(athletes);
+    // Tournaments and the career podiums of FIS belong to the World Cup.
+    if (cup === 'world-cup') {
+      addTournamentWins(athletes);
+      addCompetitionResults(athletes);
+    }
     athletes.sort((a, b) => b.points - a.points);
     return {
       nation,
       points: athletes.reduce((sum, item) => sum + item.points, 0),
       titles: athletes.reduce((sum, item) => sum + item.titles, 0),
       athletes,
-      squads: collectSquads(nation),
-      teamResults: collectTeamResults(nation).sort((a, b) =>
+      squads: collectSquads(nation, cup),
+      teamResults: collectTeamResults(nation, cup).sort((a, b) =>
         b.date.localeCompare(a.date),
       ),
     };
   });
 
-  cache = all.sort((a, b) => b.points - a.points);
-  return cache;
+  all.sort((a, b) => b.points - a.points);
+  cache.set(cup, all);
+  return all;
 }
 
 export const CONTINENTS = ['europe', 'asia', 'north-america'] as const;

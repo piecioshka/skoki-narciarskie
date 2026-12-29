@@ -134,6 +134,44 @@ test.describe('continental cup', () => {
     await expect(card).toContainText('Najlepsze miejsce w PK');
   });
 
+  test('has only links that stay in the cup', async ({ page }) => {
+    await page.goto(`${ROOT}/`);
+
+    const links = page.locator('.topbar__nav-link');
+
+    await expect(links).toHaveText([
+      'Terminarz',
+      'Klasyfikacja',
+      'Reprezentacje',
+    ]);
+    for (const link of await links.all()) {
+      await expect(link).toHaveAttribute('href', /\/puchar-kontynentalny\//);
+    }
+  });
+
+  test('has pages of nations with their athletes', async ({ page }) => {
+    await page.goto(`${ROOT}/kraje/`);
+    await expect(
+      page.getByText('Punkty Pucharu Kontynentalnego'),
+    ).toBeVisible();
+    await page.getByRole('link', { name: 'Polska' }).first().click();
+    await expect(page).toHaveURL(`${ROOT}/kraje/pol/`);
+    await expect(page.locator('#cup-select option:checked')).toHaveText(
+      'Puchar Kontynentalny',
+    );
+    await expect(
+      page
+        .locator('section[aria-labelledby="athletes-title"] .table__row', {
+          hasText: 'Aleksander Zniszczol',
+        })
+        .locator('td')
+        .last(),
+    ).toHaveText('1');
+    // The other cup has the same nation.
+    await chooseCup(page, 'Puchar Świata');
+    await expect(page).toHaveURL(/:\d+\/kraje\/pol\/$/);
+  });
+
   test('leads from the standings only to existing nation pages', async ({
     page,
     request,

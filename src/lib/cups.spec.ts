@@ -4,6 +4,7 @@ import { switchCup } from './cups';
 const seasons = {
   schedule: ['2026-2027', '2025-2026'],
   standings: ['2026-2027'],
+  nations: ['POL'],
 };
 
 describe('switchCup', () => {
@@ -34,6 +35,20 @@ describe('switchCup', () => {
         seasons,
       ),
     ).toEqual({ name: 'season', seasonId: '2025-2026', cup: 'world-cup' });
+  });
+
+  it('keeps a nation the other cup has, or leads to the list of nations', () => {
+    const cup = 'continental-cup';
+
+    expect(switchCup({ name: 'nation', nation: 'POL' }, cup, seasons)).toEqual({
+      name: 'nation',
+      nation: 'POL',
+      cup,
+    });
+    expect(switchCup({ name: 'nation', nation: 'GRE' }, cup, seasons)).toEqual({
+      name: 'nations',
+      cup,
+    });
   });
 
   it('falls back to the home page of the cup', () => {

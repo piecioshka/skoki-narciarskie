@@ -1,0 +1,17 @@
+---
+import { getNations, type NationSummary } from '../../../../lib/nations';
+import NationView from '../../../../views/NationView.astro';
+
+export function getStaticPaths() {
+  return getNations('continental-cup').map((summary) => ({
+    params: { nation: summary.nation.toLowerCase() },
+    props: { summary },
+  }));
+}
+
+interface Props {
+  summary: NationSummary;
+}
+---
+
+<NationView summary={Astro.props.summary} cup="continental-cup" />

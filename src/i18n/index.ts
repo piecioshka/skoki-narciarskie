@@ -124,14 +124,15 @@ interface Dictionary {
   license: string;
   nationsTitle: string;
   squadBySeason: string;
-  squadLead: string;
+  squadLeads: Record<Cup, string>;
   chooseSeason: string;
   overallRank: string;
   groupByContinent: string;
   continents: Record<'europe' | 'asia' | 'north-america', string>;
   shortcutNations: string;
-  nationsLead: (range: string) => string;
-  nationLead: (range: string) => string;
+  nationsLead: (range: string, cup: Cup) => string;
+  nationLead: (range: string, cup: Cup) => string;
+  overallWins: string;
   crystalGlobes: string;
   seasonsCount: string;
   bestRank: string;
@@ -266,6 +267,11 @@ interface Dictionary {
     schedule: string;
   };
 }
+
+const CUP_GENITIVE: Record<Cup, string> = {
+  'world-cup': 'Pucharu Świata',
+  'continental-cup': 'Pucharu Kontynentalnego',
+};
 
 export const dict: Dictionary = {
   siteName: 'Skoki narciarskie',
@@ -416,8 +422,12 @@ export const dict: Dictionary = {
   license: 'Licencja',
   nationsTitle: 'Reprezentacje',
   squadBySeason: 'Kadra',
-  squadLead:
-    'Zawodnicy, którzy w wybranym sezonie zdobyli punkty Pucharu Świata.',
+  squadLeads: {
+    'world-cup':
+      'Zawodnicy, którzy w wybranym sezonie zdobyli punkty Pucharu Świata.',
+    'continental-cup':
+      'Zawodnicy, którzy w wybranym sezonie zdobyli punkty Pucharu Kontynentalnego.',
+  },
   chooseSeason: 'Sezon',
   overallRank: 'Miejsce w klasyfikacji',
   groupByContinent: 'Grupuj według kontynentu',
@@ -427,10 +437,11 @@ export const dict: Dictionary = {
     'north-america': 'Ameryka Północna',
   },
   shortcutNations: 'Reprezentacje',
-  nationsLead: (range) =>
-    `Punkty Pucharu Świata zdobyte przez zawodników każdego kraju w sezonach ${range}.`,
-  nationLead: (range) =>
-    `Punkty z klasyfikacji generalnej Pucharu Świata zsumowane z sezonów ${range}.`,
+  nationsLead: (range, cup) =>
+    `Punkty ${CUP_GENITIVE[cup]} zdobyte przez zawodników każdego kraju w sezonach ${range}.`,
+  nationLead: (range, cup) =>
+    `Punkty z klasyfikacji generalnej ${CUP_GENITIVE[cup]} zsumowane z sezonów ${range}.`,
+  overallWins: 'Zwycięstwa w klasyfikacji',
   crystalGlobes: 'Kryształowe Kule',
   seasonsCount: 'Sezony',
   bestRank: 'Najlepsze miejsce',

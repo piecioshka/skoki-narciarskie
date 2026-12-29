@@ -14,7 +14,8 @@ import {
   url,
 } from '../lib/paths';
 import { CUPS, switchCup } from '../lib/cups';
-import { cupOf, NAV, routePath, sectionOf, type Route } from '../lib/routes';
+import { cupOf, navOf, routePath, sectionOf, type Route } from '../lib/routes';
+import { getNations } from '../lib/nations';
 import { getCurrentSeason, getSeasons } from '../lib/seasons';
 import { getStandingsSeasons } from '../lib/standings';
 import { buildStartAlerts } from '../lib/start-alerts';
@@ -45,11 +46,12 @@ const cupLinks = CUPS.map((item) => ({
       : switchCup(route, item, {
           schedule: getSeasons(item).map(({ id }) => id),
           standings: getStandingsSeasons(item),
+          nations: getNations(item).map(({ nation }) => nation),
         }),
   ),
 }));
 const navTexts = { dict, rules };
-const navLinks = NAV.map((item) => ({
+const navLinks = navOf(cup).map((item) => ({
   id: `${item.section}-link`,
   section: item.section,
   key: item.shortcut,

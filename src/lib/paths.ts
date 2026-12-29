@@ -72,12 +72,12 @@ export function creditsPath(): string {
   return routeUrl({ name: 'credits' });
 }
 
-export function nationsPath(): string {
-  return routeUrl({ name: 'nations' });
+export function nationsPath(cup: Cup = 'world-cup'): string {
+  return routeUrl({ name: 'nations', cup });
 }
 
-export function nationPath(nation: string): string {
-  return routeUrl({ name: 'nation', nation });
+export function nationPath(nation: string, cup: Cup = 'world-cup'): string {
+  return routeUrl({ name: 'nation', nation, cup });
 }
 
 export function countdownPath(): string {

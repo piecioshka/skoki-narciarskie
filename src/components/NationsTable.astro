@@ -4,17 +4,19 @@ import { formatThousands } from '../lib/hills';
 import { getNationFlag, getNationName } from '../lib/links';
 import { getNations, type NationSummary } from '../lib/nations';
 import { nationPath } from '../lib/paths';
+import type { Cup } from '../lib/schema';
 import SortButton from './SortButton.astro';
 
 interface Props {
   nations: NationSummary[];
+  cup: Cup;
 }
 
-const { nations } = Astro.props;
-// The place among all countries by World Cup points, also in a table that
+const { nations, cup } = Astro.props;
+// The place among all countries by points of the cup, also in a table that
 // shows only one continent.
 const ranks = new Map(
-  getNations().map((item, index) => [item.nation, index + 1]),
+  getNations(cup).map((item, index) => [item.nation, index + 1]),
 );
 ---
 
@@ -38,7 +40,7 @@ const ranks = new Map(
         <th class="table__cell table__cell--number" scope="col">
           <SortButton
             sortKey="titles"
-            label={dict.crystalGlobes}
+            label={cup === 'world-cup' ? dict.crystalGlobes : dict.overallWins}
             hint={dict.sort}
             first="descending"
           />
@@ -69,7 +71,7 @@ const ranks = new Map(
             {ranks.get(nation.nation)}
           </td>
           <td class="table__cell">
-            <a class="table__link" href={nationPath(nation.nation)}>
+            <a class="table__link" href={nationPath(nation.nation, cup)}>
               {`${getNationFlag(nation.nation)} ${getNationName(nation.nation)}`}
             </a>
           </td>

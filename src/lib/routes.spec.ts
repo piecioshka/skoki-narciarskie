@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { NAV, routePath, sectionOf, withBase, type Route } from './routes';
+import {
+  cupOf,
+  NAV,
+  navOf,
+  routePath,
+  sectionOf,
+  withBase,
+  type Route,
+} from './routes';
 
 describe('routePath', () => {
   it.each<[Route, string]>([
@@ -103,6 +111,25 @@ describe('sectionOf', () => {
   it('marks the landing page of every nav entry as its own section', () => {
     for (const entry of NAV) {
       expect(sectionOf(entry.route('2026-2027'))).toBe(entry.section);
+    }
+  });
+});
+
+describe('navOf', () => {
+  it('gives the Continental Cup only the sections it has', () => {
+    expect(navOf('continental-cup').map((entry) => entry.section)).toEqual([
+      'schedule',
+      'standings',
+      'nations',
+    ]);
+    expect(navOf('world-cup')).toEqual(NAV);
+  });
+
+  it('keeps every link in the chosen cup', () => {
+    for (const entry of navOf('continental-cup')) {
+      expect(cupOf(entry.route('2026-2027', 'continental-cup'))).toBe(
+        'continental-cup',
+      );
     }
   });
 });

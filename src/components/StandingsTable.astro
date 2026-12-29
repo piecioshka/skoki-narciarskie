@@ -10,15 +10,16 @@ import { getBirthDate } from '../lib/people';
 import { getCurrentSeason } from '../lib/seasons';
 import { getAge } from '../lib/time';
 import { getBuildNow } from '../lib/timing';
-import type { Standings } from '../lib/schema';
+import type { Cup, Standings } from '../lib/schema';
 
 interface Props {
   standings: Standings;
+  cup: Cup;
 }
 
-const { standings } = Astro.props;
-// Only nations with World Cup points have a page.
-const nationPages = new Set(getNations().map(({ nation }) => nation));
+const { standings, cup } = Astro.props;
+// Only nations with points of the cup have a page.
+const nationPages = new Set(getNations(cup).map(({ nation }) => nation));
 // A running season shows the age of today (the page script keeps it current);
 // a finished one the age at its end, on 31 March.
 const isCurrent = standings.season === getCurrentSeason().id;
@@ -111,7 +112,7 @@ const ages = standings.rows.map((row) => {
           </td>
           <td class="table__cell">
             {nationPages.has(row.nation) ? (
-              <a class="table__link" href={nationPath(row.nation)}>
+              <a class="table__link" href={nationPath(row.nation, cup)}>
                 {`${getNationFlag(row.nation)} ${row.nation}`}
               </a>
             ) : (

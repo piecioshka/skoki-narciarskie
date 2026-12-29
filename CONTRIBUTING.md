@@ -68,7 +68,7 @@ Trasy:
 - `/[sezon]/klasyfikacja/` - klasyfikacja generalna
 - `/[sezon]/puchar-narodow/` - Puchar Narodów
 - `/[sezon]/galeria/` - galeria odręcznych programów
-- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/klasyfikacja/` i `[sezon]/kalendarz.ics`
+- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/klasyfikacja/`, `[sezon]/kalendarz.ics`, `kraje/` i `kraje/[kod]/`
 - `/turnieje/` i `/turnieje/[slug]/` - lista i profile turniejów
 - `/skocznie/` i `/skocznie/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
 - `/skocznie/porownanie/` - tabela porównania parametrów technicznych wszystkich skoczni (sortowanie po kolumnach, największa wartość w kolumnie pogrubiona)
@@ -141,6 +141,8 @@ Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko ty
 `npm run continental` odświeża bieżący sezon w `src/data/continental/seasons/<sezon>.json`: kalendarz, godziny, dokumenty, podia i Polaków z numerami startowymi. Format pliku jest ten sam co w Pucharze Świata, z polem `cup: "continental-cup"`. Zawody zakończone ponad trzy dni temu, które mają komplet podiów, zostają bez zmian i nie kosztują zapytań. Co godzinę robi to workflow `refresh-data.yml`.
 
 `npm run continental -- <sezon>` pobiera cały starszy sezon (jedno zapytanie na 3 sekundy, strony w `tmp/fis-cache/`). Plików nie edytuje się ręcznie: cały sezon pochodzi z FIS, a pisownię miast i strefy czasowe poprawia `src/lib/fis-continental.ts`.
+
+Górny pasek pokazuje tylko działy wybranego pucharu (`navOf` w `src/lib/routes.ts`, pole `cups`): Skocznie, Turnieje, Galeria i Zasady są tylko w Pucharze Świata. Reprezentacje mają oba puchary; w Kontynentalnym są bez kadr, trenerów, trofeów i podiów, bo te dane dotyczą Pucharu Świata.
 
 Puchar Kontynentalny nie ma stron z pełnymi wynikami, plakatu z odliczaniem, powiadomień ani nadawców. Nazwę skoczni pokazuje tylko wtedy, gdy `hills.json` ma w tym mieście skocznię tego samego typu (normalna albo duża).
 

@@ -19,8 +19,8 @@ export type Route =
   | { name: 'hills' }
   | { name: 'hills-compare' }
   | { name: 'hill'; slug: string }
-  | { name: 'nations' }
-  | { name: 'nation'; nation: string }
+  | { name: 'nations'; cup?: Cup }
+  | { name: 'nation'; nation: string; cup?: Cup }
   | { name: 'nations-cup'; seasonId: string }
   | { name: 'rules' }
   | { name: 'credits' }
@@ -80,9 +80,9 @@ export function routePath(route: Route): string {
     case 'hill':
       return `/skocznie/${route.slug}/`;
     case 'nations':
-      return '/kraje/';
+      return `${cupPrefix(route.cup)}/kraje/`;
     case 'nation':
-      return `/kraje/${route.nation.toLowerCase()}/`;
+      return `${cupPrefix(route.cup)}/kraje/${route.nation.toLowerCase()}/`;
     case 'nations-cup':
       return `/${route.seasonId}/puchar-narodow/`;
     case 'rules':
@@ -145,6 +145,8 @@ interface NavTexts {
 
 interface NavEntry {
   section: NavSection;
+  /** The cups that have the section; without the field both do. */
+  cups?: readonly Cup[];
   /** Key that follows the link, listed in the `?` cheat sheet. */
   shortcut: string;
   /**
@@ -155,6 +157,8 @@ interface NavEntry {
   label: (texts: NavTexts) => string;
   hint: (texts: NavTexts) => string;
 }
+
+const WORLD_CUP_ONLY: readonly Cup[] = ['world-cup'];
 
 /** The top bar sections in display order. */
 export const NAV: readonly NavEntry[] = [
@@ -183,12 +187,13 @@ export const NAV: readonly NavEntry[] = [
   {
     section: 'nations',
     shortcut: 'n',
-    route: () => ({ name: 'nations' }),
+    route: (_seasonId, cup) => ({ name: 'nations', ...(cup && { cup }) }),
     label: ({ dict }) => dict.nationsTitle,
     hint: ({ dict }) => dict.shortcutNations,
   },
   {
     section: 'hills',
+    cups: WORLD_CUP_ONLY,
     shortcut: 'k',
     route: () => ({ name: 'hills' }),
     label: ({ dict }) => dict.navHills,
@@ -196,6 +201,7 @@ export const NAV: readonly NavEntry[] = [
   },
   {
     section: 'tournaments',
+    cups: WORLD_CUP_ONLY,
     shortcut: 'u',
     route: () => ({ name: 'tournaments' }),
     label: ({ dict }) => dict.navTournaments,
@@ -203,6 +209,7 @@ export const NAV: readonly NavEntry[] = [
   },
   {
     section: 'gallery',
+    cups: WORLD_CUP_ONLY,
     shortcut: 'g',
     route: (seasonId) => ({ name: 'gallery', seasonId }),
     label: ({ dict }) => dict.navGallery,
@@ -210,9 +217,15 @@ export const NAV: readonly NavEntry[] = [
   },
   {
     section: 'rules',
+    cups: WORLD_CUP_ONLY,
     shortcut: 'z',
     route: () => ({ name: 'rules' }),
     label: ({ rules }) => rules.nav,
     hint: ({ rules }) => rules.title,
   },
 ];
+
+/** The sections a cup has: a link never leads out of the chosen cup. */
+export function navOf(cup: Cup): readonly NavEntry[] {
+  return NAV.filter((entry) => entry.cups?.includes(cup) ?? true);
+}
