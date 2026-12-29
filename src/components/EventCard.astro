@@ -22,7 +22,9 @@ const { season, event, class: className } = Astro.props;
 const range = getEventRange(event);
 const dates =
   range.start === range.end ? range.start : `${range.start} - ${range.end}`;
-const hasSummary = hasEventSummary(event, getResults);
+// Only the World Cup has summary pages.
+const hasSummary =
+  season.cup === 'world-cup' && hasEventSummary(event, getResults);
 ---
 
 <li

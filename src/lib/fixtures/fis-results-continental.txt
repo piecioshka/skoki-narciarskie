@@ -1,0 +1,64 @@
+                               FIS CONTINENTAL CUP SKI JUMPING MEN
+                               1st FIS Continental Cup Competition                                                                         WED 09 DEC 2026
+                               Lahti (FIN)                                                                                                          Start Time 10:00
+                               NORMAL HILL INDIVIDUAL                                                                                               End Time 11:20
+
+
+                                                                                                                                                                 REVISED
+                                                                               OFFICIAL RESULTS                                                               WED 09 DEC 16:10
+Hill Data / Calculation
+  HILL-SIZE / (95%)                                             100m (95m)                                    GATE FACTOR                                                        7.00 points per m
+  K-POINT                                                               90m                                   WIND FACTORS - HEAD / TAIL                               8.00 / 12.00 points per m/s
+  METER VALUE                                               2.0 points per m
+
+                NAME                                     NSA SPEED        DISTANCE                  JUDGES MARKS                 GATE / WIND COMPENSATION                  ROUND
+ RANK BIB                                                                                                                                                                                 TOTAL
+                CLUB                           DATE OF BIRTH    [km/h]         [m] POINTS   A   B     C   D      E   POINTS GATE           POINTS     [m/s] POINTS TOTAL RANK
+
+                MUELLER Markus                           AUT      84.1    111.0       70.8 17.5 18.0 18.0 18.5 18.5         54.5 5                 -4.8     1.05     -11.0   109.5     10.
+     6.    56
+                SG Klagenfurt                      17 JUL 2002    84.6    112.0       72.6 18.5 18.0 18.0 18.0 18.0         54.0 6➔©5               4.5     0.81      -8.5   122.6      7.
+                                                                                                                                                                                             232.1
+                KAHOFER Timon-Pascal                    GER      87.1 130.5          78.9 17.0 17.0 16.5 18.0 17.0     51.0 14                        1.11     -13.0   116.9     14.
+   24.     28
+                SC Oberstdorf                     10 MAR 1999    87.5 *121.0         61.8 12.0 8.0 10.5 8.5 8.0        27.0 14                        0.74      -8.7    80.1     27.
+                                                                                                                                                                                       197.0
+                                                                                 Not Qualified for Final Round
+                SVENNINGSEN-FJELD Odd Harald NOR                      87.7    92.0    46.0 16.0 16.0 16.0 17.0 16.0        48.0 27                     -0.88     11.1   105.1   44.
+   44.     29
+                Raufoss hopp                          02 FEB 2007
+                                                                                                                                                                                      105.1
+Disqualified (DSQ)
+           3 TRUNZ Felix                                  SUI     YC 1st round: Suit - Leg length -10 mm | SCE C 4.4.6
+          25 WASSER Yanick                                SUI     YC Suit - Leg length -7 mm | SCE C 4.4.6
+          28 KALINKIN Daniil                             KAZ      YC 1st round: Suit - Leg length -10 mm | SCE C 4.4.6
+          29 SONG Qiwu                                   CHN      YC 1st round: Gloves - Construction | SCE C 12.2.1
+          44 YAMAMOTO RYOTA                               JPN     YC Ski jumping fabric - Permeability | SCE C 4.3.2
+Did not start (DNS)
+          33 CAI Wanshan                                 CHN          1st round
+
+
+
+09 DEC 2026 / Lahti (FIN) / 388
+Timing and Data Service by EWOXX                                                      fis-ski.com
+----------------------------------_73C3 v1.1                              Report Created WED 09 DEC 2026 16:14                                                               Page 2 / 3
+                             FIS CONTINENTAL CUP SKI JUMPING MEN
+                             1st FIS Continental Cup Competition                                                                                     WED 09 DEC 2026
+                             Lahti (FIN)                                                                                                                     Start Time 10:00
+                             NORMAL HILL INDIVIDUAL                                                                                                           End Time 11:20
+
+
+                                                                                                                                                                        REVISED
+                                                                                  OFFICIAL RESULTS                                                                   WED 09 DEC 16:10
+Not permitted to start (NPS)
+          10 DZHAFAROV Zakhir                                   AZE      RC 1st round: Suit - Crotch control | SCE C 4.4.7
+
+FIS Race Committee / Jury                                                                                                        Judges
+  COORDINATOR                                                       SCHOEDLER Berni (FIS)                                        A     LAUE Matt (USA)
+  TD                                                                GROS Jelko (SLO)                                 RC          B     ROENNINGEN Martin (NOR)
+  CHIEF OF COMPETITION                                              TERVAHARTIALA Janne (FIN)                        RC          C     MARKVARDT Ago (EST)
+  TD ASSISTANT                                                      NADARKIEWICZ Renata (POL)                        RC          D     STUB-NYBELIUS Marit (SWE)
+  EQUIPMENT CONTROL                                                 FREDRIKSEN Fritz (FIS)                                       E     OUNILA Tiiu (FIN)
+
+Competition / Weather Information
+                                                          BASE VALUES                                                     TEMPERATURES [°C]        HUMIDITY            TANGENTIAL WIND [m/s]

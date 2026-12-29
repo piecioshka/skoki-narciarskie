@@ -1,13 +1,16 @@
-// Downloads the result PDFs of every finished competition of a season
-// ("Official Results", "Qualification Results" and the two standings printed
-// after a competition), reads them with `pdftotext` and writes the full
+// Downloads the result PDFs of every finished competition of a season in both
+// cups ("Official Results", "Qualification Results" and the two standings
+// printed after a competition), reads them with `pdftotext` and writes the full
 // results to src/data/results/<season>/<fisRaceId>.json. Official trainings
 // have no race id and go to src/data/trainings/<season>/<event>-<date>.json.
+// The Continental Cup goes to src/data/continental/results/<season>/, without
+// the standings.
 // Usage: npm run results -- [season]
 // Needs `pdftotext` (poppler) in PATH. A competition is read again only when
 // FIS replaces its results PDF.
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { basename } from 'node:path';
 import {
   REQUEST_GAP_MS,
   RETRY_WAIT_MS,
@@ -21,13 +24,18 @@ import {
   parseTeamResults,
 } from '../src/lib/fis-results.ts';
 import { parseTraining } from '../src/lib/fis-training.ts';
-import { latestSeason, SEASONS_DIR } from '../src/lib/season-files.ts';
+import {
+  CONTINENTAL_SEASONS_DIR,
+  latestSeason,
+  SEASONS_DIR,
+} from '../src/lib/season-files.ts';
 import {
   competitionResultsSchema,
   seasonSchema,
   trainingResultsSchema,
   type Competition,
   type CompetitionResults,
+  type Cup,
 } from '../src/lib/schema.ts';
 import { writeJson } from '../src/lib/write-json.ts';
 
@@ -43,13 +51,16 @@ if (!/^\d{4}-\d{4}$/.test(season)) {
   throw new Error(`Season must look like 2026-2027, got: ${season}`);
 }
 
-const resultsDir = new URL(`../src/data/results/${season}/`, import.meta.url);
+const CUPS = [
+  { seasonsDir: SEASONS_DIR, results: '../src/data/results/' },
+  {
+    seasonsDir: CONTINENTAL_SEASONS_DIR,
+    results: '../src/data/continental/results/',
+  },
+];
 const trainingsDir = new URL(
   `../src/data/trainings/${season}/`,
   import.meta.url,
-);
-const data = seasonSchema.parse(
-  JSON.parse(readFileSync(new URL(`${season}.json`, SEASONS_DIR), 'utf8')),
 );
 let requested = false;
 
@@ -110,10 +121,14 @@ async function readResults(
   competition: Competition,
   fisRaceId: number,
   sourceUrl: string,
+  cup: Cup,
 ): Promise<CompetitionResults> {
   const text = await pdfText(sourceUrl);
-  const cupUrl = documentUrl(competition, ['World Cup Standing']);
-  const nationsUrl = documentUrl(competition, ['Nations Cup Standing']);
+  // The standings after a competition feed the World Cup summary pages only.
+  const standingUrl = (label: string): string | undefined =>
+    cup === 'world-cup' ? documentUrl(competition, [label]) : undefined;
+  const cupUrl = standingUrl('World Cup Standing');
+  const nationsUrl = standingUrl('Nations Cup Standing');
   const isTeam = TEAM_KINDS.includes(competition.kind);
   const rows = isTeam ? parseTeamResults(text) : parseIndividualResults(text);
 
@@ -152,54 +167,67 @@ async function updateTraining(file: URL, sourceUrl: string): Promise<boolean> {
 }
 
 mkdirSync(PDF_CACHE, { recursive: true });
-mkdirSync(resultsDir, { recursive: true });
 mkdirSync(trainingsDir, { recursive: true });
 
 let written = 0;
 
-for (const event of data.events) {
-  for (const competition of event.competitions) {
-    const isTraining = competition.kind === 'training';
-    const sourceUrl = documentUrl(
-      competition,
-      isTraining ? [TRAINING_LABEL] : RESULT_LABELS,
-    );
-    const { fisRaceId } = competition;
+for (const { seasonsDir, results } of CUPS) {
+  const seasonFile = new URL(`${season}.json`, seasonsDir);
 
-    if (!sourceUrl || (fisRaceId === null && !isTraining)) {
-      continue;
-    }
-    try {
-      if (isTraining || fisRaceId === null) {
-        const file = new URL(
-          `${event.slug}-${competition.date}.json`,
-          trainingsDir,
-        );
+  if (!existsSync(seasonFile)) {
+    console.log(`${basename(seasonFile.pathname)}: no such season, skipped`);
+    continue;
+  }
 
-        if (await updateTraining(file, sourceUrl)) {
-          written += 1;
-          console.log(`${event.slug} training ${competition.date}`);
+  const data = seasonSchema.parse(JSON.parse(readFileSync(seasonFile, 'utf8')));
+  const resultsDir = new URL(`${results}${season}/`, import.meta.url);
+
+  mkdirSync(resultsDir, { recursive: true });
+
+  for (const event of data.events) {
+    for (const competition of event.competitions) {
+      const isTraining = competition.kind === 'training';
+      const sourceUrl = documentUrl(
+        competition,
+        isTraining ? [TRAINING_LABEL] : RESULT_LABELS,
+      );
+      const { fisRaceId } = competition;
+
+      if (!sourceUrl || (fisRaceId === null && !isTraining)) {
+        continue;
+      }
+      try {
+        if (isTraining || fisRaceId === null) {
+          const file = new URL(
+            `${event.slug}-${competition.date}.json`,
+            trainingsDir,
+          );
+
+          if (await updateTraining(file, sourceUrl)) {
+            written += 1;
+            console.log(`${event.slug} training ${competition.date}`);
+          }
+          continue;
         }
-        continue;
-      }
 
-      const file = new URL(`${fisRaceId}.json`, resultsDir);
+        const file = new URL(`${fisRaceId}.json`, resultsDir);
 
-      if (readStored(file)?.sourceUrl === sourceUrl) {
-        continue;
+        if (readStored(file)?.sourceUrl === sourceUrl) {
+          continue;
+        }
+        await writeJson(
+          file,
+          await readResults(competition, fisRaceId, sourceUrl, data.cup),
+        );
+        written += 1;
+        console.log(`${event.slug} ${competition.kind} ${competition.date}`);
+      } catch (error) {
+        // One unreadable PDF must not stop the rest of the refresh.
+        console.error(
+          `${event.slug} ${competition.kind} ${competition.date}: ${String(error)}`,
+        );
+        process.exitCode = 1;
       }
-      await writeJson(
-        file,
-        await readResults(competition, fisRaceId, sourceUrl),
-      );
-      written += 1;
-      console.log(`${event.slug} ${competition.kind} ${competition.date}`);
-    } catch (error) {
-      // One unreadable PDF must not stop the rest of the refresh.
-      console.error(
-        `${event.slug} ${competition.kind} ${competition.date}: ${String(error)}`,
-      );
-      process.exitCode = 1;
     }
   }
 }

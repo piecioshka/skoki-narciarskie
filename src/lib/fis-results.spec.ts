@@ -108,6 +108,68 @@ describe('parseIndividualResults', () => {
   });
 });
 
+describe('parseIndividualResults of the Continental Cup', () => {
+  const athletes = parseIndividualResults(fixture('fis-results-continental'));
+
+  it('takes the bib and the rank from the line below the name', () => {
+    expect(athletes[0]).toMatchObject({
+      rank: 6,
+      bib: 56,
+      givenName: 'Markus',
+      familyName: 'Mueller',
+      nation: 'AUT',
+      club: 'SG Klagenfurt',
+      birthDate: '2002-07-17',
+      total: 232.1,
+      advanced: true,
+    });
+    // The coach lowered the gate for the second jump: "6➔©5".
+    expect(athletes[0]?.jumps.map(({ gate, rank }) => [gate, rank])).toEqual([
+      [5, 10],
+      [5, 7],
+    ]);
+  });
+
+  it('reads a jump with a fall, printed as "*121.0"', () => {
+    expect(athletes[1]).toMatchObject({ familyName: 'Kahofer', total: 197 });
+    expect(athletes[1]?.jumps.map(({ distance }) => distance)).toEqual([
+      130.5, 121,
+    ]);
+  });
+
+  it('reads a long name that touches the nation', () => {
+    expect(athletes[2]).toMatchObject({
+      rank: 44,
+      givenName: 'Odd Harald',
+      familyName: 'Svenningsen-Fjeld',
+      nation: 'NOR',
+      advanced: false,
+    });
+  });
+
+  it('reads who is out, also from a page without a table header', () => {
+    expect(
+      athletes
+        .slice(3)
+        .map(({ bib, givenName, familyName, status }) => [
+          bib,
+          `${givenName} ${familyName}`,
+          status,
+        ]),
+    ).toEqual([
+      [3, 'Felix Trunz', 'disqualified'],
+      [25, 'Yanick Wasser', 'disqualified'],
+      [28, 'Daniil Kalinkin', 'disqualified'],
+      [29, 'Qiwu Song', 'disqualified'],
+      [44, 'Ryota Yamamoto', 'disqualified'],
+      [33, 'Wanshan Cai', 'not-started'],
+      [10, 'Zakhir Dzhafarov', 'not-started'],
+    ]);
+    // The date in the page footer is nobody's birthday.
+    expect(athletes.slice(3).some(({ birthDate }) => birthDate)).toBe(false);
+  });
+});
+
 describe('parseTeamResults', () => {
   const teams = parseTeamResults(fixture('fis-results-team'));
 

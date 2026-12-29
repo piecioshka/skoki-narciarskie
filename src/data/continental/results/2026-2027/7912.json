@@ -1,0 +1,1935 @@
+{
+  "fisRaceId": 7912,
+  "sourceUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1e28cb83-a1d0-43a2-a0aa-a0573029155c.pdf",
+  "judges": [
+    {
+      "name": "Claudia Denifl",
+      "nation": "AUT"
+    },
+    {
+      "name": "Oliver Kathol",
+      "nation": "AUT"
+    },
+    {
+      "name": "Rico Parpan",
+      "nation": "SUI"
+    },
+    {
+      "name": "Marion Vettori",
+      "nation": "AUT"
+    },
+    {
+      "name": "Stefan Wolf",
+      "nation": "AUT"
+    }
+  ],
+  "athletes": [
+    {
+      "rank": 1,
+      "bib": 59,
+      "givenName": "Clemens",
+      "familyName": "Aigner",
+      "nation": "AUT",
+      "club": "SV Innsbruck-Bergisel-Tirol",
+      "birthDate": "1993-02-02",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 114,
+          "marks": [19, 19, 18.5, 18.5, 18.5],
+          "judgePoints": 56,
+          "gate": 5,
+          "gatePoints": 8.9,
+          "wind": 0.98,
+          "windPoints": -10.2,
+          "points": 130.9,
+          "rank": 2
+        },
+        {
+          "round": 2,
+          "speed": 86.1,
+          "distance": 118.5,
+          "marks": [17, 17.5, 17.5, 18, 18.5],
+          "judgePoints": 53,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.81,
+          "windPoints": -8.5,
+          "points": 133.3,
+          "rank": 1
+        }
+      ],
+      "total": 264.2,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 2,
+      "bib": 56,
+      "givenName": "Raffael",
+      "familyName": "Zimmermann",
+      "nation": "AUT",
+      "club": "Nordic Team Absam",
+      "birthDate": "2003-08-17",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.6,
+          "distance": 116.5,
+          "marks": [18, 18, 17.5, 18, 18.5],
+          "judgePoints": 54,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.52,
+          "windPoints": -5.4,
+          "points": 133.8,
+          "rank": 1
+        },
+        {
+          "round": 2,
+          "speed": 85.5,
+          "distance": 118.5,
+          "marks": [16, 15.5, 16, 16, 16],
+          "judgePoints": 48,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.74,
+          "windPoints": -7.7,
+          "points": 129.1,
+          "rank": 2
+        }
+      ],
+      "total": 262.9,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 3,
+      "bib": 43,
+      "givenName": "Domen",
+      "familyName": "Prevc",
+      "nation": "SLO",
+      "club": "Sk Triglav kranj",
+      "birthDate": "1999-06-04",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.2,
+          "distance": 113.5,
+          "marks": [18, 18, 18.5, 18, 19],
+          "judgePoints": 54.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.37,
+          "windPoints": -3.9,
+          "points": 125.9,
+          "rank": 3
+        },
+        {
+          "round": 2,
+          "speed": 85.7,
+          "distance": 112,
+          "marks": [18, 18, 19, 18, 18.5],
+          "judgePoints": 54.5,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.59,
+          "windPoints": -6.2,
+          "points": 125.4,
+          "rank": 6
+        }
+      ],
+      "total": 251.3,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 4,
+      "bib": 58,
+      "givenName": "Gregor",
+      "familyName": "Deschwanden",
+      "nation": "SUI",
+      "club": "Horw",
+      "birthDate": "1991-02-27",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 113,
+          "marks": [17.5, 17.5, 17.5, 17.5, 17.5],
+          "judgePoints": 52.5,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.92,
+          "windPoints": -9.6,
+          "points": 121.8,
+          "rank": 4
+        },
+        {
+          "round": 2,
+          "speed": 85.9,
+          "distance": 113,
+          "marks": [17.5, 17, 18, 18, 17],
+          "judgePoints": 52.5,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.43,
+          "windPoints": -4.5,
+          "points": 126.9,
+          "rank": 4
+        }
+      ],
+      "total": 248.7,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 5,
+      "bib": 46,
+      "givenName": "Ben",
+      "familyName": "Bayer",
+      "nation": "GER",
+      "club": "Vfl Pfullingen",
+      "birthDate": "2004-06-17",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.3,
+          "distance": 111.5,
+          "marks": [18.5, 18.5, 18, 18, 18.5],
+          "judgePoints": 55,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.61,
+          "windPoints": -6.4,
+          "points": 120.3,
+          "rank": 9
+        },
+        {
+          "round": 2,
+          "speed": 85.9,
+          "distance": 111.5,
+          "marks": [18, 18, 18.5, 18.5, 18],
+          "judgePoints": 54.5,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.31,
+          "windPoints": -3.2,
+          "points": 127.5,
+          "rank": 3
+        }
+      ],
+      "total": 247.8,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 6,
+      "bib": 54,
+      "givenName": "Markus",
+      "familyName": "Mueller",
+      "nation": "AUT",
+      "club": "SG Klagenfurt",
+      "birthDate": "2002-07-17",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.2,
+          "distance": 113,
+          "marks": [18, 18.5, 17.5, 18, 19],
+          "judgePoints": 54.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.69,
+          "windPoints": -7.2,
+          "points": 121.7,
+          "rank": 5
+        },
+        {
+          "round": 2,
+          "speed": 85,
+          "distance": 113,
+          "marks": [18.5, 18, 18, 18, 18.5],
+          "judgePoints": 54.5,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.72,
+          "windPoints": -7.5,
+          "points": 125.9,
+          "rank": 5
+        }
+      ],
+      "total": 247.6,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 7,
+      "bib": 51,
+      "givenName": "Sandro",
+      "familyName": "Hauswirth",
+      "nation": "SUI",
+      "club": "Gstaad",
+      "birthDate": "2000-08-29",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.2,
+          "distance": 112.5,
+          "marks": [18, 18, 18, 18, 18.5],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.64,
+          "windPoints": -6.7,
+          "points": 120.8,
+          "rank": 8
+        },
+        {
+          "round": 2,
+          "speed": 85.9,
+          "distance": 112,
+          "marks": [17.5, 17.5, 18, 18, 18],
+          "judgePoints": 53.5,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.64,
+          "windPoints": -6.7,
+          "points": 123.9,
+          "rank": 8
+        }
+      ],
+      "total": 244.7,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 8,
+      "bib": 24,
+      "givenName": "Antti",
+      "familyName": "Aalto",
+      "nation": "FIN",
+      "club": "Kiteen Urheilijat",
+      "birthDate": "1995-04-02",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.3,
+          "distance": 104.5,
+          "marks": [17.5, 17, 17, 17, 17],
+          "judgePoints": 51,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.7,
+          "windPoints": 11,
+          "points": 121.1,
+          "rank": 6
+        },
+        {
+          "round": 2,
+          "speed": 86,
+          "distance": 111,
+          "marks": [18, 18, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.71,
+          "windPoints": -7.4,
+          "points": 121.9,
+          "rank": 9
+        }
+      ],
+      "total": 243,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 9,
+      "bib": 45,
+      "givenName": "Julijan",
+      "familyName": "Smid",
+      "nation": "AUT",
+      "club": "SV Achomitz-Zahomc",
+      "birthDate": "2003-06-12",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 109.5,
+          "marks": [18.5, 18.5, 18, 18, 18],
+          "judgePoints": 54.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.3,
+          "windPoints": -3.1,
+          "points": 119.5,
+          "rank": 10
+        },
+        {
+          "round": 2,
+          "speed": 85.7,
+          "distance": 110,
+          "marks": [18, 18, 18, 18, 18.5],
+          "judgePoints": 54,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.6,
+          "windPoints": -6.3,
+          "points": 121.2,
+          "rank": 11
+        }
+      ],
+      "total": 240.7,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 10,
+      "bib": 44,
+      "givenName": "Max",
+      "familyName": "Unglaube",
+      "nation": "GER",
+      "club": "WSV 1923 Bad Freienwalde e.V.",
+      "birthDate": "2006-07-03",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.2,
+          "distance": 110,
+          "marks": [18, 17.5, 17.5, 18, 18],
+          "judgePoints": 53.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.37,
+          "windPoints": -3.9,
+          "points": 118.6,
+          "rank": 12
+        },
+        {
+          "round": 2,
+          "speed": 86,
+          "distance": 112,
+          "marks": [18, 18, 18, 18, 17.5],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.47,
+          "windPoints": -4.9,
+          "points": 121.7,
+          "rank": 10
+        }
+      ],
+      "total": 240.3,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 11,
+      "bib": 57,
+      "givenName": "Lukas",
+      "familyName": "Haagen",
+      "nation": "AUT",
+      "club": "Eisenbahner Sv muerzzuschlag",
+      "birthDate": "2006-05-02",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.6,
+          "distance": 108.5,
+          "marks": [18.5, 18, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 6,
+          "gatePoints": 0,
+          "wind": 0.57,
+          "windPoints": -6,
+          "points": 114.3,
+          "rank": 18
+        },
+        {
+          "round": 2,
+          "speed": 86,
+          "distance": 112.5,
+          "marks": [17.5, 18, 18, 18, 18.5],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.26,
+          "windPoints": -2.7,
+          "points": 124.8,
+          "rank": 7
+        }
+      ],
+      "total": 239.1,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 12,
+      "bib": 48,
+      "givenName": "Lukasz",
+      "familyName": "Lukaszczyk",
+      "nation": "POL",
+      "club": "TS Wisla Zakopane",
+      "birthDate": "2007-06-30",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 112.5,
+          "marks": [17.5, 18, 17, 17.5, 18.5],
+          "judgePoints": 53,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.79,
+          "windPoints": -8.2,
+          "points": 118.3,
+          "rank": 13
+        },
+        {
+          "round": 2,
+          "speed": 86,
+          "distance": 113,
+          "marks": [18, 18, 17.5, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.85,
+          "windPoints": -8.9,
+          "points": 119.5,
+          "rank": 12
+        }
+      ],
+      "total": 237.8,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 13,
+      "bib": 42,
+      "givenName": "Henry",
+      "familyName": "Loher",
+      "nation": "USA",
+      "club": "New York Ski Ed Foundation",
+      "birthDate": "2008-07-05",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 111.5,
+          "marks": [17.5, 17.5, 17.5, 18, 18],
+          "judgePoints": 53,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.54,
+          "windPoints": -5.6,
+          "points": 119.1,
+          "rank": 11
+        },
+        {
+          "round": 2,
+          "speed": 85.7,
+          "distance": 111.5,
+          "marks": [17, 18, 17, 17, 17],
+          "judgePoints": 51,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.64,
+          "windPoints": -6.7,
+          "points": 116,
+          "rank": 18
+        }
+      ],
+      "total": 235.1,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 14,
+      "bib": 52,
+      "givenName": "Bendik Jakobsen",
+      "familyName": "Heggli",
+      "nation": "NOR",
+      "club": "Byaasen IL",
+      "birthDate": "2001-10-14",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.4,
+          "distance": 110,
+          "marks": [18, 17.5, 18.5, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.54,
+          "windPoints": -5.6,
+          "points": 117.4,
+          "rank": 14
+        },
+        {
+          "round": 2,
+          "speed": 85.7,
+          "distance": 112.5,
+          "marks": [18, 17.5, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.97,
+          "windPoints": -10.1,
+          "points": 117.4,
+          "rank": 15
+        }
+      ],
+      "total": 234.8,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 15,
+      "bib": 53,
+      "givenName": "Marco",
+      "familyName": "Woergoetter",
+      "nation": "AUT",
+      "club": "Kitzbueheler Ski Club - KSC",
+      "birthDate": "2002-10-16",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.8,
+          "distance": 109,
+          "marks": [18, 18, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.79,
+          "windPoints": -8.2,
+          "points": 113,
+          "rank": 19
+        },
+        {
+          "round": 2,
+          "speed": 85.9,
+          "distance": 109,
+          "marks": [18, 18, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.16,
+          "windPoints": -1.7,
+          "points": 119.5,
+          "rank": 12
+        }
+      ],
+      "total": 232.5,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 16,
+      "bib": 49,
+      "givenName": "Johannes",
+      "familyName": "Poelz",
+      "nation": "AUT",
+      "club": "SC Schwarzenberg",
+      "birthDate": "2005-08-08",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.5,
+          "distance": 111.5,
+          "marks": [18, 18, 18, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 1.01,
+          "windPoints": -10.5,
+          "points": 115.2,
+          "rank": 15
+        },
+        {
+          "round": 2,
+          "speed": 85.6,
+          "distance": 111,
+          "marks": [18, 18, 18.5, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.77,
+          "windPoints": -8,
+          "points": 116.8,
+          "rank": 16
+        }
+      ],
+      "total": 232,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 17,
+      "bib": 11,
+      "givenName": "Soelve Jokerud",
+      "familyName": "Strand",
+      "nation": "NOR",
+      "club": "Vikersund If",
+      "birthDate": "2000-08-05",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 105,
+          "marks": [17, 17, 17.5, 17, 17.5],
+          "judgePoints": 51.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.19,
+          "windPoints": 3,
+          "points": 114.5,
+          "rank": 17
+        },
+        {
+          "round": 2,
+          "speed": 86,
+          "distance": 110.5,
+          "marks": [17.5, 17, 17.5, 17.5, 17],
+          "judgePoints": 52,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.62,
+          "windPoints": -6.5,
+          "points": 115.4,
+          "rank": 20
+        }
+      ],
+      "total": 229.9,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 18,
+      "bib": 32,
+      "givenName": "Aleksander",
+      "familyName": "Zniszczol",
+      "nation": "POL",
+      "club": "WSS Wisla",
+      "birthDate": "1994-03-08",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.6,
+          "distance": 104,
+          "marks": [17, 17.5, 17, 17.5, 17.5],
+          "judgePoints": 52,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.08,
+          "windPoints": 1.3,
+          "points": 111.5,
+          "rank": 21
+        },
+        {
+          "round": 2,
+          "speed": 85.8,
+          "distance": 109.5,
+          "marks": [17.5, 17.5, 17.5, 18, 18],
+          "judgePoints": 53,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.3,
+          "windPoints": -3.1,
+          "points": 118,
+          "rank": 14
+        }
+      ],
+      "total": 229.5,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 19,
+      "bib": 55,
+      "givenName": "Luca",
+      "familyName": "Roth",
+      "nation": "GER",
+      "club": "Sv Messstetten",
+      "birthDate": "2000-04-14",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.2,
+          "distance": 111.5,
+          "marks": [18, 18.5, 17.5, 18, 18],
+          "judgePoints": 54,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.45,
+          "windPoints": -4.7,
+          "points": 121,
+          "rank": 7
+        },
+        {
+          "round": 2,
+          "speed": 85.8,
+          "distance": 105.5,
+          "marks": [17.5, 17.5, 18, 17, 17],
+          "judgePoints": 52,
+          "gate": 6,
+          "gatePoints": 4.5,
+          "wind": 0.89,
+          "windPoints": -9.3,
+          "points": 108.1,
+          "rank": 23
+        }
+      ],
+      "total": 229.1,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 19,
+      "bib": 47,
+      "givenName": "Robin",
+      "familyName": "Pedersen",
+      "nation": "NOR",
+      "club": "Stalkameratene Il",
+      "birthDate": "1996-08-31",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.5,
+          "distance": 109.5,
+          "marks": [18, 17.5, 17.5, 17.5, 17.5],
+          "judgePoints": 52.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.73,
+          "windPoints": -7.6,
+          "points": 113,
+          "rank": 19
+        },
+        {
+          "round": 2,
+          "speed": 85.5,
+          "distance": 108.5,
+          "marks": [18, 17.5, 18, 17.5, 17.5],
+          "judgePoints": 53,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.31,
+          "windPoints": -3.2,
+          "points": 116.1,
+          "rank": 17
+        }
+      ],
+      "total": 229.1,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 21,
+      "bib": 13,
+      "givenName": "Philipp",
+      "familyName": "Aschenwald",
+      "nation": "AUT",
+      "club": "SC Mayerhofen-Tirol",
+      "birthDate": "1995-11-12",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 103.5,
+          "marks": [17, 16.5, 16.5, 17, 17],
+          "judgePoints": 50.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.19,
+          "windPoints": 3,
+          "points": 110.8,
+          "rank": 22
+        },
+        {
+          "round": 2,
+          "speed": 86.1,
+          "distance": 107.5,
+          "marks": [17.5, 17.5, 18, 18, 16],
+          "judgePoints": 53,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.16,
+          "windPoints": -1.7,
+          "points": 115.8,
+          "rank": 19
+        }
+      ],
+      "total": 226.6,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 22,
+      "bib": 33,
+      "givenName": "Lasse",
+      "familyName": "Deimel",
+      "nation": "GER",
+      "club": "SC Hinterzarten",
+      "birthDate": "2006-09-14",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86,
+          "distance": 104.5,
+          "marks": [17.5, 17, 17.5, 17.5, 17],
+          "judgePoints": 52,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.25,
+          "windPoints": 3.9,
+          "points": 115,
+          "rank": 16
+        },
+        {
+          "round": 2,
+          "speed": 86,
+          "distance": 106.5,
+          "marks": [17.5, 17.5, 17.5, 17.5, 17.5],
+          "judgePoints": 52.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.61,
+          "windPoints": -6.4,
+          "points": 108.8,
+          "rank": 22
+        }
+      ],
+      "total": 223.8,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 23,
+      "bib": 4,
+      "givenName": "Nikolaus",
+      "familyName": "Humml",
+      "nation": "AUT",
+      "birthDate": "2007-11-04",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 102.5,
+          "marks": [16.5, 16.5, 16.5, 17, 17],
+          "judgePoints": 50,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.07,
+          "windPoints": 1.1,
+          "points": 106.6,
+          "rank": 25
+        },
+        {
+          "round": 2,
+          "speed": 85.8,
+          "distance": 105,
+          "marks": [17.5, 17, 17, 17, 17.5],
+          "judgePoints": 51.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.11,
+          "windPoints": -1.1,
+          "points": 110.4,
+          "rank": 21
+        }
+      ],
+      "total": 217,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 24,
+      "bib": 39,
+      "givenName": "Joergen Oliver",
+      "familyName": "Stroem",
+      "nation": "NOR",
+      "club": "Alta If",
+      "birthDate": "2000-08-21",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86,
+          "distance": 107,
+          "marks": [17, 17.5, 17, 17.5, 17],
+          "judgePoints": 51.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.49,
+          "windPoints": -5.1,
+          "points": 110,
+          "rank": 23
+        },
+        {
+          "round": 2,
+          "speed": 85.8,
+          "distance": 102,
+          "marks": [17.5, 17, 17, 17, 16],
+          "judgePoints": 51,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.41,
+          "windPoints": -4.3,
+          "points": 101.3,
+          "rank": 25
+        }
+      ],
+      "total": 211.3,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 25,
+      "bib": 41,
+      "givenName": "Ryota",
+      "familyName": "Yamamoto",
+      "nation": "JPN",
+      "birthDate": "1997-05-13",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 102.5,
+          "marks": [17, 16.5, 17, 16.5, 17],
+          "judgePoints": 50.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.21,
+          "windPoints": -2.2,
+          "points": 103.8,
+          "rank": 28
+        },
+        {
+          "round": 2,
+          "speed": 85.8,
+          "distance": 101,
+          "marks": [17, 16.5, 17, 16.5, 17],
+          "judgePoints": 50.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.11,
+          "windPoints": -1.1,
+          "points": 102.2,
+          "rank": 24
+        }
+      ],
+      "total": 206,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 26,
+      "bib": 36,
+      "givenName": "Szymon",
+      "familyName": "Sarniak",
+      "nation": "POL",
+      "club": "KS EVE-NEMENT Zakopane",
+      "birthDate": "2008-04-09",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.2,
+          "distance": 103.5,
+          "marks": [17, 17, 17, 17, 17],
+          "judgePoints": 51,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.27,
+          "windPoints": -2.8,
+          "points": 105.5,
+          "rank": 27
+        },
+        {
+          "round": 2,
+          "speed": 85.1,
+          "distance": 98.5,
+          "marks": [16.5, 16.5, 17, 16.5, 17],
+          "judgePoints": 50,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.07,
+          "windPoints": 1.1,
+          "points": 99.4,
+          "rank": 26
+        }
+      ],
+      "total": 204.9,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 27,
+      "bib": 34,
+      "givenName": "Rok",
+      "familyName": "Masle",
+      "nation": "SLO",
+      "club": "SSK Ilirija",
+      "birthDate": "2004-04-20",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 103,
+          "marks": [16, 16.5, 17, 17, 16.5],
+          "judgePoints": 50,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.11,
+          "windPoints": 1.7,
+          "points": 108.1,
+          "rank": 24
+        },
+        {
+          "round": 2,
+          "speed": 86.2,
+          "distance": 100,
+          "marks": [16.5, 16.5, 16.5, 16.5, 17],
+          "judgePoints": 49.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.44,
+          "windPoints": -4.6,
+          "points": 95.9,
+          "rank": 27
+        }
+      ],
+      "total": 204,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 28,
+      "bib": 29,
+      "givenName": "Adam",
+      "familyName": "Niznik",
+      "nation": "POL",
+      "club": "Ts Wisla zakopane",
+      "birthDate": "2002-10-07",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.8,
+          "distance": 97.5,
+          "marks": [17, 17, 16.5, 16.5, 17],
+          "judgePoints": 50.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.55,
+          "windPoints": 8.6,
+          "points": 105.6,
+          "rank": 26
+        },
+        {
+          "round": 2,
+          "speed": 85.5,
+          "distance": 96.5,
+          "marks": [17, 17.5, 16.5, 16.5, 17],
+          "judgePoints": 50.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.22,
+          "windPoints": -2.3,
+          "points": 92.9,
+          "rank": 28
+        }
+      ],
+      "total": 198.5,
+      "status": "ranked",
+      "advanced": true
+    },
+    {
+      "rank": 29,
+      "bib": 19,
+      "givenName": "Urban",
+      "familyName": "Simnic",
+      "nation": "SLO",
+      "club": "ND RATECE PLANICA",
+      "birthDate": "2007-06-18",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.3,
+          "distance": 99.5,
+          "marks": [15.5, 16, 16, 16.5, 15.5],
+          "judgePoints": 47.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.38,
+          "windPoints": 6,
+          "points": 103.6,
+          "rank": 29
+        }
+      ],
+      "total": 103.6,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 30,
+      "bib": 7,
+      "givenName": "Sindre Ulven",
+      "familyName": "Joergensen",
+      "nation": "NOR",
+      "club": "Asker Skiklubb",
+      "birthDate": "2002-01-13",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.5,
+          "distance": 99.5,
+          "marks": [17, 16.5, 17, 16.5, 17],
+          "judgePoints": 50.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.06,
+          "windPoints": 0.9,
+          "points": 101.5,
+          "rank": 30
+        }
+      ],
+      "total": 101.5,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 31,
+      "bib": 38,
+      "givenName": "Zak",
+      "familyName": "Mogel",
+      "nation": "SLO",
+      "club": "Ssk Ljubno BTC",
+      "birthDate": "2001-03-02",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 102.5,
+          "marks": [17, 17, 17, 17, 16.5],
+          "judgePoints": 51,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.51,
+          "windPoints": -5.3,
+          "points": 101.2,
+          "rank": 31
+        }
+      ],
+      "total": 101.2,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 32,
+      "bib": 35,
+      "givenName": "Clemens",
+      "familyName": "Vinatzer",
+      "nation": "AUT",
+      "club": "Schiclub Bischofshofen",
+      "birthDate": "2005-11-09",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 100,
+          "marks": [17, 16.5, 17, 16.5, 16.5],
+          "judgePoints": 50,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.17,
+          "windPoints": -1.8,
+          "points": 99.2,
+          "rank": 32
+        }
+      ],
+      "total": 99.2,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 33,
+      "bib": 37,
+      "givenName": "Ari",
+      "familyName": "Repellin",
+      "nation": "FRA",
+      "club": "CLUB DES SPORTS CHAMONIX",
+      "birthDate": "2004-03-18",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 101,
+          "marks": [16.5, 16.5, 16.5, 16.5, 16],
+          "judgePoints": 49.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.34,
+          "windPoints": -3.5,
+          "points": 98.8,
+          "rank": 33
+        }
+      ],
+      "total": 98.8,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 34,
+      "bib": 16,
+      "givenName": "Hiyuma",
+      "familyName": "Fuse",
+      "nation": "JPN",
+      "club": "Nihon Univ. Yamagata Senior High School",
+      "birthDate": "2007-10-13",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.4,
+          "distance": 97,
+          "marks": [16.5, 16, 16, 16, 16.5],
+          "judgePoints": 48.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.29,
+          "windPoints": 4.5,
+          "points": 98.6,
+          "rank": 34
+        }
+      ],
+      "total": 98.6,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 35,
+      "bib": 2,
+      "givenName": "Thomas",
+      "familyName": "Gfrerer",
+      "nation": "AUT",
+      "club": "Skiclub Bischofshofen",
+      "birthDate": "2008-11-26",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 84.9,
+          "distance": 97,
+          "marks": [16.5, 16.5, 17, 16.5, 15.5],
+          "judgePoints": 49.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.01,
+          "windPoints": 0.2,
+          "points": 95.3,
+          "rank": 35
+        }
+      ],
+      "total": 95.3,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 36,
+      "bib": 27,
+      "givenName": "Shinnosuke",
+      "familyName": "Fujita",
+      "nation": "JPN",
+      "club": "Farm Fujita",
+      "birthDate": "2000-11-21",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.5,
+          "distance": 90,
+          "marks": [16.5, 16.5, 17, 16, 16.5],
+          "judgePoints": 49.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.74,
+          "windPoints": 11.6,
+          "points": 94.1,
+          "rank": 36
+        }
+      ],
+      "total": 94.1,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 37,
+      "bib": 30,
+      "givenName": "Jakub",
+      "familyName": "Wolny",
+      "nation": "POL",
+      "club": "LKS Klimczok Bystra",
+      "birthDate": "1995-05-15",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 94.5,
+          "marks": [15.5, 16, 16, 16.5, 16],
+          "judgePoints": 48,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.24,
+          "windPoints": 3.8,
+          "points": 92.9,
+          "rank": 37
+        }
+      ],
+      "total": 92.9,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 38,
+      "bib": 31,
+      "givenName": "Tymoteusz",
+      "familyName": "Amilkiewicz",
+      "nation": "POL",
+      "club": "Azs Zakopane",
+      "birthDate": "2005-01-08",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 92,
+          "marks": [16.5, 16.5, 16.5, 16, 16],
+          "judgePoints": 49,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.3,
+          "windPoints": 4.7,
+          "points": 90.3,
+          "rank": 38
+        }
+      ],
+      "total": 90.3,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 39,
+      "bib": 3,
+      "givenName": "Julian",
+      "familyName": "Auinger",
+      "nation": "AUT",
+      "club": "UVB Hinzenbach",
+      "birthDate": "2007-11-20",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.4,
+          "distance": 93.5,
+          "marks": [16.5, 15.5, 16, 16.5, 16.5],
+          "judgePoints": 49,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.09,
+          "windPoints": 1.4,
+          "points": 89.7,
+          "rank": 39
+        }
+      ],
+      "total": 89.7,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 40,
+      "bib": 28,
+      "givenName": "Go",
+      "familyName": "Yamamoto",
+      "nation": "JPN",
+      "club": "Daichi",
+      "birthDate": "1995-01-27",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.8,
+          "distance": 89.5,
+          "marks": [15.5, 16, 16, 16, 15.5],
+          "judgePoints": 47.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.58,
+          "windPoints": 9.1,
+          "points": 88.7,
+          "rank": 40
+        }
+      ],
+      "total": 88.7,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 41,
+      "bib": 6,
+      "givenName": "Marius",
+      "familyName": "Sieber",
+      "nation": "SUI",
+      "club": "Am Bachtel",
+      "birthDate": "2005-02-22",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 94,
+          "marks": [16.5, 16, 16, 16, 17],
+          "judgePoints": 48.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.02,
+          "windPoints": -0.2,
+          "points": 88.5,
+          "rank": 41
+        }
+      ],
+      "total": 88.5,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 42,
+      "bib": 8,
+      "givenName": "Constantin",
+      "familyName": "Schmid",
+      "nation": "GER",
+      "club": "Wsv Oberaudorf",
+      "birthDate": "1999-11-27",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 92.5,
+          "marks": [16.5, 16, 16.5, 16, 16],
+          "judgePoints": 48.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.06,
+          "windPoints": 0.9,
+          "points": 86.9,
+          "rank": 42
+        }
+      ],
+      "total": 86.9,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 43,
+      "bib": 1,
+      "givenName": "David",
+      "familyName": "Rarej",
+      "nation": "AUT",
+      "club": "SK Rottenmann",
+      "birthDate": "2008-12-22",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 93.5,
+          "marks": [16, 16, 16, 15.5, 15.5],
+          "judgePoints": 47.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.12,
+          "windPoints": -1.3,
+          "points": 85.5,
+          "rank": 43
+        }
+      ],
+      "total": 85.5,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 44,
+      "bib": 14,
+      "givenName": "Noah",
+      "familyName": "Studer",
+      "nation": "SUI",
+      "club": "Kandersteg",
+      "birthDate": "2008-07-23",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.6,
+          "distance": 91.5,
+          "marks": [16, 16, 15.5, 16, 16],
+          "judgePoints": 48,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.08,
+          "windPoints": 1.3,
+          "points": 85,
+          "rank": 44
+        }
+      ],
+      "total": 85,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 45,
+      "bib": 25,
+      "givenName": "Mai",
+      "familyName": "Zakelsek",
+      "nation": "SLO",
+      "club": "SD VIZORE",
+      "birthDate": "2008-09-24",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.2,
+          "distance": 90,
+          "marks": [13.5, 14.5, 14, 13.5, 13],
+          "judgePoints": 41,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.67,
+          "windPoints": 10.5,
+          "points": 84.5,
+          "rank": 45
+        }
+      ],
+      "total": 84.5,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 46,
+      "bib": 23,
+      "givenName": "Alessandro",
+      "familyName": "Batby",
+      "nation": "FRA",
+      "club": "CLUB DES SPORTS COURCHEVEL",
+      "birthDate": "2001-11-20",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.9,
+          "distance": 87.5,
+          "marks": [15.5, 15, 15, 15, 15],
+          "judgePoints": 45,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.68,
+          "windPoints": 10.6,
+          "points": 84.1,
+          "rank": 46
+        }
+      ],
+      "total": 84.1,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 47,
+      "bib": 17,
+      "givenName": "Maximilian",
+      "familyName": "Gartner",
+      "nation": "ITA",
+      "club": "C.S. CARABINIERI SEZ. SCI",
+      "birthDate": "2007-07-06",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.2,
+          "distance": 88.5,
+          "marks": [15, 15, 15.5, 15.5, 15.5],
+          "judgePoints": 46,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.43,
+          "windPoints": 6.7,
+          "points": 83,
+          "rank": 47
+        }
+      ],
+      "total": 83,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 48,
+      "bib": 21,
+      "givenName": "Daniil",
+      "familyName": "Kalinkin",
+      "nation": "KAZ",
+      "birthDate": "2007-07-18",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.6,
+          "distance": 88.5,
+          "marks": [15, 15.5, 15, 15.5, 15.5],
+          "judgePoints": 46,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.41,
+          "windPoints": 6.4,
+          "points": 82.7,
+          "rank": 48
+        }
+      ],
+      "total": 82.7,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 49,
+      "bib": 20,
+      "givenName": "Oddvar",
+      "familyName": "Gunneroed",
+      "nation": "NOR",
+      "club": "Istad IL",
+      "birthDate": "2007-02-16",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.8,
+          "distance": 89.5,
+          "marks": [15, 15.5, 15, 15.5, 15],
+          "judgePoints": 45.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.29,
+          "windPoints": 4.5,
+          "points": 82.1,
+          "rank": 49
+        }
+      ],
+      "total": 82.1,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 50,
+      "bib": 22,
+      "givenName": "Julien",
+      "familyName": "Gay",
+      "nation": "FRA",
+      "club": "SKI CLUB NANCEEN",
+      "birthDate": "2004-04-29",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 89,
+          "marks": [15, 15.5, 15, 15.5, 14.5],
+          "judgePoints": 45.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.28,
+          "windPoints": 4.4,
+          "points": 81.1,
+          "rank": 50
+        }
+      ],
+      "total": 81.1,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 51,
+      "bib": 12,
+      "givenName": "Yanick",
+      "familyName": "Wasser",
+      "nation": "SUI",
+      "club": "Einsiedeln",
+      "birthDate": "2004-05-27",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.6,
+          "distance": 89.5,
+          "marks": [16, 15.5, 15.5, 16, 16],
+          "judgePoints": 47.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.02,
+          "windPoints": 0.3,
+          "points": 79.9,
+          "rank": 51
+        }
+      ],
+      "total": 79.9,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 52,
+      "bib": 5,
+      "givenName": "Zakhir",
+      "familyName": "Dzhafarov",
+      "nation": "AZE",
+      "birthDate": "1998-10-01",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.2,
+          "distance": 88.5,
+          "marks": [15.5, 15, 15.5, 15.5, 14],
+          "judgePoints": 46,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": 0.01,
+          "windPoints": -0.1,
+          "points": 76.2,
+          "rank": 52
+        }
+      ],
+      "total": 76.2,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 53,
+      "bib": 10,
+      "givenName": "Matej",
+      "familyName": "Matura",
+      "nation": "CZE",
+      "club": "LSK Lomnice nad Popelkou - TJ Dukla",
+      "birthDate": "2011-05-29",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 86.1,
+          "distance": 86,
+          "marks": [15, 15.5, 15.5, 15.5, 15],
+          "judgePoints": 46,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.19,
+          "windPoints": 3,
+          "points": 74.8,
+          "rank": 53
+        }
+      ],
+      "total": 74.8,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 54,
+      "bib": 26,
+      "givenName": "Rickard",
+      "familyName": "Nystroem",
+      "nation": "SWE",
+      "club": "Sollentuna BHK",
+      "birthDate": "2006-06-05",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.3,
+          "distance": 82.5,
+          "marks": [15, 15, 15, 15, 14.5],
+          "judgePoints": 45,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.51,
+          "windPoints": 8,
+          "points": 72.5,
+          "rank": 54
+        }
+      ],
+      "total": 72.5,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 55,
+      "bib": 18,
+      "givenName": "Nikita",
+      "familyName": "Devyatkin",
+      "nation": "KAZ",
+      "birthDate": "1999-04-03",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85,
+          "distance": 82,
+          "marks": [15.5, 15.5, 15.5, 15.5, 16],
+          "judgePoints": 46.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.41,
+          "windPoints": 6.4,
+          "points": 71.5,
+          "rank": 55
+        }
+      ],
+      "total": 71.5,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": 56,
+      "bib": 9,
+      "givenName": "Kamil",
+      "familyName": "Waszek",
+      "nation": "POL",
+      "club": "LKS Olimpia Goleszow",
+      "birthDate": "2006-08-04",
+      "jumps": [
+        {
+          "round": 1,
+          "speed": 85.7,
+          "distance": 79,
+          "marks": [13.5, 13.5, 13.5, 14, 13.5],
+          "judgePoints": 40.5,
+          "gate": 7,
+          "gatePoints": 0,
+          "wind": -0.04,
+          "windPoints": 0.6,
+          "points": 54.3,
+          "rank": 56
+        }
+      ],
+      "total": 54.3,
+      "status": "ranked",
+      "advanced": false
+    },
+    {
+      "rank": null,
+      "bib": 15,
+      "givenName": "Jaka",
+      "familyName": "Kramer",
+      "nation": "SLO",
+      "jumps": [],
+      "total": 0,
+      "status": "disqualified",
+      "advanced": false,
+      "note": "YC SCE 4.4.7 - Crotch control"
+    },
+    {
+      "rank": null,
+      "bib": 40,
+      "givenName": "Timon-Pascal",
+      "familyName": "Kahofer",
+      "nation": "GER",
+      "jumps": [],
+      "total": 0,
+      "status": "disqualified",
+      "advanced": false,
+      "note": "YC SCE 4.4.7 - Crotch control"
+    },
+    {
+      "rank": null,
+      "bib": 50,
+      "givenName": "Niko",
+      "familyName": "Kytosaho",
+      "nation": "FIN",
+      "jumps": [],
+      "total": 0,
+      "status": "disqualified",
+      "advanced": false,
+      "note": "YC 1st round: SCE 4.4.6 - Leg length | Leg exceeds allowed size by 10 mm"
+    }
+  ]
+}

@@ -1,9 +1,8 @@
 name: Refresh data
 
 # Every hour: FIS documents (start lists, results, media stats, programs), the
-# full results of finished competitions, the standings of both cups, the
-# Continental Cup season and the Nations Cup. A change is committed to main and
-# the site is published again.
+# full results and the standings of both cups, the Continental Cup season and the
+# Nations Cup. A change is committed to main and the site is published again.
 on:
   schedule:
     - cron: '17 * * * *'
@@ -38,15 +37,16 @@ jobs:
 
       - run: npm ci
       - run: npm run documents
+      # Trouble with the Continental Cup must not hold back the World Cup. It
+      # goes before the results, which need its document addresses.
+      - run: npm run continental
+        continue-on-error: true
       # The result PDFs are read with pdftotext.
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       # An unreadable PDF must not hold back the standings.
       - run: npm run results
         continue-on-error: true
       - run: npm run standings
-      # Trouble with the Continental Cup must not hold back the World Cup.
-      - run: npm run continental
-        continue-on-error: true
       - run: npm run nations-cup
       - run: npx prettier --write src/data/seasons src/data/standings src/data/nations-cup src/data/results src/data/trainings src/data/continental
 

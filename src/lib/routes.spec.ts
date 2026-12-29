@@ -30,6 +30,16 @@ describe('routePath', () => {
       },
       '/2026-2027/ruka/wyniki/indywidualny-2026-11-28/',
     ],
+    [
+      {
+        name: 'event-results',
+        seasonId: '2026-2027',
+        slug: 'ruka',
+        page: 'indywidualny-2026-12-12',
+        cup: 'continental-cup',
+      },
+      '/puchar-kontynentalny/2026-2027/ruka/wyniki/indywidualny-2026-12-12/',
+    ],
     [{ name: 'standings', seasonId: '2026-2027' }, '/2026-2027/klasyfikacja/'],
     [{ name: 'gallery', seasonId: '2026-2027' }, '/2026-2027/galeria/'],
     [{ name: 'tournaments' }, '/turnieje/'],

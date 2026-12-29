@@ -100,13 +100,21 @@ const MEMBER_LINE = new RegExp(
   String.raw`(?:^|\s)\d{1,2}-\d\s+(${FAMILY}) (${GIVEN})(?:\s+\((F|M)\))?`,
 );
 const TEAM_LINE = /^\s*(\d{1,2})\.\s+(\d{1,2})\s+([A-Z]{3}) - .*?(\d+\.\d)\s*$/;
+// The Continental Cup prints the name above the line with the rank and the bib.
+const BARE_NAME_LINE = new RegExp(
+  String.raw`^\s+(${FAMILY})( ${GIVEN})?(?=\s+[A-Z]{3}\s)`,
+);
+const CAPITAL_NAME =
+  /^(\s*(?:\d{1,3}\.\s+)?\d{1,3}\s+[A-Z][A-Z'-]* )([A-Z][A-Z'-]+)(?=\s{2,}|\s[A-Z]{3}\s)/;
+const RANK_AND_BIB_LINE = /^\s*(\d{1,3})\.\s+(\d{1,3})\s*$/;
 const DATE = new RegExp(String.raw`(\d{1,2}) (${MONTHS.join('|')}) (\d{4})`);
 // Speed, distance, distance points, five marks, judge points, gate; the gate
-// may be printed as "©10→09" when the coach lowered it.
+// may be printed as "©10→09" or "6➔©5" when the coach lowered it,
+// and a distance as "*121.0".
 const JUMP = new RegExp(
-  String.raw`(\d{2,3}\.\d)\s+(\d{2,3}\.\d)\s+(-?\d{1,3}\.\d)\s+` +
+  String.raw`(\d{2,3}\.\d)\s+\*?(\d{2,3}\.\d)\s+(-?\d{1,3}\.\d)\s+` +
     String.raw`(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+(\d{1,2}\.\d)\s+` +
-    String.raw`(\d{1,2}\.\d)\s+(?:©\d+→)?(\d{1,2})\s+(.*)$`,
+    String.raw`(\d{1,2}\.\d)\s+(?:©?\d+[→➔]©?)?(\d{1,2})\s+(.*)$`,
 );
 
 function toTitleCase(text: string): string {
@@ -170,6 +178,10 @@ function parseJump(line: string): Omit<ResultJump, 'round'> | undefined {
   };
 }
 
+// "19 SEP 2026 / Stams (AUT) / 371": a date that belongs to no athlete.
+const PAGE_FOOTER = new RegExp(String.raw`^\s*${DATE.source} / `);
+const JURY_HEADING = /FIS Race Committee|Jury \/ Competition Management/;
+
 type Section = 'ranked' | 'out' | 'disqualified' | 'not-started';
 
 function sectionOf(line: string): Section | undefined {
@@ -181,7 +193,7 @@ function sectionOf(line: string): Section | undefined {
   if (/^disqualified/.test(text)) {
     return 'disqualified';
   }
-  if (/^did not start/.test(text)) {
+  if (/^(did not start|not permitted to start)/.test(text)) {
     return 'not-started';
   }
   return undefined;
@@ -196,15 +208,22 @@ function tableLines(text: string): string[] {
     if (/^\s*CLUB\b.*\[km\/h\]/.test(line)) {
       inTable = true;
     } else if (
-      /FIS SKI JUMPING|Data Service by Swiss Timing|report created/.test(line)
+      /FIS (CONTINENTAL CUP )?SKI JUMPING|Data Service by|report created/i.test(
+        line,
+      ) ||
+      PAGE_FOOTER.test(line)
     ) {
       // Footer of a page, or the header of the next one.
       inTable = false;
-    } else if (/FIS Race Committee|^\s*Statistics\b/.test(line)) {
+    } else if (JURY_HEADING.test(line) || /^\s*Statistics\b/.test(line)) {
       break;
     } else if (inTable && /^\s*(Official )?Results\s*$/.test(line)) {
       inTable = false;
     } else if (inTable) {
+      lines.push(line);
+    } else if (sectionOf(line)) {
+      // The last page may open with a section, without a column header.
+      inTable = true;
       lines.push(line);
     } else if (
       /^\s*(\d{1,2}\.\s+\d|\d{1,2}-\d\s|\s*not qualified)/i.test(line)
@@ -222,11 +241,34 @@ interface Block {
   lines: string[];
 }
 
+/**
+ * Moves the bib in front of the name, where the World Cup has it, and splits a
+ * name FIS typed all in capitals ("YAMAMOTO RYOTA").
+ */
+function withBibsAtNames(lines: string[]): string[] {
+  const result = [...lines];
+
+  lines.forEach((line, index) => {
+    const place = RANK_AND_BIB_LINE.exec(lines[index + 1] ?? '');
+    const name = BARE_NAME_LINE.exec(line);
+
+    if (place && name) {
+      result[index] = `${place[2]} ${line.trim()}`;
+      result[index + 1] = `${place[1]}. `;
+    }
+  });
+  return result.map((line) =>
+    line.replace(CAPITAL_NAME, (_match, lead: string, given: string) => {
+      return lead + toTitleCase(given);
+    }),
+  );
+}
+
 function athleteBlocks(text: string): Block[] {
   const blocks: Block[] = [];
   let section: Section = 'ranked';
 
-  for (const line of tableLines(text)) {
+  for (const line of withBibsAtNames(tableLines(text))) {
     const next = sectionOf(line);
 
     if (next) {
@@ -363,7 +405,7 @@ export function parseTeamResults(text: string): ResultTeam[] {
 /** The five judges, A to E. */
 export function parseJudges(text: string): ResultJudge[] {
   const judges: ResultJudge[] = [];
-  const start = text.indexOf('FIS Race Committee');
+  const start = text.search(JURY_HEADING);
   const pattern = new RegExp(
     String.raw`\s([A-E])\s{2,}(${FAMILY}) (${GIVEN}) \(([A-Z]{3})\)`,
     'g',

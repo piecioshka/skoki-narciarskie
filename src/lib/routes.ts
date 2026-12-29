@@ -11,7 +11,13 @@ export type Route =
   | { name: 'season'; seasonId: string; cup?: Cup }
   | { name: 'event'; seasonId: string; slug: string; cup?: Cup }
   | { name: 'event-summary'; seasonId: string; slug: string }
-  | { name: 'event-results'; seasonId: string; slug: string; page: string }
+  | {
+      name: 'event-results';
+      seasonId: string;
+      slug: string;
+      page: string;
+      cup?: Cup;
+    }
   | { name: 'standings'; seasonId: string; cup?: Cup }
   | { name: 'gallery'; seasonId: string }
   | { name: 'tournaments' }
@@ -64,7 +70,7 @@ export function routePath(route: Route): string {
     case 'event-summary':
       return `/${route.seasonId}/${route.slug}/podsumowanie/`;
     case 'event-results':
-      return `/${route.seasonId}/${route.slug}/wyniki/${route.page}/`;
+      return `${cupPrefix(route.cup)}/${route.seasonId}/${route.slug}/wyniki/${route.page}/`;
     case 'standings':
       return `${cupPrefix(route.cup)}/${route.seasonId}/klasyfikacja/`;
     case 'gallery':

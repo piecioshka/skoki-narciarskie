@@ -10,7 +10,7 @@ A public static site with the Ski Jumping World Cup and Continental Cup schedule
 
 - `src/data/seasons/` holds one JSON file per season, validated by `src/lib/schema.ts`
 - `src/lib/` holds all logic, with `*.spec.ts` next to the code it tests
-- `src/data/continental/` holds the Continental Cup, written by `npm run continental` and `npm run standings`; its pages under `src/pages/puchar-kontynentalny/` share `src/views/` with the World Cup
+- `src/data/continental/` holds the Continental Cup, written by `npm run continental`, `npm run standings` and `npm run results`; its pages under `src/pages/puchar-kontynentalny/` share `src/views/` with the World Cup
 - `src/scripts/app.ts` is the only browser script; anything that depends on "now" lives there
 - `src/pages/powiadomienia/` holds only the notification switches, `src/pages/alerty/` only the log of shown notifications
 - `src/pages/` holds the views, with Polish path segments; `e2e/specs/` drives the built site

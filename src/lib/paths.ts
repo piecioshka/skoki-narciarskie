@@ -35,8 +35,9 @@ export function eventResultsPath(
   seasonId: string,
   slug: string,
   page: string,
+  cup: Cup = 'world-cup',
 ): string {
-  return routeUrl({ name: 'event-results', seasonId, slug, page });
+  return routeUrl({ name: 'event-results', seasonId, slug, page, cup });
 }
 
 export function calendarPath(seasonId: string, cup: Cup = 'world-cup'): string {

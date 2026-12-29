@@ -1,10 +1,10 @@
 import { competitionResultsSchema, type CompetitionResults } from './schema';
 
-// Full results, one file per competition, written by `npm run results`.
-const files = import.meta.glob('../data/results/*/*.json', {
-  eager: true,
-  import: 'default',
-});
+// Full results of both cups, one file per competition, written by `npm run results`.
+const files = import.meta.glob(
+  ['../data/results/*/*.json', '../data/continental/results/*/*.json'],
+  { eager: true, import: 'default' },
+);
 
 const byRaceId = new Map(
   Object.values(files).map((raw) => {

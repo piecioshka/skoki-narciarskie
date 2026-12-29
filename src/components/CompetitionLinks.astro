@@ -75,7 +75,7 @@ const panelId = sharedPanel
       <li class="links__item links__item--results">
         <a
           class="button button--results"
-          href={eventResultsPath(season.id, event.slug, page.slug)}
+          href={eventResultsPath(season.id, event.slug, page.slug, season.cup)}
         >
           <Icon name="list" />
           {resultsTexts.label(page)}

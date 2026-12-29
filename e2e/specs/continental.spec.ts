@@ -88,6 +88,48 @@ test.describe('continental cup', () => {
     ).toHaveText('nr 27');
   });
 
+  test('shows full results of every round', async ({ page }) => {
+    await page.goto(`${ROOT}/2026-2027/stams/`);
+    // The summary page is made only for the World Cup.
+    await expect(page.locator('#event-summary-link')).toHaveCount(0);
+    await page
+      .locator('.competition')
+      .first()
+      .locator('a[href*="/wyniki/"]')
+      .first()
+      .click();
+    await expect(page).toHaveURL(
+      `${ROOT}/2026-2027/stams/wyniki/indywidualny-2026-09-19-seria-1/`,
+    );
+
+    const rows = page.locator('.results-table tbody tr');
+
+    await expect(rows.first()).toContainText('Clemens Aigner');
+    await expect(rows.first()).toContainText('116,0');
+    await expect(rows.first()).toContainText('117,4');
+    await page.getByRole('link', { name: 'Wyniki konkursu' }).click();
+    // 57 athletes with a result and two disqualified.
+    await expect(rows).toHaveCount(59);
+    await expect(rows.first()).toContainText('251,3');
+    await page.locator('.back-link').click();
+    await expect(page).toHaveURL(`${ROOT}/2026-2027/stams/`);
+  });
+
+  test('switches between the rounds of one competition', async ({ page }) => {
+    // Lahti held two individual competitions that day.
+    await page.goto(
+      `${ROOT}/2026-2027/lahti/wyniki/indywidualny-2026-12-09-nr-2/`,
+    );
+    await expect(page.locator('.season-switch__link')).toHaveText([
+      'Wyniki 1. serii',
+      'Wyniki 2. serii',
+      'Wyniki konkursu',
+    ]);
+    await expect(page.locator('.results-table tbody tr').first()).toContainText(
+      '256,7',
+    );
+  });
+
   test('has the schedule of every World Cup season', async ({ page }) => {
     await page.goto('/2026-2027/');
 

@@ -21,7 +21,7 @@ Serwer deweloperski startuje na pierwszym wolnym porcie od 3000.
 - `npm run lint` - ESLint
 - `npm run format` / `npm run format:check` - Prettier
 - `npm run standings` - pobiera klasyfikację generalną z FIS do `src/data/standings/`
-- `npm run results` - czyta PDF-y wyników FIS rozegranych konkursów i treningów do `src/data/results/` i `src/data/trainings/`
+- `npm run results` - czyta PDF-y wyników FIS rozegranych konkursów i treningów do `src/data/results/`, `src/data/continental/results/` i `src/data/trainings/`
 - `npm run nations-cup` - pobiera Puchar Narodów z FIS do `src/data/nations-cup/`; `npm run nations-cup -- --all` sprawdza wszystkie sezony, które mają plik klasyfikacji
 - `npm run documents` - pobiera z FIS pliki PDF zawodów (program, listy startowe, wyniki, Media Stats) oraz Polaków z opublikowanych list startowych (`polishAthletes`) dla nadchodzących i trwających zawodów; jedne zawody: `npm run documents -- 2026-2027 lillehammer`
 - `npm run careers` - pobiera biografie FIS zawodników do `src/data/careers.json` (uruchamiany ręcznie)
@@ -46,7 +46,7 @@ Strona jest w pełni statyczna (Astro, `output: 'static'`). Build nie zna bież�
 - `src/scripts/alert-log.ts` i `src/lib/alert-log.ts` - dziennik pokazanych powiadomień
 - `src/views/` - treść stron wspólnych dla obu pucharów (strona główna, terminarz, zawody, klasyfikacja); puchar dostają jako prop
 - `src/lib/cups.ts` - przejście na odpowiednik strony w drugim pucharze
-- `src/data/continental/` - sezony i klasyfikacje Pucharu Kontynentalnego
+- `src/data/continental/` - sezony, klasyfikacje i pełne wyniki Pucharu Kontynentalnego
 - `src/pages/` - widoki: strona główna, terminarz sezonu, strona zawodów, endpoint `kalendarz.ics`
 - `e2e/specs/` - testy Playwright z podmienionym zegarem
 - `src/data/standings/` - klasyfikacja generalna, jeden plik na sezon
@@ -68,7 +68,7 @@ Trasy:
 - `/[sezon]/klasyfikacja/` - klasyfikacja generalna
 - `/[sezon]/puchar-narodow/` - Puchar Narodów
 - `/[sezon]/galeria/` - galeria odręcznych programów
-- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/klasyfikacja/`, `[sezon]/kalendarz.ics`, `kraje/` i `kraje/[kod]/`
+- `/puchar-kontynentalny/` - Puchar Kontynentalny z tymi samymi podstronami: `[sezon]/`, `[sezon]/[zawody]/`, `[sezon]/[zawody]/wyniki/[strona]/`, `[sezon]/klasyfikacja/`, `[sezon]/kalendarz.ics`, `kraje/` i `kraje/[kod]/`
 - `/turnieje/` i `/turnieje/[slug]/` - lista i profile turniejów
 - `/skocznie/` i `/skocznie/[slug]/` - lista (z mapą i grupowaniem według kraju) i profile skoczni
 - `/skocznie/porownanie/` - tabela porównania parametrów technicznych wszystkich skoczni (sortowanie po kolumnach, największa wartość w kolumnie pogrubiona)
@@ -144,7 +144,9 @@ Importowane sezony nie mają rozmiaru skoczni ani jej nazwy (FIS podaje tylko ty
 
 Górny pasek pokazuje tylko działy wybranego pucharu (`navOf` w `src/lib/routes.ts`, pole `cups`): Skocznie, Turnieje, Galeria i Zasady są tylko w Pucharze Świata. Reprezentacje mają oba puchary; w Kontynentalnym są bez kadr, trenerów, trofeów i podiów, bo te dane dotyczą Pucharu Świata.
 
-Puchar Kontynentalny nie ma stron z pełnymi wynikami, plakatu z odliczaniem, powiadomień ani nadawców. Nazwę skoczni pokazuje tylko wtedy, gdy `hills.json` ma w tym mieście skocznię tego samego typu (normalna albo duża).
+Pełne wyniki konkursów skok po skoku zapisuje `npm run results` do `src/data/continental/results/<sezon>/`. Mają je tylko sezony, których plik zawiera adresy dokumentów FIS, czyli od 2026-2027; sezony importowane wstecz mają same podia.
+
+Puchar Kontynentalny nie ma podsumowań zawodów, wyników treningów, plakatu z odliczaniem, powiadomień ani nadawców. Nazwę skoczni pokazuje tylko wtedy, gdy `hills.json` ma w tym mieście skocznię tego samego typu (normalna albo duża).
 
 ## Dodanie sezonu
 
@@ -212,9 +214,9 @@ Mapy rysuje Leaflet na kafelkach OpenStreetMap (`src/scripts/map.ts`). Współrz
 
 ## Wyniki i podsumowanie zawodów
 
-`npm run results` pobiera PDF-y FIS każdego rozegranego konkursu sezonu ("Official Results", "Qualification Results" oraz klasyfikację generalną i Puchar Narodów po konkursie), czyta je przez `pdftotext -layout` (pakiet poppler: `brew install poppler`) i zapisuje pełne wyniki do `src/data/results/<sezon>/<fisRaceId>.json`: odległości, noty pięciu sędziów, wiatr, belkę, dyskwalifikacje. Konkurs jest czytany ponownie tylko wtedy, gdy FIS podmieni PDF. Skrypt chodzi co godzinę w GitHub Actions, zaraz po `npm run documents`, który dostarcza adresy PDF-ów.
+`npm run results` pobiera PDF-y FIS każdego rozegranego konkursu sezonu ("Official Results", "Qualification Results" oraz klasyfikację generalną i Puchar Narodów po konkursie), czyta je przez `pdftotext -layout` (pakiet poppler: `brew install poppler`) i zapisuje pełne wyniki do `src/data/results/<sezon>/<fisRaceId>.json`: odległości, noty pięciu sędziów, wiatr, belkę, dyskwalifikacje. Konkurs jest czytany ponownie tylko wtedy, gdy FIS podmieni PDF. Skrypt chodzi co godzinę w GitHub Actions, po `npm run documents` i `npm run continental`, które dostarczają adresy PDF-ów. Dla Pucharu Kontynentalnego zapisuje same wyniki, bez klasyfikacji po konkursie.
 
-- parsery są w `src/lib/fis-results.ts`; `pdftotext` przesuwa miejsce, nazwisko i skoki zawodnika między liniami, dlatego parser szuka tokenów w bloku zawodnika, a nie stałych kolumn. Testy czytają wycinki prawdziwych PDF-ów z `src/lib/fixtures/`
+- parsery są w `src/lib/fis-results.ts`; `pdftotext` przesuwa miejsce, nazwisko i skoki zawodnika między liniami, dlatego parser szuka tokenów w bloku zawodnika, a nie stałych kolumn. W PDF-ach Pucharu Kontynentalnego numer startowy stoi linię pod nazwiskiem, więc `withBibsAtNames` najpierw go przenosi; gwiazdka przed odległością oznacza upadek. Testy czytają wycinki prawdziwych PDF-ów z `src/lib/fixtures/`
 - wyniki oficjalnego treningu (PDF "Results Training") ten sam skrypt zapisuje do `src/data/trainings/<sezon>/<zawody>-<data>.json`. Parser `src/lib/fis-training.ts` czyta `pdftotext -tsv`, czyli słowa z położeniem na stronie. W części PDF-ów FIS podaje tylko pierwszą serię
 - strony `/[sezon]/[zawody]/wyniki/[strona]/` mają wyniki każdego treningu, kwalifikacji, każdej serii i całego konkursu; powstają z tych plików (`src/lib/result-pages.ts`), a program zawodów do nich linkuje
 - strona `/[sezon]/[zawody]/podsumowanie/` powstaje dla zawodów, których każdy rozegrany konkurs ma plik wyników (`hasEventSummary`), i wtedy strona zawodów dostaje przycisk "Podsumowanie zawodów"
