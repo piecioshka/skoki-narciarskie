@@ -1988,7 +1988,13 @@
           "date": "2026-12-31",
           "time": "16:30",
           "status": "scheduled",
-          "fisCodex": "0331"
+          "fisCodex": "0331",
+          "documents": [
+            {
+              "label": "Media Stats",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0998cbcf-b90d-4447-bd58-69345e0eda74.pdf"
+            }
+          ]
         },
         {
           "fisRaceId": 7835,
@@ -1997,7 +2003,13 @@
           "date": "2027-01-01",
           "time": "16:30",
           "status": "scheduled",
-          "fisCodex": "0024"
+          "fisCodex": "0024",
+          "documents": [
+            {
+              "label": "Media Stats",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/656af301-c33c-42ec-ba1d-fe318d9ae1fc.pdf"
+            }
+          ]
         }
       ],
       "officials": [
