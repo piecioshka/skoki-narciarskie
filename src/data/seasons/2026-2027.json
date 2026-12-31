@@ -1991,6 +1991,10 @@
           "fisCodex": "0331",
           "documents": [
             {
+              "label": "Qualification Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/67220cfe-fe20-43dc-93b7-1883692ffff2.pdf"
+            },
+            {
               "label": "Start List Qualification",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c7e16fad-c0b7-4801-8d46-b696189e9ec2.pdf"
             },
@@ -2005,9 +2009,14 @@
           ],
           "polishAthletes": [
             {
-              "name": "Piotr Żyła",
-              "fisCompetitorId": 73232,
-              "bib": "52"
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "14"
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407,
+              "bib": "29"
             },
             {
               "name": "Maciej Kot",
@@ -2020,14 +2029,9 @@
               "bib": "46"
             },
             {
-              "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407,
-              "bib": "29"
-            },
-            {
-              "name": "Kacper Tomasiak",
-              "fisCompetitorId": 239625,
-              "bib": "14"
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "52"
             }
           ]
         },
@@ -2041,8 +2045,29 @@
           "fisCodex": "0024",
           "documents": [
             {
+              "label": "Start List 1st Round",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0418c978-f6ab-4c28-8911-c05e91621779.pdf"
+            },
+            {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/656af301-c33c-42ec-ba1d-fe318d9ae1fc.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407,
+              "bib": "10"
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "6"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "47"
             }
           ]
         }
