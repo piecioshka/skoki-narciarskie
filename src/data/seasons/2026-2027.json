@@ -2149,7 +2149,40 @@
           "date": "2027-01-02",
           "time": "17:45",
           "status": "scheduled",
-          "fisCodex": "0334"
+          "fisCodex": "0334",
+          "documents": [
+            {
+              "label": "Start List Qualification",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/140538a9-cdf1-459d-917d-0794af1ddacc.pdf"
+            }
+          ],
+          "polishAthletes": [
+            {
+              "name": "Piotr Żyła",
+              "fisCompetitorId": 73232,
+              "bib": "53"
+            },
+            {
+              "name": "Maciej Kot",
+              "fisCompetitorId": 118113,
+              "bib": "48"
+            },
+            {
+              "name": "Klemens Joniak",
+              "fisCompetitorId": 229687,
+              "bib": "47"
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407,
+              "bib": "25"
+            },
+            {
+              "name": "Kacper Tomasiak",
+              "fisCompetitorId": 239625,
+              "bib": "13"
+            }
+          ]
         },
         {
           "fisRaceId": 7839,
