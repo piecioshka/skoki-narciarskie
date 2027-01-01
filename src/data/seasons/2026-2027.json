@@ -2049,6 +2049,10 @@
           "fisCodex": "0024",
           "documents": [
             {
+              "label": "Official Results",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/82261f25-fc4b-40de-9cf9-0064d863d774.pdf"
+            },
+            {
               "label": "Start List Final Round",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/e171360d-ea69-4566-aa40-425824084110.pdf"
             },
@@ -2063,18 +2067,42 @@
             {
               "label": "Media Stats",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/656af301-c33c-42ec-ba1d-fe318d9ae1fc.pdf"
+            },
+            {
+              "label": "Speed Analysis",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/2431b29c-54c1-477c-9551-696f913e3001.pdf"
+            },
+            {
+              "label": "Prize Money Ranking",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/84201040-6adb-4f6c-bbc7-0767bb5126ce.pdf"
+            },
+            {
+              "label": "4 Hill Tournament",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/468a1539-29f2-461b-ad81-a8396e416a35.pdf"
+            },
+            {
+              "label": "World Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/3283fa51-db9f-4128-82f0-8b1dfa2d614f.pdf"
+            },
+            {
+              "label": "Nations Cup Standing",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/7d314fe4-ac47-49ec-a5a4-a831c383ad5d.pdf"
+            },
+            {
+              "label": "U23 Ranking",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/ff723f8f-8b13-4d24-bb46-712b5055ed52.pdf"
             }
           ],
           "polishAthletes": [
             {
-              "name": "Paweł Wąsek",
-              "fisCompetitorId": 182407,
-              "bib": "10"
-            },
-            {
               "name": "Kacper Tomasiak",
               "fisCompetitorId": 239625,
               "bib": "6"
+            },
+            {
+              "name": "Paweł Wąsek",
+              "fisCompetitorId": 182407,
+              "bib": "10"
             },
             {
               "name": "Maciej Kot",

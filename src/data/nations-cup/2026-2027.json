@@ -1,67 +1,67 @@
 {
   "season": "2026-2027",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "sourceUrl": "https://www.fis-ski.com/DB/ski-jumping/cup-standings.html?sectorcode=JP&seasoncode=2027&cupcode=NC-WC&disciplinecode=ALL&gendercode=M&nationcode=",
   "rows": [
     {
       "rank": 1,
       "nation": "AUT",
-      "points": 3182
+      "points": 3398
     },
     {
       "rank": 2,
       "nation": "NOR",
-      "points": 2010
+      "points": 2082
     },
     {
       "rank": 3,
       "nation": "JPN",
-      "points": 1676
+      "points": 1780
     },
     {
       "rank": 4,
       "nation": "SUI",
-      "points": 908
+      "points": 1033
     },
     {
       "rank": 5,
       "nation": "SLO",
-      "points": 834
+      "points": 873
     },
     {
       "rank": 6,
       "nation": "GER",
-      "points": 599
+      "points": 677
     },
     {
       "rank": 7,
+      "nation": "POL",
+      "points": 452
+    },
+    {
+      "rank": 8,
       "nation": "USA",
       "points": 411
     },
     {
-      "rank": 8,
-      "nation": "POL",
-      "points": 406
-    },
-    {
       "rank": 9,
       "nation": "EST",
-      "points": 167
+      "points": 183
     },
     {
       "rank": 10,
       "nation": "FIN",
-      "points": 166
+      "points": 171
     },
     {
       "rank": 11,
       "nation": "FRA",
-      "points": 73
+      "points": 82
     },
     {
       "rank": 12,
       "nation": "CZE",
-      "points": 66
+      "points": 79
     },
     {
       "rank": 13,
