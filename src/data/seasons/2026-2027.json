@@ -2154,6 +2154,14 @@
             {
               "label": "Start List Qualification",
               "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/140538a9-cdf1-459d-917d-0794af1ddacc.pdf"
+            },
+            {
+              "label": "Results Training",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/1d5552da-c52f-4496-ad95-f8809c7bf368.pdf"
+            },
+            {
+              "label": "Media Stats",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/b7a49ee2-3d50-41bd-8b1b-d467677f655e.pdf"
             }
           ],
           "polishAthletes": [
@@ -2191,7 +2199,13 @@
           "date": "2027-01-03",
           "time": "16:30",
           "status": "scheduled",
-          "fisCodex": "0025"
+          "fisCodex": "0025",
+          "documents": [
+            {
+              "label": "Media Stats",
+              "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/ae5a3872-d503-4a8c-bb0c-dc2657098ae9.pdf"
+            }
+          ]
         }
       ],
       "officials": [
